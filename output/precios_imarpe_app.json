@@ -2,19 +2,19 @@
   "metadata": {
     "sistema_origen": "INFOMAR - Instituto del Mar del Perú (IMARPE)",
     "endpoint_principal": "https://infomar.imarpe.gob.pe/v2/api/especies-por-puertos",
-    "estado_actualizacion": "Actualizado hasta el 28/11",
-    "estado_actualizacion_con_hora": "Actualizado hasta el 28/11 (12:12)",
-    "ultima_fecha_datos": "28/11/2026",
-    "ultima_hora_datos": "12:12",
-    "ultima_revision_sistema": "30/11/2026 23:06",
-    "generado_en_peru": "2026-11-30T23:06:00-05:00",
-    "generado_en_utc": "2026-12-01T04:06:00+00:00",
+    "estado_actualizacion": "Sin reportes recientes",
+    "estado_actualizacion_con_hora": "Sin reportes recientes",
+    "ultima_fecha_datos": null,
+    "ultima_hora_datos": null,
+    "ultima_revision_sistema": "01/12/2026 06:24",
+    "generado_en_peru": "2026-12-01T06:24:57-05:00",
+    "generado_en_utc": "2026-12-01T11:24:57+00:00",
     "moneda": "PEN",
     "simbolo_moneda": "S/",
     "unidad": "kg",
     "ventana_consulta": {
-      "fecha_desde": "2026-11-28",
-      "fecha_hasta": "2026-11-30",
+      "fecha_desde": "2026-11-29",
+      "fecha_hasta": "2026-12-01",
       "dias_ventana": 3
     },
     "regiones_incluidas": [
@@ -22,223 +22,15 @@
     ],
     "estadisticas": {
       "puertos_consultados": 65,
-      "puertos_con_datos": 1,
-      "total_especies_vigentes_puerto": 7,
-      "total_muestreos_ventana": 8,
+      "puertos_con_datos": 0,
+      "total_especies_vigentes_puerto": 0,
+      "total_muestreos_ventana": 0,
       "catalogo_total_lugares": 80,
       "catalogo_total_especies": 362,
       "puertos_con_error": []
     }
   },
   "puertos": [
-    {
-      "lugar_id": 71,
-      "puerto": "PUERTO ETEN",
-      "region": "COSTA",
-      "departamento": "LAMBAYEQUE",
-      "tiene_datos_recientes": true,
-      "fecha_ultimo_muestreo": "2026-11-28",
-      "dias_antiguedad_min": 2,
-      "total_especies_vigentes": 7,
-      "especies": [
-        {
-          "taxon_id": 130,
-          "nombre_comun": "Cachema, ayanque, ayangue",
-          "nombre_comun_corto": "Cachema",
-          "nombre_cientifico": "Cynoscion analis",
-          "precio_playa_kg": {
-            "promedio": 18.0,
-            "minimo": 18.0,
-            "maximo": 18.0,
-            "ultimo": 18.0
-          },
-          "precios_por_tamano": {
-            "STANDAR": 18.0
-          },
-          "fecha_ultimo_registro": "2026-11-28",
-          "hora_ultimo_registro": "12:12",
-          "dias_antiguedad": 2,
-          "muestreos_ultimo_dia": 1,
-          "historico_reciente": [
-            {
-              "fecha": "2026-11-28",
-              "hora": "12:12",
-              "tamano": "STANDAR",
-              "precio_kg": 18.0
-            }
-          ]
-        },
-        {
-          "taxon_id": 152,
-          "nombre_comun": "Chita, sargo del sur",
-          "nombre_comun_corto": "Chita",
-          "nombre_cientifico": "Anisotremus scapularis",
-          "precio_playa_kg": {
-            "promedio": 20.0,
-            "minimo": 20.0,
-            "maximo": 20.0,
-            "ultimo": 20.0
-          },
-          "precios_por_tamano": {
-            "STANDAR": 20.0
-          },
-          "fecha_ultimo_registro": "2026-11-28",
-          "hora_ultimo_registro": "12:12",
-          "dias_antiguedad": 2,
-          "muestreos_ultimo_dia": 1,
-          "historico_reciente": [
-            {
-              "fecha": "2026-11-28",
-              "hora": "12:12",
-              "tamano": "STANDAR",
-              "precio_kg": 20.0
-            }
-          ]
-        },
-        {
-          "taxon_id": 140,
-          "nombre_comun": "Coco, suco, roncador, coco dorado, lambe coco, chula",
-          "nombre_comun_corto": "Coco",
-          "nombre_cientifico": "Paralonchurus peruanus",
-          "precio_playa_kg": {
-            "promedio": 15.0,
-            "minimo": 12.0,
-            "maximo": 18.0,
-            "ultimo": 18.0
-          },
-          "precios_por_tamano": {
-            "PEQUEÑO": 12.0,
-            "MEDIANO": 18.0
-          },
-          "fecha_ultimo_registro": "2026-11-28",
-          "hora_ultimo_registro": "12:11",
-          "dias_antiguedad": 2,
-          "muestreos_ultimo_dia": 2,
-          "historico_reciente": [
-            {
-              "fecha": "2026-11-28",
-              "hora": "12:11",
-              "tamano": "MEDIANO",
-              "precio_kg": 18.0
-            },
-            {
-              "fecha": "2026-11-28",
-              "hora": "12:11",
-              "tamano": "PEQUEÑO",
-              "precio_kg": 12.0
-            }
-          ]
-        },
-        {
-          "taxon_id": 166,
-          "nombre_comun": "Guitarra común, guitarra",
-          "nombre_comun_corto": "Guitarra común",
-          "nombre_cientifico": "Pseudobatos planiceps",
-          "precio_playa_kg": {
-            "promedio": 10.0,
-            "minimo": 10.0,
-            "maximo": 10.0,
-            "ultimo": 10.0
-          },
-          "precios_por_tamano": {
-            "STANDAR": 10.0
-          },
-          "fecha_ultimo_registro": "2026-11-28",
-          "hora_ultimo_registro": "12:10",
-          "dias_antiguedad": 2,
-          "muestreos_ultimo_dia": 1,
-          "historico_reciente": [
-            {
-              "fecha": "2026-11-28",
-              "hora": "12:10",
-              "tamano": "STANDAR",
-              "precio_kg": 10.0
-            }
-          ]
-        },
-        {
-          "taxon_id": 173,
-          "nombre_comun": "Lisa, lisa común, comebarro, lisa rayada",
-          "nombre_comun_corto": "Lisa",
-          "nombre_cientifico": "Mugil cephalus",
-          "precio_playa_kg": {
-            "promedio": 7.0,
-            "minimo": 7.0,
-            "maximo": 7.0,
-            "ultimo": 7.0
-          },
-          "precios_por_tamano": {
-            "MEDIANO": 7.0
-          },
-          "fecha_ultimo_registro": "2026-11-28",
-          "hora_ultimo_registro": "12:10",
-          "dias_antiguedad": 2,
-          "muestreos_ultimo_dia": 1,
-          "historico_reciente": [
-            {
-              "fecha": "2026-11-28",
-              "hora": "12:10",
-              "tamano": "MEDIANO",
-              "precio_kg": 7.0
-            }
-          ]
-        },
-        {
-          "taxon_id": 410,
-          "nombre_comun": "Pampanito, chiri, palometa, chiri lomo negro",
-          "nombre_comun_corto": "Pampanito",
-          "nombre_cientifico": "Peprilus snyderi",
-          "precio_playa_kg": {
-            "promedio": 12.0,
-            "minimo": 12.0,
-            "maximo": 12.0,
-            "ultimo": 12.0
-          },
-          "precios_por_tamano": {
-            "STANDAR": 12.0
-          },
-          "fecha_ultimo_registro": "2026-11-28",
-          "hora_ultimo_registro": "12:09",
-          "dias_antiguedad": 2,
-          "muestreos_ultimo_dia": 1,
-          "historico_reciente": [
-            {
-              "fecha": "2026-11-28",
-              "hora": "12:09",
-              "tamano": "STANDAR",
-              "precio_kg": 12.0
-            }
-          ]
-        },
-        {
-          "taxon_id": 233,
-          "nombre_comun": "Sierra, verle",
-          "nombre_comun_corto": "Sierra",
-          "nombre_cientifico": "Scomberomorus sierra",
-          "precio_playa_kg": {
-            "promedio": 8.0,
-            "minimo": 8.0,
-            "maximo": 8.0,
-            "ultimo": 8.0
-          },
-          "precios_por_tamano": {
-            "STANDAR": 8.0
-          },
-          "fecha_ultimo_registro": "2026-11-28",
-          "hora_ultimo_registro": "12:04",
-          "dias_antiguedad": 2,
-          "muestreos_ultimo_dia": 1,
-          "historico_reciente": [
-            {
-              "fecha": "2026-11-28",
-              "hora": "12:04",
-              "tamano": "STANDAR",
-              "precio_kg": 8.0
-            }
-          ]
-        }
-      ]
-    },
     {
       "lugar_id": 55,
       "puerto": "CASMA",
@@ -561,6 +353,17 @@
     {
       "lugar_id": 16,
       "puerto": "PIMENTEL",
+      "region": "COSTA",
+      "departamento": "LAMBAYEQUE",
+      "tiene_datos_recientes": false,
+      "fecha_ultimo_muestreo": null,
+      "dias_antiguedad_min": null,
+      "total_especies_vigentes": 0,
+      "especies": []
+    },
+    {
+      "lugar_id": 71,
+      "puerto": "PUERTO ETEN",
       "region": "COSTA",
       "departamento": "LAMBAYEQUE",
       "tiene_datos_recientes": false,
