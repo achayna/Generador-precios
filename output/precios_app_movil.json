@@ -1,25 +1,50 @@
 {
-  "estado_actualizacion": "Sin reportes recientes",
-  "estado_actualizacion_con_hora": "Sin reportes recientes",
-  "actualizado_peru": "Sin reportes recientes",
-  "ultima_fecha_datos": null,
-  "ultima_hora_datos": null,
-  "ultima_revision_sistema": "01/12/2026 06:24",
-  "actualizado_iso": "2026-12-01T06:24:57-05:00",
+  "estado_actualizacion": "Actualizado hasta hoy 1",
+  "estado_actualizacion_con_hora": "Actualizado hasta hoy 1 (08:35)",
+  "actualizado_peru": "Actualizado hasta hoy 1",
+  "ultima_fecha_datos": "01/12/2026",
+  "ultima_hora_datos": "08:35",
+  "ultima_revision_sistema": "01/12/2026 08:35",
+  "actualizado_iso": "2026-12-01T08:35:40-05:00",
   "ventana_dias": 3,
   "total_puertos": 65,
-  "puertos_con_datos": 0,
-  "total_filas_precios": 0,
+  "puertos_con_datos": 15,
+  "total_filas_precios": 82,
   "puertos": {
     "ACAPULCO": {
       "nombre_puerto": "ACAPULCO",
       "departamento": "TUMBES",
       "region": "COSTA",
-      "ultima_fecha_muestreo": null,
-      "ultima_hora_muestreo": null,
-      "estado_puerto": "Sin reportes recientes",
-      "estado_puerto_con_hora": "Sin reportes recientes",
-      "precios": []
+      "ultima_fecha_muestreo": "30/11/2026",
+      "ultima_hora_muestreo": "08:52",
+      "estado_puerto": "Actualizado hasta ayer 30",
+      "estado_puerto_con_hora": "Actualizado hasta ayer 30 (08:52)",
+      "precios": [
+        {
+          "especie_mostrar": "Doncellita",
+          "especie_corta": "Doncellita",
+          "nombre_cientifico": "Pronotogrammus multifasciatus",
+          "sinonimos_busqueda": "Doncellita, carapachudo",
+          "talla": "STANDAR",
+          "precio": 3.0,
+          "precio_mostrar": "S/ 3.00",
+          "hora": "08:52",
+          "fecha": "30/11/2026",
+          "hora_mostrar": "Ayer 08:52"
+        },
+        {
+          "especie_mostrar": "Merluza peruana",
+          "especie_corta": "Merluza peruana",
+          "nombre_cientifico": "Merluccius gayi peruanus",
+          "sinonimos_busqueda": "Merluza peruana, merluza, pescadilla, pescada, peje palo, huaycuya, merlango",
+          "talla": "STANDAR",
+          "precio": 4.0,
+          "precio_mostrar": "S/ 4.00",
+          "hora": "08:51",
+          "fecha": "30/11/2026",
+          "hora_mostrar": "Ayer 08:51"
+        }
+      ]
     },
     "ANCON": {
       "nombre_puerto": "ANCON",
@@ -35,11 +60,36 @@
       "nombre_puerto": "ATICO",
       "departamento": "AREQUIPA",
       "region": "COSTA",
-      "ultima_fecha_muestreo": null,
-      "ultima_hora_muestreo": null,
-      "estado_puerto": "Sin reportes recientes",
-      "estado_puerto_con_hora": "Sin reportes recientes",
-      "precios": []
+      "ultima_fecha_muestreo": "30/11/2026",
+      "ultima_hora_muestreo": "12:43",
+      "estado_puerto": "Actualizado hasta ayer 30",
+      "estado_puerto_con_hora": "Actualizado hasta ayer 30 (12:43)",
+      "precios": [
+        {
+          "especie_mostrar": "Barrilete negro",
+          "especie_corta": "Barrilete negro",
+          "nombre_cientifico": "Auxis rochei",
+          "sinonimos_busqueda": "Barrilete negro, tamborin, melva, fragata, botellita",
+          "talla": "STANDAR",
+          "precio": 1.5,
+          "precio_mostrar": "S/ 1.50",
+          "hora": "12:43",
+          "fecha": "30/11/2026",
+          "hora_mostrar": "Ayer 12:43"
+        },
+        {
+          "especie_mostrar": "Ovas de volador",
+          "especie_corta": "Ovas de volador",
+          "nombre_cientifico": "Ovas de volador, Cau cau",
+          "sinonimos_busqueda": "Ovas de volador, Cau cau",
+          "talla": "STANDAR",
+          "precio": 47.0,
+          "precio_mostrar": "S/ 47.00",
+          "hora": "12:43",
+          "fecha": "30/11/2026",
+          "hora_mostrar": "Ayer 12:43"
+        }
+      ]
     },
     "CABO BLANCO": {
       "nombre_puerto": "CABO BLANCO",
@@ -75,11 +125,72 @@
       "nombre_puerto": "CANCAS",
       "departamento": "TUMBES",
       "region": "COSTA",
-      "ultima_fecha_muestreo": null,
-      "ultima_hora_muestreo": null,
-      "estado_puerto": "Sin reportes recientes",
-      "estado_puerto_con_hora": "Sin reportes recientes",
-      "precios": []
+      "ultima_fecha_muestreo": "30/11/2026",
+      "ultima_hora_muestreo": "08:51",
+      "estado_puerto": "Actualizado hasta ayer 30",
+      "estado_puerto_con_hora": "Actualizado hasta ayer 30 (08:51)",
+      "precios": [
+        {
+          "especie_mostrar": "Merluza peruana",
+          "especie_corta": "Merluza peruana",
+          "nombre_cientifico": "Merluccius gayi peruanus",
+          "sinonimos_busqueda": "Merluza peruana, merluza, pescadilla, pescada, peje palo, huaycuya, merlango",
+          "talla": "STANDAR",
+          "precio": 5.0,
+          "precio_mostrar": "S/ 5.00",
+          "hora": "08:50",
+          "fecha": "30/11/2026",
+          "hora_mostrar": "Ayer 08:50"
+        },
+        {
+          "especie_mostrar": "Ojon rayado",
+          "especie_corta": "Ojon rayado",
+          "nombre_cientifico": "Xenichthys xanti",
+          "sinonimos_busqueda": "Ojon rayado, chulita, chula",
+          "talla": "STANDAR",
+          "precio": 2.0,
+          "precio_mostrar": "S/ 2.00",
+          "hora": "08:51",
+          "fecha": "30/11/2026",
+          "hora_mostrar": "Ayer 08:51"
+        },
+        {
+          "especie_mostrar": "Periche",
+          "especie_corta": "Periche",
+          "nombre_cientifico": "Diapterus peruvianus",
+          "sinonimos_busqueda": "Periche",
+          "talla": "STANDAR",
+          "precio": 3.5,
+          "precio_mostrar": "S/ 3.50",
+          "hora": "08:51",
+          "fecha": "30/11/2026",
+          "hora_mostrar": "Ayer 08:51"
+        },
+        {
+          "especie_mostrar": "Puñal",
+          "especie_corta": "Puñal",
+          "nombre_cientifico": "Pontinus furcirhinus",
+          "sinonimos_busqueda": "Puñal, diablico, diablo, rojo, diablico rojo, richichi",
+          "talla": "STANDAR",
+          "precio": 3.0,
+          "precio_mostrar": "S/ 3.00",
+          "hora": "08:51",
+          "fecha": "30/11/2026",
+          "hora_mostrar": "Ayer 08:51"
+        },
+        {
+          "especie_mostrar": "Sierra",
+          "especie_corta": "Sierra",
+          "nombre_cientifico": "Scomberomorus sierra",
+          "sinonimos_busqueda": "Sierra, verle",
+          "talla": "STANDAR",
+          "precio": 12.0,
+          "precio_mostrar": "S/ 12.00",
+          "hora": "08:51",
+          "fecha": "30/11/2026",
+          "hora_mostrar": "Ayer 08:51"
+        }
+      ]
     },
     "CARQUIN": {
       "nombre_puerto": "CARQUIN",
@@ -105,11 +216,48 @@
       "nombre_puerto": "CERRO AZUL",
       "departamento": "LIMA",
       "region": "COSTA",
-      "ultima_fecha_muestreo": null,
-      "ultima_hora_muestreo": null,
-      "estado_puerto": "Sin reportes recientes",
-      "estado_puerto_con_hora": "Sin reportes recientes",
-      "precios": []
+      "ultima_fecha_muestreo": "30/11/2026",
+      "ultima_hora_muestreo": "08:16",
+      "estado_puerto": "Actualizado hasta ayer 30",
+      "estado_puerto_con_hora": "Actualizado hasta ayer 30 (08:16)",
+      "precios": [
+        {
+          "especie_mostrar": "Cangrejo violáceo",
+          "especie_corta": "Cangrejo violáceo",
+          "nombre_cientifico": "Platyxanthus orbignyi",
+          "sinonimos_busqueda": "Cangrejo violáceo",
+          "talla": "STANDAR",
+          "precio": 20.0,
+          "precio_mostrar": "S/ 20.00",
+          "hora": "08:15",
+          "fecha": "30/11/2026",
+          "hora_mostrar": "Ayer 08:15"
+        },
+        {
+          "especie_mostrar": "Guitarra común",
+          "especie_corta": "Guitarra común",
+          "nombre_cientifico": "Pseudobatos planiceps",
+          "sinonimos_busqueda": "Guitarra común, guitarra",
+          "talla": "STANDAR",
+          "precio": 3.0,
+          "precio_mostrar": "S/ 3.00",
+          "hora": "08:16",
+          "fecha": "30/11/2026",
+          "hora_mostrar": "Ayer 08:16"
+        },
+        {
+          "especie_mostrar": "Lisa",
+          "especie_corta": "Lisa",
+          "nombre_cientifico": "Mugil cephalus",
+          "sinonimos_busqueda": "Lisa, lisa común, comebarro, lisa rayada",
+          "talla": "STANDAR",
+          "precio": 6.0,
+          "precio_mostrar": "S/ 6.00",
+          "hora": "08:15",
+          "fecha": "30/11/2026",
+          "hora_mostrar": "Ayer 08:15"
+        }
+      ]
     },
     "CHALA": {
       "nombre_puerto": "CHALA",
@@ -125,11 +273,96 @@
       "nombre_puerto": "CHANCAY",
       "departamento": "LIMA",
       "region": "COSTA",
-      "ultima_fecha_muestreo": null,
-      "ultima_hora_muestreo": null,
-      "estado_puerto": "Sin reportes recientes",
-      "estado_puerto_con_hora": "Sin reportes recientes",
-      "precios": []
+      "ultima_fecha_muestreo": "01/12/2026",
+      "ultima_hora_muestreo": "08:27",
+      "estado_puerto": "Actualizado hasta hoy 1",
+      "estado_puerto_con_hora": "Actualizado hasta hoy 1 (08:27)",
+      "precios": [
+        {
+          "especie_mostrar": "Bonito (Mediano)",
+          "especie_corta": "Bonito",
+          "nombre_cientifico": "Sarda chiliensis",
+          "sinonimos_busqueda": "Bonito, chauchilla, cerrajon, mono, marrajo",
+          "talla": "MEDIANO",
+          "precio": 10.0,
+          "precio_mostrar": "S/ 10.00",
+          "hora": "08:27",
+          "fecha": "01/12/2026",
+          "hora_mostrar": "Hoy 08:27"
+        },
+        {
+          "especie_mostrar": "Pámpano (Mediano)",
+          "especie_corta": "Pámpano",
+          "nombre_cientifico": "Trachinotus paitensis",
+          "sinonimos_busqueda": "Pámpano, pampanito, cometrapo, palometa",
+          "talla": "MEDIANO",
+          "precio": 20.0,
+          "precio_mostrar": "S/ 20.00",
+          "hora": "08:27",
+          "fecha": "01/12/2026",
+          "hora_mostrar": "Hoy 08:27"
+        },
+        {
+          "especie_mostrar": "Tiburón martillo (Pequeño)",
+          "especie_corta": "Tiburón martillo",
+          "nombre_cientifico": "Sphyrna zygaena",
+          "sinonimos_busqueda": "Tiburón martillo, cruceta",
+          "talla": "PEQUEÑO",
+          "precio": 12.0,
+          "precio_mostrar": "S/ 12.00",
+          "hora": "08:27",
+          "fecha": "01/12/2026",
+          "hora_mostrar": "Hoy 08:27"
+        },
+        {
+          "especie_mostrar": "Cachema (Mediano)",
+          "especie_corta": "Cachema",
+          "nombre_cientifico": "Cynoscion analis",
+          "sinonimos_busqueda": "Cachema, ayanque, ayangue",
+          "talla": "MEDIANO",
+          "precio": 10.0,
+          "precio_mostrar": "S/ 10.00",
+          "hora": "07:57",
+          "fecha": "30/11/2026",
+          "hora_mostrar": "Ayer 07:57"
+        },
+        {
+          "especie_mostrar": "Cangrejo violáceo (Pequeño)",
+          "especie_corta": "Cangrejo violáceo",
+          "nombre_cientifico": "Platyxanthus orbignyi",
+          "sinonimos_busqueda": "Cangrejo violáceo",
+          "talla": "PEQUEÑO",
+          "precio": 16.0,
+          "precio_mostrar": "S/ 16.00",
+          "hora": "07:58",
+          "fecha": "30/11/2026",
+          "hora_mostrar": "Ayer 07:58"
+        },
+        {
+          "especie_mostrar": "Coco (Pequeño)",
+          "especie_corta": "Coco",
+          "nombre_cientifico": "Paralonchurus peruanus",
+          "sinonimos_busqueda": "Coco, suco, roncador, coco dorado, lambe coco, chula",
+          "talla": "PEQUEÑO",
+          "precio": 8.0,
+          "precio_mostrar": "S/ 8.00",
+          "hora": "07:57",
+          "fecha": "30/11/2026",
+          "hora_mostrar": "Ayer 07:57"
+        },
+        {
+          "especie_mostrar": "Machete (Mediano)",
+          "especie_corta": "Machete",
+          "nombre_cientifico": "Ethmidium maculatum",
+          "sinonimos_busqueda": "Machete, machetillo, machuelo",
+          "talla": "MEDIANO",
+          "precio": 3.0,
+          "precio_mostrar": "S/ 3.00",
+          "hora": "07:58",
+          "fecha": "30/11/2026",
+          "hora_mostrar": "Ayer 07:58"
+        }
+      ]
     },
     "CHERREPE": {
       "nombre_puerto": "CHERREPE",
@@ -145,11 +378,108 @@
       "nombre_puerto": "CHIMBOTE",
       "departamento": "ANCASH",
       "region": "COSTA",
-      "ultima_fecha_muestreo": null,
-      "ultima_hora_muestreo": null,
-      "estado_puerto": "Sin reportes recientes",
-      "estado_puerto_con_hora": "Sin reportes recientes",
-      "precios": []
+      "ultima_fecha_muestreo": "30/11/2026",
+      "ultima_hora_muestreo": "13:07",
+      "estado_puerto": "Actualizado hasta ayer 30",
+      "estado_puerto_con_hora": "Actualizado hasta ayer 30 (13:07)",
+      "precios": [
+        {
+          "especie_mostrar": "Cachema",
+          "especie_corta": "Cachema",
+          "nombre_cientifico": "Cynoscion analis",
+          "sinonimos_busqueda": "Cachema, ayanque, ayangue",
+          "talla": "STANDAR",
+          "precio": 18.5,
+          "precio_mostrar": "S/ 18.50",
+          "hora": "08:30",
+          "fecha": "30/11/2026",
+          "hora_mostrar": "Ayer 08:30"
+        },
+        {
+          "especie_mostrar": "Coco (Pequeño)",
+          "especie_corta": "Coco",
+          "nombre_cientifico": "Paralonchurus peruanus",
+          "sinonimos_busqueda": "Coco, suco, roncador, coco dorado, lambe coco, chula",
+          "talla": "PEQUEÑO",
+          "precio": 16.0,
+          "precio_mostrar": "S/ 16.00",
+          "hora": "08:30",
+          "fecha": "30/11/2026",
+          "hora_mostrar": "Ayer 08:30"
+        },
+        {
+          "especie_mostrar": "Langosta",
+          "especie_corta": "Langosta",
+          "nombre_cientifico": "Panulirus gracilis",
+          "sinonimos_busqueda": "Langosta",
+          "talla": "STANDAR",
+          "precio": 25.0,
+          "precio_mostrar": "S/ 25.00",
+          "hora": "09:30",
+          "fecha": "30/11/2026",
+          "hora_mostrar": "Ayer 09:30"
+        },
+        {
+          "especie_mostrar": "Lisa (Mediano)",
+          "especie_corta": "Lisa",
+          "nombre_cientifico": "Mugil cephalus",
+          "sinonimos_busqueda": "Lisa, lisa común, comebarro, lisa rayada",
+          "talla": "MEDIANO",
+          "precio": 12.0,
+          "precio_mostrar": "S/ 12.00",
+          "hora": "08:30",
+          "fecha": "30/11/2026",
+          "hora_mostrar": "Ayer 08:30"
+        },
+        {
+          "especie_mostrar": "Lisa (Pequeño)",
+          "especie_corta": "Lisa",
+          "nombre_cientifico": "Mugil cephalus",
+          "sinonimos_busqueda": "Lisa, lisa común, comebarro, lisa rayada",
+          "talla": "PEQUEÑO",
+          "precio": 10.0,
+          "precio_mostrar": "S/ 10.00",
+          "hora": "08:30",
+          "fecha": "30/11/2026",
+          "hora_mostrar": "Ayer 08:30"
+        },
+        {
+          "especie_mostrar": "Pámpano (Pequeño)",
+          "especie_corta": "Pámpano",
+          "nombre_cientifico": "Trachinotus paitensis",
+          "sinonimos_busqueda": "Pámpano, pampanito, cometrapo, palometa",
+          "talla": "PEQUEÑO",
+          "precio": 10.0,
+          "precio_mostrar": "S/ 10.00",
+          "hora": "08:30",
+          "fecha": "30/11/2026",
+          "hora_mostrar": "Ayer 08:30"
+        },
+        {
+          "especie_mostrar": "Raya águila chilena (Pequeño)",
+          "especie_corta": "Raya águila chilena",
+          "nombre_cientifico": "Myliobatis chilensis",
+          "sinonimos_busqueda": "Raya águila chilena, raya águila, peje águila",
+          "talla": "PEQUEÑO",
+          "precio": 7.0,
+          "precio_mostrar": "S/ 7.00",
+          "hora": "13:07",
+          "fecha": "30/11/2026",
+          "hora_mostrar": "Ayer 13:07"
+        },
+        {
+          "especie_mostrar": "Sierra (Pequeño)",
+          "especie_corta": "Sierra",
+          "nombre_cientifico": "Scomberomorus sierra",
+          "sinonimos_busqueda": "Sierra, verle",
+          "talla": "PEQUEÑO",
+          "precio": 15.0,
+          "precio_mostrar": "S/ 15.00",
+          "hora": "08:30",
+          "fecha": "30/11/2026",
+          "hora_mostrar": "Ayer 08:30"
+        }
+      ]
     },
     "CHORRILLOS": {
       "nombre_puerto": "CHORRILLOS",
@@ -225,11 +555,132 @@
       "nombre_puerto": "HUACHO",
       "departamento": "LIMA",
       "region": "COSTA",
-      "ultima_fecha_muestreo": null,
-      "ultima_hora_muestreo": null,
-      "estado_puerto": "Sin reportes recientes",
-      "estado_puerto_con_hora": "Sin reportes recientes",
-      "precios": []
+      "ultima_fecha_muestreo": "01/12/2026",
+      "ultima_hora_muestreo": "08:35",
+      "estado_puerto": "Actualizado hasta hoy 1",
+      "estado_puerto_con_hora": "Actualizado hasta hoy 1 (08:35)",
+      "precios": [
+        {
+          "especie_mostrar": "Bonito (Grande)",
+          "especie_corta": "Bonito",
+          "nombre_cientifico": "Sarda chiliensis",
+          "sinonimos_busqueda": "Bonito, chauchilla, cerrajon, mono, marrajo",
+          "talla": "GRANDE",
+          "precio": 12.0,
+          "precio_mostrar": "S/ 12.00",
+          "hora": "08:32",
+          "fecha": "01/12/2026",
+          "hora_mostrar": "Hoy 08:32"
+        },
+        {
+          "especie_mostrar": "Cachema (Mediano)",
+          "especie_corta": "Cachema",
+          "nombre_cientifico": "Cynoscion analis",
+          "sinonimos_busqueda": "Cachema, ayanque, ayangue",
+          "talla": "MEDIANO",
+          "precio": 11.0,
+          "precio_mostrar": "S/ 11.00",
+          "hora": "08:33",
+          "fecha": "01/12/2026",
+          "hora_mostrar": "Hoy 08:33"
+        },
+        {
+          "especie_mostrar": "Cangrejo violáceo (Mediano)",
+          "especie_corta": "Cangrejo violáceo",
+          "nombre_cientifico": "Platyxanthus orbignyi",
+          "sinonimos_busqueda": "Cangrejo violáceo",
+          "talla": "MEDIANO",
+          "precio": 9.0,
+          "precio_mostrar": "S/ 9.00",
+          "hora": "08:34",
+          "fecha": "01/12/2026",
+          "hora_mostrar": "Hoy 08:34"
+        },
+        {
+          "especie_mostrar": "Coco (Pequeño)",
+          "especie_corta": "Coco",
+          "nombre_cientifico": "Paralonchurus peruanus",
+          "sinonimos_busqueda": "Coco, suco, roncador, coco dorado, lambe coco, chula",
+          "talla": "PEQUEÑO",
+          "precio": 12.0,
+          "precio_mostrar": "S/ 12.00",
+          "hora": "08:33",
+          "fecha": "01/12/2026",
+          "hora_mostrar": "Hoy 08:33"
+        },
+        {
+          "especie_mostrar": "Lisa",
+          "especie_corta": "Lisa",
+          "nombre_cientifico": "Mugil cephalus",
+          "sinonimos_busqueda": "Lisa, lisa común, comebarro, lisa rayada",
+          "talla": "STANDAR",
+          "precio": 11.0,
+          "precio_mostrar": "S/ 11.00",
+          "hora": "08:34",
+          "fecha": "01/12/2026",
+          "hora_mostrar": "Hoy 08:34"
+        },
+        {
+          "especie_mostrar": "Lorna (Pequeño)",
+          "especie_corta": "Lorna",
+          "nombre_cientifico": "Callaus deliciosa",
+          "sinonimos_busqueda": "Lorna, cholo, roncacho, losna",
+          "talla": "PEQUEÑO",
+          "precio": 6.0,
+          "precio_mostrar": "S/ 6.00",
+          "hora": "08:34",
+          "fecha": "01/12/2026",
+          "hora_mostrar": "Hoy 08:34"
+        },
+        {
+          "especie_mostrar": "Tiburón martillo (Mediano)",
+          "especie_corta": "Tiburón martillo",
+          "nombre_cientifico": "Sphyrna zygaena",
+          "sinonimos_busqueda": "Tiburón martillo, cruceta",
+          "talla": "MEDIANO",
+          "precio": 15.0,
+          "precio_mostrar": "S/ 15.00",
+          "hora": "08:35",
+          "fecha": "01/12/2026",
+          "hora_mostrar": "Hoy 08:35"
+        },
+        {
+          "especie_mostrar": "Perico (Mediano)",
+          "especie_corta": "Perico",
+          "nombre_cientifico": "Coryphaena hippurus",
+          "sinonimos_busqueda": "Perico, dorado",
+          "talla": "MEDIANO",
+          "precio": 15.0,
+          "precio_mostrar": "S/ 15.00",
+          "hora": "08:12",
+          "fecha": "30/11/2026",
+          "hora_mostrar": "Ayer 08:12"
+        },
+        {
+          "especie_mostrar": "Pulpo (Grande)",
+          "especie_corta": "Pulpo",
+          "nombre_cientifico": "Octopus mimus",
+          "sinonimos_busqueda": "Pulpo",
+          "talla": "GRANDE",
+          "precio": 20.0,
+          "precio_mostrar": "S/ 20.00",
+          "hora": "19:20",
+          "fecha": "30/11/2026",
+          "hora_mostrar": "Ayer 19:20"
+        },
+        {
+          "especie_mostrar": "Tiburón azul (Mediano)",
+          "especie_corta": "Tiburón azul",
+          "nombre_cientifico": "Prionace glauca",
+          "sinonimos_busqueda": "Tiburón azul, chiri, tiburón, tintorera",
+          "talla": "MEDIANO",
+          "precio": 7.0,
+          "precio_mostrar": "S/ 7.00",
+          "hora": "08:11",
+          "fecha": "30/11/2026",
+          "hora_mostrar": "Ayer 08:11"
+        }
+      ]
     },
     "HUARMEY": {
       "nombre_puerto": "HUARMEY",
@@ -275,21 +726,215 @@
       "nombre_puerto": "LA CRUZ",
       "departamento": "TUMBES",
       "region": "COSTA",
-      "ultima_fecha_muestreo": null,
-      "ultima_hora_muestreo": null,
-      "estado_puerto": "Sin reportes recientes",
-      "estado_puerto_con_hora": "Sin reportes recientes",
-      "precios": []
+      "ultima_fecha_muestreo": "30/11/2026",
+      "ultima_hora_muestreo": "12:35",
+      "estado_puerto": "Actualizado hasta ayer 30",
+      "estado_puerto_con_hora": "Actualizado hasta ayer 30 (12:35)",
+      "precios": [
+        {
+          "especie_mostrar": "Bereche",
+          "especie_corta": "Bereche",
+          "nombre_cientifico": "Larimus pacificus",
+          "sinonimos_busqueda": "Bereche",
+          "talla": "STANDAR",
+          "precio": 2.0,
+          "precio_mostrar": "S/ 2.00",
+          "hora": "12:33",
+          "fecha": "30/11/2026",
+          "hora_mostrar": "Ayer 12:33"
+        },
+        {
+          "especie_mostrar": "Cabrilla (Mediano)",
+          "especie_corta": "Cabrilla",
+          "nombre_cientifico": "Paralabrax humeralis",
+          "sinonimos_busqueda": "Cabrilla, cagálo, bagalo, cabrilla comun",
+          "talla": "MEDIANO",
+          "precio": 8.0,
+          "precio_mostrar": "S/ 8.00",
+          "hora": "12:33",
+          "fecha": "30/11/2026",
+          "hora_mostrar": "Ayer 12:33"
+        },
+        {
+          "especie_mostrar": "Cachema (Grande)",
+          "especie_corta": "Cachema",
+          "nombre_cientifico": "Cynoscion analis",
+          "sinonimos_busqueda": "Cachema, ayanque, ayangue",
+          "talla": "GRANDE",
+          "precio": 6.0,
+          "precio_mostrar": "S/ 6.00",
+          "hora": "12:35",
+          "fecha": "30/11/2026",
+          "hora_mostrar": "Ayer 12:35"
+        },
+        {
+          "especie_mostrar": "Chiri",
+          "especie_corta": "Chiri",
+          "nombre_cientifico": "Peprilus medius",
+          "sinonimos_busqueda": "Chiri, palometa, cometrapo, pampano, pampanito",
+          "talla": "STANDAR",
+          "precio": 6.0,
+          "precio_mostrar": "S/ 6.00",
+          "hora": "12:35",
+          "fecha": "30/11/2026",
+          "hora_mostrar": "Ayer 12:35"
+        },
+        {
+          "especie_mostrar": "Congrio aleta pintada (Grande)",
+          "especie_corta": "Congrio aleta pintada",
+          "nombre_cientifico": "Lepophidium negropinna",
+          "sinonimos_busqueda": "Congrio aleta pintada, congrio gato, congrio perlita",
+          "talla": "GRANDE",
+          "precio": 10.0,
+          "precio_mostrar": "S/ 10.00",
+          "hora": "12:34",
+          "fecha": "30/11/2026",
+          "hora_mostrar": "Ayer 12:34"
+        },
+        {
+          "especie_mostrar": "Congrio aleta pintada (Pequeño)",
+          "especie_corta": "Congrio aleta pintada",
+          "nombre_cientifico": "Lepophidium negropinna",
+          "sinonimos_busqueda": "Congrio aleta pintada, congrio gato, congrio perlita",
+          "talla": "PEQUEÑO",
+          "precio": 6.0,
+          "precio_mostrar": "S/ 6.00",
+          "hora": "12:34",
+          "fecha": "30/11/2026",
+          "hora_mostrar": "Ayer 12:34"
+        },
+        {
+          "especie_mostrar": "Espejo (Mediano)",
+          "especie_corta": "Espejo",
+          "nombre_cientifico": "Selene peruviana",
+          "sinonimos_busqueda": "Espejo, pampanito, jorobadito, pámpano, reloj",
+          "talla": "MEDIANO",
+          "precio": 1.5,
+          "precio_mostrar": "S/ 1.50",
+          "hora": "12:34",
+          "fecha": "30/11/2026",
+          "hora_mostrar": "Ayer 12:34"
+        },
+        {
+          "especie_mostrar": "Guitarra común (Grande)",
+          "especie_corta": "Guitarra común",
+          "nombre_cientifico": "Pseudobatos planiceps",
+          "sinonimos_busqueda": "Guitarra común, guitarra",
+          "talla": "GRANDE",
+          "precio": 5.0,
+          "precio_mostrar": "S/ 5.00",
+          "hora": "12:33",
+          "fecha": "30/11/2026",
+          "hora_mostrar": "Ayer 12:33"
+        },
+        {
+          "especie_mostrar": "Langostino café",
+          "especie_corta": "Langostino café",
+          "nombre_cientifico": "Penaeus (Farfantepenaeus) californiensis",
+          "sinonimos_busqueda": "Langostino café",
+          "talla": "STANDAR",
+          "precio": 8.0,
+          "precio_mostrar": "S/ 8.00",
+          "hora": "12:35",
+          "fecha": "30/11/2026",
+          "hora_mostrar": "Ayer 12:35"
+        },
+        {
+          "especie_mostrar": "Lenguado común",
+          "especie_corta": "Lenguado común",
+          "nombre_cientifico": "Paralichthys adspersus",
+          "sinonimos_busqueda": "Lenguado común, lenguado, lenguado fino",
+          "talla": "STANDAR",
+          "precio": 25.0,
+          "precio_mostrar": "S/ 25.00",
+          "hora": "12:33",
+          "fecha": "30/11/2026",
+          "hora_mostrar": "Ayer 12:33"
+        },
+        {
+          "especie_mostrar": "Lenguado de cuatro ocelos",
+          "especie_corta": "Lenguado de cuatro ocelos",
+          "nombre_cientifico": "Hippoglossina tetrophthalma",
+          "sinonimos_busqueda": "Lenguado de cuatro ocelos, lenguado cuatro ojos",
+          "talla": "STANDAR",
+          "precio": 6.0,
+          "precio_mostrar": "S/ 6.00",
+          "hora": "12:31",
+          "fecha": "30/11/2026",
+          "hora_mostrar": "Ayer 12:31"
+        },
+        {
+          "especie_mostrar": "Pampanito",
+          "especie_corta": "Pampanito",
+          "nombre_cientifico": "Peprilus snyderi",
+          "sinonimos_busqueda": "Pampanito, chiri, palometa, chiri lomo negro",
+          "talla": "STANDAR",
+          "precio": 7.0,
+          "precio_mostrar": "S/ 7.00",
+          "hora": "12:33",
+          "fecha": "30/11/2026",
+          "hora_mostrar": "Ayer 12:33"
+        },
+        {
+          "especie_mostrar": "Peje blanco (Mediano)",
+          "especie_corta": "Peje blanco",
+          "nombre_cientifico": "Caulolatilus affinis",
+          "sinonimos_busqueda": "Peje blanco, cabezón, blanquillo",
+          "talla": "MEDIANO",
+          "precio": 8.0,
+          "precio_mostrar": "S/ 8.00",
+          "hora": "12:34",
+          "fecha": "30/11/2026",
+          "hora_mostrar": "Ayer 12:34"
+        },
+        {
+          "especie_mostrar": "Perela",
+          "especie_corta": "Perela",
+          "nombre_cientifico": "Paralabrax callaensis",
+          "sinonimos_busqueda": "Perela, cabrilla perela, cabrilla fina, cágalo, muñe, muñi",
+          "talla": "STANDAR",
+          "precio": 15.0,
+          "precio_mostrar": "S/ 15.00",
+          "hora": "12:34",
+          "fecha": "30/11/2026",
+          "hora_mostrar": "Ayer 12:34"
+        },
+        {
+          "especie_mostrar": "Princesa (Pequeño)",
+          "especie_corta": "Princesa",
+          "nombre_cientifico": "Hemanthias signifer",
+          "sinonimos_busqueda": "Princesa, doncella",
+          "talla": "PEQUEÑO",
+          "precio": 5.0,
+          "precio_mostrar": "S/ 5.00",
+          "hora": "12:34",
+          "fecha": "30/11/2026",
+          "hora_mostrar": "Ayer 12:34"
+        }
+      ]
     },
     "LA PLANCHADA": {
       "nombre_puerto": "LA PLANCHADA",
       "departamento": "AREQUIPA",
       "region": "COSTA",
-      "ultima_fecha_muestreo": null,
-      "ultima_hora_muestreo": null,
-      "estado_puerto": "Sin reportes recientes",
-      "estado_puerto_con_hora": "Sin reportes recientes",
-      "precios": []
+      "ultima_fecha_muestreo": "30/11/2026",
+      "ultima_hora_muestreo": "08:12",
+      "estado_puerto": "Actualizado hasta ayer 30",
+      "estado_puerto_con_hora": "Actualizado hasta ayer 30 (08:12)",
+      "precios": [
+        {
+          "especie_mostrar": "Barrilete negro",
+          "especie_corta": "Barrilete negro",
+          "nombre_cientifico": "Auxis rochei",
+          "sinonimos_busqueda": "Barrilete negro, tamborin, melva, fragata, botellita",
+          "talla": "STANDAR",
+          "precio": 1.4,
+          "precio_mostrar": "S/ 1.40",
+          "hora": "08:12",
+          "fecha": "30/11/2026",
+          "hora_mostrar": "Ayer 08:12"
+        }
+      ]
     },
     "LA PUNTILLA": {
       "nombre_puerto": "LA PUNTILLA",
@@ -335,11 +980,72 @@
       "nombre_puerto": "LOMAS",
       "departamento": "AREQUIPA",
       "region": "COSTA",
-      "ultima_fecha_muestreo": null,
-      "ultima_hora_muestreo": null,
-      "estado_puerto": "Sin reportes recientes",
-      "estado_puerto_con_hora": "Sin reportes recientes",
-      "precios": []
+      "ultima_fecha_muestreo": "01/12/2026",
+      "ultima_hora_muestreo": "08:11",
+      "estado_puerto": "Actualizado hasta hoy 1",
+      "estado_puerto_con_hora": "Actualizado hasta hoy 1 (08:11)",
+      "precios": [
+        {
+          "especie_mostrar": "Ovas de volador",
+          "especie_corta": "Ovas de volador",
+          "nombre_cientifico": "Ovas de volador, Cau cau",
+          "sinonimos_busqueda": "Ovas de volador, Cau cau",
+          "talla": "STANDAR",
+          "precio": 50.0,
+          "precio_mostrar": "S/ 50.00",
+          "hora": "08:11",
+          "fecha": "01/12/2026",
+          "hora_mostrar": "Hoy 08:11"
+        },
+        {
+          "especie_mostrar": "Bonito",
+          "especie_corta": "Bonito",
+          "nombre_cientifico": "Sarda chiliensis",
+          "sinonimos_busqueda": "Bonito, chauchilla, cerrajon, mono, marrajo",
+          "talla": "STANDAR",
+          "precio": 10.0,
+          "precio_mostrar": "S/ 10.00",
+          "hora": "08:09",
+          "fecha": "30/11/2026",
+          "hora_mostrar": "Ayer 08:09"
+        },
+        {
+          "especie_mostrar": "Perico",
+          "especie_corta": "Perico",
+          "nombre_cientifico": "Coryphaena hippurus",
+          "sinonimos_busqueda": "Perico, dorado",
+          "talla": "STANDAR",
+          "precio": 10.0,
+          "precio_mostrar": "S/ 10.00",
+          "hora": "12:05",
+          "fecha": "30/11/2026",
+          "hora_mostrar": "Ayer 12:05"
+        },
+        {
+          "especie_mostrar": "Pez espada",
+          "especie_corta": "Pez espada",
+          "nombre_cientifico": "Xiphias gladius",
+          "sinonimos_busqueda": "Pez espada, espada",
+          "talla": "STANDAR",
+          "precio": 15.0,
+          "precio_mostrar": "S/ 15.00",
+          "hora": "12:05",
+          "fecha": "30/11/2026",
+          "hora_mostrar": "Ayer 12:05"
+        },
+        {
+          "especie_mostrar": "Tiburón azul",
+          "especie_corta": "Tiburón azul",
+          "nombre_cientifico": "Prionace glauca",
+          "sinonimos_busqueda": "Tiburón azul, chiri, tiburón, tintorera",
+          "talla": "STANDAR",
+          "precio": 3.5,
+          "precio_mostrar": "S/ 3.50",
+          "hora": "12:05",
+          "fecha": "30/11/2026",
+          "hora_mostrar": "Ayer 12:05"
+        }
+      ]
     },
     "LOS CHIMUS": {
       "nombre_puerto": "LOS CHIMUS",
@@ -525,11 +1231,36 @@
       "nombre_puerto": "QUILCA",
       "departamento": "AREQUIPA",
       "region": "COSTA",
-      "ultima_fecha_muestreo": null,
-      "ultima_hora_muestreo": null,
-      "estado_puerto": "Sin reportes recientes",
-      "estado_puerto_con_hora": "Sin reportes recientes",
-      "precios": []
+      "ultima_fecha_muestreo": "01/12/2026",
+      "ultima_hora_muestreo": "08:25",
+      "estado_puerto": "Actualizado hasta hoy 1",
+      "estado_puerto_con_hora": "Actualizado hasta hoy 1 (08:25)",
+      "precios": [
+        {
+          "especie_mostrar": "Ovas de volador",
+          "especie_corta": "Ovas de volador",
+          "nombre_cientifico": "Ovas de volador, Cau cau",
+          "sinonimos_busqueda": "Ovas de volador, Cau cau",
+          "talla": "STANDAR",
+          "precio": 43.0,
+          "precio_mostrar": "S/ 43.00",
+          "hora": "08:25",
+          "fecha": "01/12/2026",
+          "hora_mostrar": "Hoy 08:25"
+        },
+        {
+          "especie_mostrar": "Perico",
+          "especie_corta": "Perico",
+          "nombre_cientifico": "Coryphaena hippurus",
+          "sinonimos_busqueda": "Perico, dorado",
+          "talla": "STANDAR",
+          "precio": 18.0,
+          "precio_mostrar": "S/ 18.00",
+          "hora": "08:25",
+          "fecha": "01/12/2026",
+          "hora_mostrar": "Hoy 08:25"
+        }
+      ]
     },
     "RANCHERIO": {
       "nombre_puerto": "RANCHERIO",
@@ -565,11 +1296,72 @@
       "nombre_puerto": "SAN ANDRES",
       "departamento": "ICA",
       "region": "COSTA",
-      "ultima_fecha_muestreo": null,
-      "ultima_hora_muestreo": null,
-      "estado_puerto": "Sin reportes recientes",
-      "estado_puerto_con_hora": "Sin reportes recientes",
-      "precios": []
+      "ultima_fecha_muestreo": "30/11/2026",
+      "ultima_hora_muestreo": "08:16",
+      "estado_puerto": "Actualizado hasta ayer 30",
+      "estado_puerto_con_hora": "Actualizado hasta ayer 30 (08:16)",
+      "precios": [
+        {
+          "especie_mostrar": "Cachema (Grande)",
+          "especie_corta": "Cachema",
+          "nombre_cientifico": "Cynoscion analis",
+          "sinonimos_busqueda": "Cachema, ayanque, ayangue",
+          "talla": "GRANDE",
+          "precio": 12.0,
+          "precio_mostrar": "S/ 12.00",
+          "hora": "08:16",
+          "fecha": "30/11/2026",
+          "hora_mostrar": "Ayer 08:16"
+        },
+        {
+          "especie_mostrar": "Coco (Pequeño)",
+          "especie_corta": "Coco",
+          "nombre_cientifico": "Paralonchurus peruanus",
+          "sinonimos_busqueda": "Coco, suco, roncador, coco dorado, lambe coco, chula",
+          "talla": "PEQUEÑO",
+          "precio": 6.0,
+          "precio_mostrar": "S/ 6.00",
+          "hora": "08:16",
+          "fecha": "30/11/2026",
+          "hora_mostrar": "Ayer 08:16"
+        },
+        {
+          "especie_mostrar": "Mismis (Mediano)",
+          "especie_corta": "Mismis",
+          "nombre_cientifico": "Menticirrhus ophicephalus",
+          "sinonimos_busqueda": "Mismis, misho, bobo, miscuy",
+          "talla": "MEDIANO",
+          "precio": 18.5,
+          "precio_mostrar": "S/ 18.50",
+          "hora": "08:16",
+          "fecha": "30/11/2026",
+          "hora_mostrar": "Ayer 08:16"
+        },
+        {
+          "especie_mostrar": "Pámpano (Grande)",
+          "especie_corta": "Pámpano",
+          "nombre_cientifico": "Trachinotus paitensis",
+          "sinonimos_busqueda": "Pámpano, pampanito, cometrapo, palometa",
+          "talla": "GRANDE",
+          "precio": 24.0,
+          "precio_mostrar": "S/ 24.00",
+          "hora": "08:16",
+          "fecha": "30/11/2026",
+          "hora_mostrar": "Ayer 08:16"
+        },
+        {
+          "especie_mostrar": "Pota",
+          "especie_corta": "Pota",
+          "nombre_cientifico": "Dosidicus gigas",
+          "sinonimos_busqueda": "Pota, calamar gigante",
+          "talla": "STANDAR",
+          "precio": 3.8,
+          "precio_mostrar": "S/ 3.80",
+          "hora": "08:16",
+          "fecha": "30/11/2026",
+          "hora_mostrar": "Ayer 08:16"
+        }
+      ]
     },
     "SAN JOSE": {
       "nombre_puerto": "SAN JOSE",
@@ -605,11 +1397,156 @@
       "nombre_puerto": "SUPE",
       "departamento": "LIMA",
       "region": "COSTA",
-      "ultima_fecha_muestreo": null,
-      "ultima_hora_muestreo": null,
-      "estado_puerto": "Sin reportes recientes",
-      "estado_puerto_con_hora": "Sin reportes recientes",
-      "precios": []
+      "ultima_fecha_muestreo": "01/12/2026",
+      "ultima_hora_muestreo": "08:30",
+      "estado_puerto": "Actualizado hasta hoy 1",
+      "estado_puerto_con_hora": "Actualizado hasta hoy 1 (08:30)",
+      "precios": [
+        {
+          "especie_mostrar": "Bonito (Grande)",
+          "especie_corta": "Bonito",
+          "nombre_cientifico": "Sarda chiliensis",
+          "sinonimos_busqueda": "Bonito, chauchilla, cerrajon, mono, marrajo",
+          "talla": "GRANDE",
+          "precio": 8.0,
+          "precio_mostrar": "S/ 8.00",
+          "hora": "08:28",
+          "fecha": "01/12/2026",
+          "hora_mostrar": "Hoy 08:28"
+        },
+        {
+          "especie_mostrar": "Cachema (Grande)",
+          "especie_corta": "Cachema",
+          "nombre_cientifico": "Cynoscion analis",
+          "sinonimos_busqueda": "Cachema, ayanque, ayangue",
+          "talla": "GRANDE",
+          "precio": 12.0,
+          "precio_mostrar": "S/ 12.00",
+          "hora": "08:28",
+          "fecha": "01/12/2026",
+          "hora_mostrar": "Hoy 08:28"
+        },
+        {
+          "especie_mostrar": "Coco (Mediano)",
+          "especie_corta": "Coco",
+          "nombre_cientifico": "Paralonchurus peruanus",
+          "sinonimos_busqueda": "Coco, suco, roncador, coco dorado, lambe coco, chula",
+          "talla": "MEDIANO",
+          "precio": 9.0,
+          "precio_mostrar": "S/ 9.00",
+          "hora": "08:29",
+          "fecha": "01/12/2026",
+          "hora_mostrar": "Hoy 08:29"
+        },
+        {
+          "especie_mostrar": "Lisa (Grande)",
+          "especie_corta": "Lisa",
+          "nombre_cientifico": "Mugil cephalus",
+          "sinonimos_busqueda": "Lisa, lisa común, comebarro, lisa rayada",
+          "talla": "GRANDE",
+          "precio": 12.0,
+          "precio_mostrar": "S/ 12.00",
+          "hora": "08:30",
+          "fecha": "01/12/2026",
+          "hora_mostrar": "Hoy 08:30"
+        },
+        {
+          "especie_mostrar": "Lorna (Mediano)",
+          "especie_corta": "Lorna",
+          "nombre_cientifico": "Callaus deliciosa",
+          "sinonimos_busqueda": "Lorna, cholo, roncacho, losna",
+          "talla": "MEDIANO",
+          "precio": 9.0,
+          "precio_mostrar": "S/ 9.00",
+          "hora": "08:30",
+          "fecha": "01/12/2026",
+          "hora_mostrar": "Hoy 08:30"
+        },
+        {
+          "especie_mostrar": "Pampanito (Mediano)",
+          "especie_corta": "Pampanito",
+          "nombre_cientifico": "Peprilus snyderi",
+          "sinonimos_busqueda": "Pampanito, chiri, palometa, chiri lomo negro",
+          "talla": "MEDIANO",
+          "precio": 6.0,
+          "precio_mostrar": "S/ 6.00",
+          "hora": "08:29",
+          "fecha": "01/12/2026",
+          "hora_mostrar": "Hoy 08:29"
+        },
+        {
+          "especie_mostrar": "Pámpano (Mediano)",
+          "especie_corta": "Pámpano",
+          "nombre_cientifico": "Trachinotus paitensis",
+          "sinonimos_busqueda": "Pámpano, pampanito, cometrapo, palometa",
+          "talla": "MEDIANO",
+          "precio": 22.0,
+          "precio_mostrar": "S/ 22.00",
+          "hora": "08:29",
+          "fecha": "01/12/2026",
+          "hora_mostrar": "Hoy 08:29"
+        },
+        {
+          "especie_mostrar": "Sierra (Mediano)",
+          "especie_corta": "Sierra",
+          "nombre_cientifico": "Scomberomorus sierra",
+          "sinonimos_busqueda": "Sierra, verle",
+          "talla": "MEDIANO",
+          "precio": 12.0,
+          "precio_mostrar": "S/ 12.00",
+          "hora": "08:30",
+          "fecha": "01/12/2026",
+          "hora_mostrar": "Hoy 08:30"
+        },
+        {
+          "especie_mostrar": "Tiburón martillo (Mediano)",
+          "especie_corta": "Tiburón martillo",
+          "nombre_cientifico": "Sphyrna zygaena",
+          "sinonimos_busqueda": "Tiburón martillo, cruceta",
+          "talla": "MEDIANO",
+          "precio": 14.0,
+          "precio_mostrar": "S/ 14.00",
+          "hora": "08:28",
+          "fecha": "01/12/2026",
+          "hora_mostrar": "Hoy 08:28"
+        },
+        {
+          "especie_mostrar": "Machete (Grande)",
+          "especie_corta": "Machete",
+          "nombre_cientifico": "Ethmidium maculatum",
+          "sinonimos_busqueda": "Machete, machetillo, machuelo",
+          "talla": "GRANDE",
+          "precio": 4.0,
+          "precio_mostrar": "S/ 4.00",
+          "hora": "08:00",
+          "fecha": "30/11/2026",
+          "hora_mostrar": "Ayer 08:00"
+        },
+        {
+          "especie_mostrar": "Perico (Mediano)",
+          "especie_corta": "Perico",
+          "nombre_cientifico": "Coryphaena hippurus",
+          "sinonimos_busqueda": "Perico, dorado",
+          "talla": "MEDIANO",
+          "precio": 15.0,
+          "precio_mostrar": "S/ 15.00",
+          "hora": "08:00",
+          "fecha": "30/11/2026",
+          "hora_mostrar": "Ayer 08:00"
+        },
+        {
+          "especie_mostrar": "Raya águila chilena (Mediano)",
+          "especie_corta": "Raya águila chilena",
+          "nombre_cientifico": "Myliobatis chilensis",
+          "sinonimos_busqueda": "Raya águila chilena, raya águila, peje águila",
+          "talla": "MEDIANO",
+          "precio": 5.0,
+          "precio_mostrar": "S/ 5.00",
+          "hora": "07:59",
+          "fecha": "30/11/2026",
+          "hora_mostrar": "Ayer 07:59"
+        }
+      ]
     },
     "TALARA": {
       "nombre_puerto": "TALARA",
@@ -635,11 +1572,36 @@
       "nombre_puerto": "VEGUETA",
       "departamento": "LIMA",
       "region": "COSTA",
-      "ultima_fecha_muestreo": null,
-      "ultima_hora_muestreo": null,
-      "estado_puerto": "Sin reportes recientes",
-      "estado_puerto_con_hora": "Sin reportes recientes",
-      "precios": []
+      "ultima_fecha_muestreo": "01/12/2026",
+      "ultima_hora_muestreo": "08:32",
+      "estado_puerto": "Actualizado hasta hoy 1",
+      "estado_puerto_con_hora": "Actualizado hasta hoy 1 (08:32)",
+      "precios": [
+        {
+          "especie_mostrar": "Cachema",
+          "especie_corta": "Cachema",
+          "nombre_cientifico": "Cynoscion analis",
+          "sinonimos_busqueda": "Cachema, ayanque, ayangue",
+          "talla": "STANDAR",
+          "precio": 14.0,
+          "precio_mostrar": "S/ 14.00",
+          "hora": "08:32",
+          "fecha": "01/12/2026",
+          "hora_mostrar": "Hoy 08:32"
+        },
+        {
+          "especie_mostrar": "Bonito",
+          "especie_corta": "Bonito",
+          "nombre_cientifico": "Sarda chiliensis",
+          "sinonimos_busqueda": "Bonito, chauchilla, cerrajon, mono, marrajo",
+          "talla": "STANDAR",
+          "precio": 13.0,
+          "precio_mostrar": "S/ 13.00",
+          "hora": "08:11",
+          "fecha": "30/11/2026",
+          "hora_mostrar": "Ayer 08:11"
+        }
+      ]
     },
     "YACILA": {
       "nombre_puerto": "YACILA",
@@ -655,11 +1617,48 @@
       "nombre_puerto": "ZORRITOS",
       "departamento": "TUMBES",
       "region": "COSTA",
-      "ultima_fecha_muestreo": null,
-      "ultima_hora_muestreo": null,
-      "estado_puerto": "Sin reportes recientes",
-      "estado_puerto_con_hora": "Sin reportes recientes",
-      "precios": []
+      "ultima_fecha_muestreo": "30/11/2026",
+      "ultima_hora_muestreo": "12:31",
+      "estado_puerto": "Actualizado hasta ayer 30",
+      "estado_puerto_con_hora": "Actualizado hasta ayer 30 (12:31)",
+      "precios": [
+        {
+          "especie_mostrar": "Barracuda",
+          "especie_corta": "Barracuda",
+          "nombre_cientifico": "Sphyraena ensis",
+          "sinonimos_busqueda": "Barracuda, picuda, agujilla",
+          "talla": "STANDAR",
+          "precio": 7.5,
+          "precio_mostrar": "S/ 7.50",
+          "hora": "12:30",
+          "fecha": "30/11/2026",
+          "hora_mostrar": "Ayer 12:30"
+        },
+        {
+          "especie_mostrar": "Espejo",
+          "especie_corta": "Espejo",
+          "nombre_cientifico": "Selene peruviana",
+          "sinonimos_busqueda": "Espejo, pampanito, jorobadito, pámpano, reloj",
+          "talla": "STANDAR",
+          "precio": 1.5,
+          "precio_mostrar": "S/ 1.50",
+          "hora": "12:31",
+          "fecha": "30/11/2026",
+          "hora_mostrar": "Ayer 12:31"
+        },
+        {
+          "especie_mostrar": "Periche",
+          "especie_corta": "Periche",
+          "nombre_cientifico": "Diapterus peruvianus",
+          "sinonimos_busqueda": "Periche",
+          "talla": "STANDAR",
+          "precio": 2.5,
+          "precio_mostrar": "S/ 2.50",
+          "hora": "12:31",
+          "fecha": "30/11/2026",
+          "hora_mostrar": "Ayer 12:31"
+        }
+      ]
     }
   }
 }
