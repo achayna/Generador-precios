@@ -1,11 +1,11 @@
 {
-  "estado_actualizacion": "Actualizado hasta ayer 7",
-  "estado_actualizacion_con_hora": "Actualizado hasta ayer 7 (15:56)",
-  "actualizado_peru": "Actualizado hasta ayer 7",
+  "estado_actualizacion": "Actualizado hasta el 07/12",
+  "estado_actualizacion_con_hora": "Actualizado hasta el 07/12 (15:56)",
+  "actualizado_peru": "Actualizado hasta el 07/12",
   "ultima_fecha_datos": "07/12/2026",
   "ultima_hora_datos": "15:56",
-  "ultima_revision_sistema": "08/12/2026 19:16",
-  "actualizado_iso": "2026-12-08T19:16:44-05:00",
+  "ultima_revision_sistema": "09/12/2026 02:24",
+  "actualizado_iso": "2026-12-09T02:24:26-05:00",
   "ventana_dias": 3,
   "total_puertos": 65,
   "puertos_con_datos": 7,
@@ -17,8 +17,8 @@
       "region": "COSTA",
       "ultima_fecha_muestreo": "07/12/2026",
       "ultima_hora_muestreo": "12:50",
-      "estado_puerto": "Actualizado hasta ayer 7",
-      "estado_puerto_con_hora": "Actualizado hasta ayer 7 (12:50)",
+      "estado_puerto": "Actualizado hasta el 07/12",
+      "estado_puerto_con_hora": "Actualizado hasta el 07/12 (12:50)",
       "precios": [
         {
           "especie_mostrar": "Langosta (Grande)",
@@ -30,7 +30,7 @@
           "precio_mostrar": "S/ 30.00",
           "hora": "12:50",
           "fecha": "07/12/2026",
-          "hora_mostrar": "Ayer 12:50"
+          "hora_mostrar": "07/12 12:50"
         },
         {
           "especie_mostrar": "Langosta (Mediano)",
@@ -42,7 +42,7 @@
           "precio_mostrar": "S/ 20.00",
           "hora": "12:50",
           "fecha": "07/12/2026",
-          "hora_mostrar": "Ayer 12:50"
+          "hora_mostrar": "07/12 12:50"
         }
       ]
     },
@@ -152,8 +152,8 @@
       "region": "COSTA",
       "ultima_fecha_muestreo": "07/12/2026",
       "ultima_hora_muestreo": "08:16",
-      "estado_puerto": "Actualizado hasta ayer 7",
-      "estado_puerto_con_hora": "Actualizado hasta ayer 7 (08:16)",
+      "estado_puerto": "Actualizado hasta el 07/12",
+      "estado_puerto_con_hora": "Actualizado hasta el 07/12 (08:16)",
       "precios": [
         {
           "especie_mostrar": "Bonito (Mediano)",
@@ -165,7 +165,7 @@
           "precio_mostrar": "S/ 12.00",
           "hora": "08:14",
           "fecha": "07/12/2026",
-          "hora_mostrar": "Ayer 08:14"
+          "hora_mostrar": "07/12 08:14"
         },
         {
           "especie_mostrar": "Pámpano (Mediano)",
@@ -177,7 +177,7 @@
           "precio_mostrar": "S/ 20.00",
           "hora": "08:15",
           "fecha": "07/12/2026",
-          "hora_mostrar": "Ayer 08:15"
+          "hora_mostrar": "07/12 08:15"
         },
         {
           "especie_mostrar": "Tiburón martillo (Pequeño)",
@@ -189,7 +189,7 @@
           "precio_mostrar": "S/ 13.00",
           "hora": "08:16",
           "fecha": "07/12/2026",
-          "hora_mostrar": "Ayer 08:16"
+          "hora_mostrar": "07/12 08:16"
         }
       ]
     },
@@ -289,8 +289,8 @@
       "region": "COSTA",
       "ultima_fecha_muestreo": "07/12/2026",
       "ultima_hora_muestreo": "08:25",
-      "estado_puerto": "Actualizado hasta ayer 7",
-      "estado_puerto_con_hora": "Actualizado hasta ayer 7 (08:25)",
+      "estado_puerto": "Actualizado hasta el 07/12",
+      "estado_puerto_con_hora": "Actualizado hasta el 07/12 (08:25)",
       "precios": [
         {
           "especie_mostrar": "Bonito (Grande)",
@@ -302,7 +302,7 @@
           "precio_mostrar": "S/ 12.00",
           "hora": "08:22",
           "fecha": "07/12/2026",
-          "hora_mostrar": "Ayer 08:22"
+          "hora_mostrar": "07/12 08:22"
         },
         {
           "especie_mostrar": "Cachema (Mediano)",
@@ -314,7 +314,7 @@
           "precio_mostrar": "S/ 12.00",
           "hora": "08:22",
           "fecha": "07/12/2026",
-          "hora_mostrar": "Ayer 08:22"
+          "hora_mostrar": "07/12 08:22"
         },
         {
           "especie_mostrar": "Cangrejo violáceo (Mediano)",
@@ -326,7 +326,7 @@
           "precio_mostrar": "S/ 9.00",
           "hora": "08:23",
           "fecha": "07/12/2026",
-          "hora_mostrar": "Ayer 08:23"
+          "hora_mostrar": "07/12 08:23"
         },
         {
           "especie_mostrar": "Lorna (Pequeño)",
@@ -338,7 +338,7 @@
           "precio_mostrar": "S/ 6.00",
           "hora": "08:23",
           "fecha": "07/12/2026",
-          "hora_mostrar": "Ayer 08:23"
+          "hora_mostrar": "07/12 08:23"
         },
         {
           "especie_mostrar": "Pámpano (Grande)",
@@ -350,7 +350,7 @@
           "precio_mostrar": "S/ 20.00",
           "hora": "08:25",
           "fecha": "07/12/2026",
-          "hora_mostrar": "Ayer 08:25"
+          "hora_mostrar": "07/12 08:25"
         },
         {
           "especie_mostrar": "Sierra (Mediano)",
@@ -362,7 +362,7 @@
           "precio_mostrar": "S/ 12.00",
           "hora": "08:24",
           "fecha": "07/12/2026",
-          "hora_mostrar": "Ayer 08:24"
+          "hora_mostrar": "07/12 08:24"
         }
       ]
     },
@@ -622,8 +622,8 @@
       "region": "COSTA",
       "ultima_fecha_muestreo": "07/12/2026",
       "ultima_hora_muestreo": "08:39",
-      "estado_puerto": "Actualizado hasta ayer 7",
-      "estado_puerto_con_hora": "Actualizado hasta ayer 7 (08:39)",
+      "estado_puerto": "Actualizado hasta el 07/12",
+      "estado_puerto_con_hora": "Actualizado hasta el 07/12 (08:39)",
       "precios": [
         {
           "especie_mostrar": "Cabrilla (Grande)",
@@ -635,7 +635,7 @@
           "precio_mostrar": "S/ 23.00",
           "hora": "08:39",
           "fecha": "07/12/2026",
-          "hora_mostrar": "Ayer 08:39"
+          "hora_mostrar": "07/12 08:39"
         },
         {
           "especie_mostrar": "Cabrilla (Mediano)",
@@ -647,7 +647,7 @@
           "precio_mostrar": "S/ 20.00",
           "hora": "08:39",
           "fecha": "07/12/2026",
-          "hora_mostrar": "Ayer 08:39"
+          "hora_mostrar": "07/12 08:39"
         },
         {
           "especie_mostrar": "Cabrilla (Pequeño)",
@@ -659,7 +659,7 @@
           "precio_mostrar": "S/ 17.00",
           "hora": "08:39",
           "fecha": "07/12/2026",
-          "hora_mostrar": "Ayer 08:39"
+          "hora_mostrar": "07/12 08:39"
         }
       ]
     },
@@ -779,8 +779,8 @@
       "region": "COSTA",
       "ultima_fecha_muestreo": "07/12/2026",
       "ultima_hora_muestreo": "08:20",
-      "estado_puerto": "Actualizado hasta ayer 7",
-      "estado_puerto_con_hora": "Actualizado hasta ayer 7 (08:20)",
+      "estado_puerto": "Actualizado hasta el 07/12",
+      "estado_puerto_con_hora": "Actualizado hasta el 07/12 (08:20)",
       "precios": [
         {
           "especie_mostrar": "Bonito (Grande)",
@@ -792,7 +792,7 @@
           "precio_mostrar": "S/ 9.00",
           "hora": "08:17",
           "fecha": "07/12/2026",
-          "hora_mostrar": "Ayer 08:17"
+          "hora_mostrar": "07/12 08:17"
         },
         {
           "especie_mostrar": "Cachema (Grande)",
@@ -804,7 +804,7 @@
           "precio_mostrar": "S/ 11.00",
           "hora": "08:17",
           "fecha": "07/12/2026",
-          "hora_mostrar": "Ayer 08:17"
+          "hora_mostrar": "07/12 08:17"
         },
         {
           "especie_mostrar": "Coco (Mediano)",
@@ -816,7 +816,7 @@
           "precio_mostrar": "S/ 8.00",
           "hora": "08:18",
           "fecha": "07/12/2026",
-          "hora_mostrar": "Ayer 08:18"
+          "hora_mostrar": "07/12 08:18"
         },
         {
           "especie_mostrar": "Lisa (Grande)",
@@ -828,7 +828,7 @@
           "precio_mostrar": "S/ 20.00",
           "hora": "08:19",
           "fecha": "07/12/2026",
-          "hora_mostrar": "Ayer 08:19"
+          "hora_mostrar": "07/12 08:19"
         },
         {
           "especie_mostrar": "Lorna (Mediano)",
@@ -840,7 +840,7 @@
           "precio_mostrar": "S/ 7.00",
           "hora": "08:19",
           "fecha": "07/12/2026",
-          "hora_mostrar": "Ayer 08:19"
+          "hora_mostrar": "07/12 08:19"
         },
         {
           "especie_mostrar": "Tiburón martillo (Mediano)",
@@ -852,7 +852,7 @@
           "precio_mostrar": "S/ 10.00",
           "hora": "08:20",
           "fecha": "07/12/2026",
-          "hora_mostrar": "Ayer 08:20"
+          "hora_mostrar": "07/12 08:20"
         }
       ]
     },
@@ -882,8 +882,8 @@
       "region": "COSTA",
       "ultima_fecha_muestreo": "07/12/2026",
       "ultima_hora_muestreo": "11:00",
-      "estado_puerto": "Actualizado hasta ayer 7",
-      "estado_puerto_con_hora": "Actualizado hasta ayer 7 (11:00)",
+      "estado_puerto": "Actualizado hasta el 07/12",
+      "estado_puerto_con_hora": "Actualizado hasta el 07/12 (11:00)",
       "precios": [
         {
           "especie_mostrar": "Cachema",
@@ -895,7 +895,7 @@
           "precio_mostrar": "S/ 12.00",
           "hora": "11:00",
           "fecha": "07/12/2026",
-          "hora_mostrar": "Ayer 11:00"
+          "hora_mostrar": "07/12 11:00"
         }
       ]
     },
@@ -915,8 +915,8 @@
       "region": "COSTA",
       "ultima_fecha_muestreo": "07/12/2026",
       "ultima_hora_muestreo": "15:56",
-      "estado_puerto": "Actualizado hasta ayer 7",
-      "estado_puerto_con_hora": "Actualizado hasta ayer 7 (15:56)",
+      "estado_puerto": "Actualizado hasta el 07/12",
+      "estado_puerto_con_hora": "Actualizado hasta el 07/12 (15:56)",
       "precios": [
         {
           "especie_mostrar": "Barracuda",
@@ -928,7 +928,7 @@
           "precio_mostrar": "S/ 10.00",
           "hora": "12:21",
           "fecha": "07/12/2026",
-          "hora_mostrar": "Ayer 12:21"
+          "hora_mostrar": "07/12 12:21"
         },
         {
           "especie_mostrar": "Cabeza dura",
@@ -940,7 +940,7 @@
           "precio_mostrar": "S/ 3.50",
           "hora": "15:56",
           "fecha": "07/12/2026",
-          "hora_mostrar": "Ayer 15:56"
+          "hora_mostrar": "07/12 15:56"
         },
         {
           "especie_mostrar": "Corvina dorada",
@@ -952,7 +952,7 @@
           "precio_mostrar": "S/ 7.00",
           "hora": "08:20",
           "fecha": "07/12/2026",
-          "hora_mostrar": "Ayer 08:20"
+          "hora_mostrar": "07/12 08:20"
         },
         {
           "especie_mostrar": "Langostino (Grande)",
@@ -964,7 +964,7 @@
           "precio_mostrar": "S/ 35.00",
           "hora": "15:56",
           "fecha": "07/12/2026",
-          "hora_mostrar": "Ayer 15:56"
+          "hora_mostrar": "07/12 15:56"
         },
         {
           "especie_mostrar": "Langostino (Mediano)",
@@ -976,7 +976,7 @@
           "precio_mostrar": "S/ 20.00",
           "hora": "15:56",
           "fecha": "07/12/2026",
-          "hora_mostrar": "Ayer 15:56"
+          "hora_mostrar": "07/12 15:56"
         },
         {
           "especie_mostrar": "Lenguado de boca chica",
@@ -988,7 +988,7 @@
           "precio_mostrar": "S/ 3.50",
           "hora": "15:56",
           "fecha": "07/12/2026",
-          "hora_mostrar": "Ayer 15:56"
+          "hora_mostrar": "07/12 15:56"
         },
         {
           "especie_mostrar": "Lisa (Grande)",
@@ -1000,7 +1000,7 @@
           "precio_mostrar": "S/ 7.50",
           "hora": "12:21",
           "fecha": "07/12/2026",
-          "hora_mostrar": "Ayer 12:21"
+          "hora_mostrar": "07/12 12:21"
         },
         {
           "especie_mostrar": "Mero colorado",
@@ -1012,7 +1012,7 @@
           "precio_mostrar": "S/ 35.00",
           "hora": "15:56",
           "fecha": "07/12/2026",
-          "hora_mostrar": "Ayer 15:56"
+          "hora_mostrar": "07/12 15:56"
         },
         {
           "especie_mostrar": "Mojarrilla",
@@ -1024,7 +1024,7 @@
           "precio_mostrar": "S/ 3.50",
           "hora": "15:56",
           "fecha": "07/12/2026",
-          "hora_mostrar": "Ayer 15:56"
+          "hora_mostrar": "07/12 15:56"
         },
         {
           "especie_mostrar": "Páramo (Grande)",
@@ -1036,7 +1036,7 @@
           "precio_mostrar": "S/ 3.00",
           "hora": "12:22",
           "fecha": "07/12/2026",
-          "hora_mostrar": "Ayer 12:22"
+          "hora_mostrar": "07/12 12:22"
         },
         {
           "especie_mostrar": "Peje blanco (Grande)",
@@ -1048,7 +1048,7 @@
           "precio_mostrar": "S/ 16.00",
           "hora": "15:56",
           "fecha": "07/12/2026",
-          "hora_mostrar": "Ayer 15:56"
+          "hora_mostrar": "07/12 15:56"
         },
         {
           "especie_mostrar": "Periche",
@@ -1060,7 +1060,7 @@
           "precio_mostrar": "S/ 5.00",
           "hora": "08:20",
           "fecha": "07/12/2026",
-          "hora_mostrar": "Ayer 08:20"
+          "hora_mostrar": "07/12 08:20"
         },
         {
           "especie_mostrar": "Periche (Grande)",
@@ -1072,7 +1072,7 @@
           "precio_mostrar": "S/ 3.50",
           "hora": "12:22",
           "fecha": "07/12/2026",
-          "hora_mostrar": "Ayer 12:22"
+          "hora_mostrar": "07/12 12:22"
         },
         {
           "especie_mostrar": "Periche (Mediano)",
@@ -1084,7 +1084,7 @@
           "precio_mostrar": "S/ 2.00",
           "hora": "12:22",
           "fecha": "07/12/2026",
-          "hora_mostrar": "Ayer 12:22"
+          "hora_mostrar": "07/12 12:22"
         }
       ]
     }
