@@ -2,19 +2,19 @@
   "metadata": {
     "sistema_origen": "INFOMAR - Instituto del Mar del Perú (IMARPE)",
     "endpoint_principal": "https://infomar.imarpe.gob.pe/v2/api/especies-por-puertos",
-    "estado_actualizacion": "Actualizado hasta hoy 10",
-    "estado_actualizacion_con_hora": "Actualizado hasta hoy 10 (08:45)",
+    "estado_actualizacion": "Actualizado hasta ayer 10",
+    "estado_actualizacion_con_hora": "Actualizado hasta ayer 10 (08:45)",
     "ultima_fecha_datos": "10/12/2026",
     "ultima_hora_datos": "08:45",
-    "ultima_revision_sistema": "10/12/2026 23:33",
-    "generado_en_peru": "2026-12-10T23:33:42-05:00",
-    "generado_en_utc": "2026-12-11T04:33:42+00:00",
+    "ultima_revision_sistema": "11/12/2026 01:45",
+    "generado_en_peru": "2026-12-11T01:45:25-05:00",
+    "generado_en_utc": "2026-12-11T06:45:25+00:00",
     "moneda": "PEN",
     "simbolo_moneda": "S/",
     "unidad": "kg",
     "ventana_consulta": {
-      "fecha_desde": "2026-12-08",
-      "fecha_hasta": "2026-12-10",
+      "fecha_desde": "2026-12-09",
+      "fecha_hasta": "2026-12-11",
       "dias_ventana": 3
     },
     "regiones_incluidas": [
@@ -22,9 +22,9 @@
     ],
     "estadisticas": {
       "puertos_consultados": 65,
-      "puertos_con_datos": 7,
-      "total_especies_vigentes_puerto": 46,
-      "total_muestreos_ventana": 56,
+      "puertos_con_datos": 6,
+      "total_especies_vigentes_puerto": 40,
+      "total_muestreos_ventana": 47,
       "catalogo_total_lugares": 80,
       "catalogo_total_especies": 362,
       "puertos_con_error": []
@@ -38,7 +38,7 @@
       "departamento": "LIMA",
       "tiene_datos_recientes": true,
       "fecha_ultimo_muestreo": "2026-12-10",
-      "dias_antiguedad_min": 0,
+      "dias_antiguedad_min": 1,
       "total_especies_vigentes": 3,
       "especies": [
         {
@@ -57,7 +57,7 @@
           },
           "fecha_ultimo_registro": "2026-12-10",
           "hora_ultimo_registro": "08:09",
-          "dias_antiguedad": 0,
+          "dias_antiguedad": 1,
           "muestreos_ultimo_dia": 1,
           "historico_reciente": [
             {
@@ -84,7 +84,7 @@
           },
           "fecha_ultimo_registro": "2026-12-10",
           "hora_ultimo_registro": "08:10",
-          "dias_antiguedad": 0,
+          "dias_antiguedad": 1,
           "muestreos_ultimo_dia": 1,
           "historico_reciente": [
             {
@@ -111,7 +111,7 @@
           },
           "fecha_ultimo_registro": "2026-12-10",
           "hora_ultimo_registro": "08:09",
-          "dias_antiguedad": 0,
+          "dias_antiguedad": 1,
           "muestreos_ultimo_dia": 1,
           "historico_reciente": [
             {
@@ -131,7 +131,7 @@
       "departamento": "LIMA",
       "tiene_datos_recientes": true,
       "fecha_ultimo_muestreo": "2026-12-10",
-      "dias_antiguedad_min": 0,
+      "dias_antiguedad_min": 1,
       "total_especies_vigentes": 10,
       "especies": [
         {
@@ -150,7 +150,7 @@
           },
           "fecha_ultimo_registro": "2026-12-10",
           "hora_ultimo_registro": "08:11",
-          "dias_antiguedad": 0,
+          "dias_antiguedad": 1,
           "muestreos_ultimo_dia": 1,
           "historico_reciente": [
             {
@@ -177,7 +177,7 @@
           },
           "fecha_ultimo_registro": "2026-12-10",
           "hora_ultimo_registro": "08:13",
-          "dias_antiguedad": 0,
+          "dias_antiguedad": 1,
           "muestreos_ultimo_dia": 1,
           "historico_reciente": [
             {
@@ -204,7 +204,7 @@
           },
           "fecha_ultimo_registro": "2026-12-10",
           "hora_ultimo_registro": "08:12",
-          "dias_antiguedad": 0,
+          "dias_antiguedad": 1,
           "muestreos_ultimo_dia": 1,
           "historico_reciente": [
             {
@@ -231,7 +231,7 @@
           },
           "fecha_ultimo_registro": "2026-12-10",
           "hora_ultimo_registro": "08:11",
-          "dias_antiguedad": 0,
+          "dias_antiguedad": 1,
           "muestreos_ultimo_dia": 1,
           "historico_reciente": [
             {
@@ -258,7 +258,7 @@
           },
           "fecha_ultimo_registro": "2026-12-10",
           "hora_ultimo_registro": "08:13",
-          "dias_antiguedad": 0,
+          "dias_antiguedad": 1,
           "muestreos_ultimo_dia": 1,
           "historico_reciente": [
             {
@@ -285,7 +285,7 @@
           },
           "fecha_ultimo_registro": "2026-12-10",
           "hora_ultimo_registro": "08:14",
-          "dias_antiguedad": 0,
+          "dias_antiguedad": 1,
           "muestreos_ultimo_dia": 1,
           "historico_reciente": [
             {
@@ -312,7 +312,7 @@
           },
           "fecha_ultimo_registro": "2026-12-10",
           "hora_ultimo_registro": "08:13",
-          "dias_antiguedad": 0,
+          "dias_antiguedad": 1,
           "muestreos_ultimo_dia": 1,
           "historico_reciente": [
             {
@@ -339,7 +339,7 @@
           },
           "fecha_ultimo_registro": "2026-12-10",
           "hora_ultimo_registro": "08:14",
-          "dias_antiguedad": 0,
+          "dias_antiguedad": 1,
           "muestreos_ultimo_dia": 1,
           "historico_reciente": [
             {
@@ -367,7 +367,7 @@
           },
           "fecha_ultimo_registro": "2026-12-10",
           "hora_ultimo_registro": "08:14",
-          "dias_antiguedad": 0,
+          "dias_antiguedad": 1,
           "muestreos_ultimo_dia": 2,
           "historico_reciente": [
             {
@@ -400,7 +400,7 @@
           },
           "fecha_ultimo_registro": "2026-12-10",
           "hora_ultimo_registro": "08:15",
-          "dias_antiguedad": 0,
+          "dias_antiguedad": 1,
           "muestreos_ultimo_dia": 1,
           "historico_reciente": [
             {
@@ -420,7 +420,7 @@
       "departamento": "LIMA",
       "tiene_datos_recientes": true,
       "fecha_ultimo_muestreo": "2026-12-10",
-      "dias_antiguedad_min": 0,
+      "dias_antiguedad_min": 1,
       "total_especies_vigentes": 7,
       "especies": [
         {
@@ -439,7 +439,7 @@
           },
           "fecha_ultimo_registro": "2026-12-10",
           "hora_ultimo_registro": "08:03",
-          "dias_antiguedad": 0,
+          "dias_antiguedad": 1,
           "muestreos_ultimo_dia": 1,
           "historico_reciente": [
             {
@@ -466,7 +466,7 @@
           },
           "fecha_ultimo_registro": "2026-12-10",
           "hora_ultimo_registro": "08:05",
-          "dias_antiguedad": 0,
+          "dias_antiguedad": 1,
           "muestreos_ultimo_dia": 1,
           "historico_reciente": [
             {
@@ -493,7 +493,7 @@
           },
           "fecha_ultimo_registro": "2026-12-10",
           "hora_ultimo_registro": "08:05",
-          "dias_antiguedad": 0,
+          "dias_antiguedad": 1,
           "muestreos_ultimo_dia": 1,
           "historico_reciente": [
             {
@@ -520,7 +520,7 @@
           },
           "fecha_ultimo_registro": "2026-12-10",
           "hora_ultimo_registro": "08:08",
-          "dias_antiguedad": 0,
+          "dias_antiguedad": 1,
           "muestreos_ultimo_dia": 1,
           "historico_reciente": [
             {
@@ -547,7 +547,7 @@
           },
           "fecha_ultimo_registro": "2026-12-10",
           "hora_ultimo_registro": "08:05",
-          "dias_antiguedad": 0,
+          "dias_antiguedad": 1,
           "muestreos_ultimo_dia": 1,
           "historico_reciente": [
             {
@@ -574,7 +574,7 @@
           },
           "fecha_ultimo_registro": "2026-12-10",
           "hora_ultimo_registro": "08:04",
-          "dias_antiguedad": 0,
+          "dias_antiguedad": 1,
           "muestreos_ultimo_dia": 1,
           "historico_reciente": [
             {
@@ -601,7 +601,7 @@
           },
           "fecha_ultimo_registro": "2026-12-10",
           "hora_ultimo_registro": "08:04",
-          "dias_antiguedad": 0,
+          "dias_antiguedad": 1,
           "muestreos_ultimo_dia": 1,
           "historico_reciente": [
             {
@@ -621,7 +621,7 @@
       "departamento": "LIMA",
       "tiene_datos_recientes": true,
       "fecha_ultimo_muestreo": "2026-12-10",
-      "dias_antiguedad_min": 0,
+      "dias_antiguedad_min": 1,
       "total_especies_vigentes": 1,
       "especies": [
         {
@@ -640,7 +640,7 @@
           },
           "fecha_ultimo_registro": "2026-12-10",
           "hora_ultimo_registro": "08:17",
-          "dias_antiguedad": 0,
+          "dias_antiguedad": 1,
           "muestreos_ultimo_dia": 1,
           "historico_reciente": [
             {
@@ -654,208 +654,13 @@
       ]
     },
     {
-      "lugar_id": 14,
-      "puerto": "PUERTO RICO",
-      "region": "COSTA",
-      "departamento": "PIURA",
-      "tiene_datos_recientes": true,
-      "fecha_ultimo_muestreo": "2026-12-08",
-      "dias_antiguedad_min": 2,
-      "total_especies_vigentes": 6,
-      "especies": [
-        {
-          "taxon_id": 128,
-          "nombre_comun": "Cabrilla, cagálo, bagalo, cabrilla comun",
-          "nombre_comun_corto": "Cabrilla",
-          "nombre_cientifico": "Paralabrax humeralis",
-          "precio_playa_kg": {
-            "promedio": 18.5,
-            "minimo": 12.0,
-            "maximo": 25.0,
-            "ultimo": 25.0
-          },
-          "precios_por_tamano": {
-            "PEQUEÑO": 12.0,
-            "MEDIANO": 25.0
-          },
-          "fecha_ultimo_registro": "2026-12-08",
-          "hora_ultimo_registro": "12:45",
-          "dias_antiguedad": 2,
-          "muestreos_ultimo_dia": 2,
-          "historico_reciente": [
-            {
-              "fecha": "2026-12-08",
-              "hora": "12:45",
-              "tamano": "MEDIANO",
-              "precio_kg": 25.0
-            },
-            {
-              "fecha": "2026-12-08",
-              "hora": "12:45",
-              "tamano": "PEQUEÑO",
-              "precio_kg": 12.0
-            }
-          ]
-        },
-        {
-          "taxon_id": 464,
-          "nombre_comun": "Diablico",
-          "nombre_comun_corto": "Diablico",
-          "nombre_cientifico": "Pontinus sierra",
-          "precio_playa_kg": {
-            "promedio": 15.0,
-            "minimo": 15.0,
-            "maximo": 15.0,
-            "ultimo": 15.0
-          },
-          "precios_por_tamano": {
-            "MEDIANO": 15.0
-          },
-          "fecha_ultimo_registro": "2026-12-08",
-          "hora_ultimo_registro": "13:00",
-          "dias_antiguedad": 2,
-          "muestreos_ultimo_dia": 1,
-          "historico_reciente": [
-            {
-              "fecha": "2026-12-08",
-              "hora": "13:00",
-              "tamano": "MEDIANO",
-              "precio_kg": 15.0
-            }
-          ]
-        },
-        {
-          "taxon_id": 59,
-          "nombre_comun": "Langostino café",
-          "nombre_comun_corto": "Langostino café",
-          "nombre_cientifico": "Penaeus (Farfantepenaeus) californiensis",
-          "precio_playa_kg": {
-            "promedio": 7.0,
-            "minimo": 7.0,
-            "maximo": 7.0,
-            "ultimo": 7.0
-          },
-          "precios_por_tamano": {
-            "MEDIANO": 7.0
-          },
-          "fecha_ultimo_registro": "2026-12-08",
-          "hora_ultimo_registro": "04:00",
-          "dias_antiguedad": 2,
-          "muestreos_ultimo_dia": 1,
-          "historico_reciente": [
-            {
-              "fecha": "2026-12-08",
-              "hora": "04:00",
-              "tamano": "MEDIANO",
-              "precio_kg": 7.0
-            }
-          ]
-        },
-        {
-          "taxon_id": 174,
-          "nombre_comun": "Lorna, cholo, roncacho, losna",
-          "nombre_comun_corto": "Lorna",
-          "nombre_cientifico": "Callaus deliciosa",
-          "precio_playa_kg": {
-            "promedio": 10.0,
-            "minimo": 10.0,
-            "maximo": 10.0,
-            "ultimo": 10.0
-          },
-          "precios_por_tamano": {
-            "MEDIANO": 10.0
-          },
-          "fecha_ultimo_registro": "2026-12-08",
-          "hora_ultimo_registro": "13:00",
-          "dias_antiguedad": 2,
-          "muestreos_ultimo_dia": 1,
-          "historico_reciente": [
-            {
-              "fecha": "2026-12-08",
-              "hora": "13:00",
-              "tamano": "MEDIANO",
-              "precio_kg": 10.0
-            }
-          ]
-        },
-        {
-          "taxon_id": 201,
-          "nombre_comun": "Peje blanco, cabezón, blanquillo",
-          "nombre_comun_corto": "Peje blanco",
-          "nombre_cientifico": "Caulolatilus affinis",
-          "precio_playa_kg": {
-            "promedio": 14.0,
-            "minimo": 14.0,
-            "maximo": 14.0,
-            "ultimo": 14.0
-          },
-          "precios_por_tamano": {
-            "PEQUEÑO": 14.0
-          },
-          "fecha_ultimo_registro": "2026-12-08",
-          "hora_ultimo_registro": "13:45",
-          "dias_antiguedad": 2,
-          "muestreos_ultimo_dia": 1,
-          "historico_reciente": [
-            {
-              "fecha": "2026-12-08",
-              "hora": "13:45",
-              "tamano": "PEQUEÑO",
-              "precio_kg": 14.0
-            }
-          ]
-        },
-        {
-          "taxon_id": 48,
-          "nombre_comun": "Pulpo",
-          "nombre_comun_corto": "Pulpo",
-          "nombre_cientifico": "Octopus mimus",
-          "precio_playa_kg": {
-            "promedio": 10.0,
-            "minimo": 4.0,
-            "maximo": 18.0,
-            "ultimo": 18.0
-          },
-          "precios_por_tamano": {
-            "PEQUEÑO": 4.0,
-            "MEDIANO": 8.0,
-            "GRANDE": 18.0
-          },
-          "fecha_ultimo_registro": "2026-12-08",
-          "hora_ultimo_registro": "14:45",
-          "dias_antiguedad": 2,
-          "muestreos_ultimo_dia": 3,
-          "historico_reciente": [
-            {
-              "fecha": "2026-12-08",
-              "hora": "14:45",
-              "tamano": "GRANDE",
-              "precio_kg": 18.0
-            },
-            {
-              "fecha": "2026-12-08",
-              "hora": "14:45",
-              "tamano": "MEDIANO",
-              "precio_kg": 8.0
-            },
-            {
-              "fecha": "2026-12-08",
-              "hora": "14:45",
-              "tamano": "PEQUEÑO",
-              "precio_kg": 4.0
-            }
-          ]
-        }
-      ]
-    },
-    {
       "lugar_id": 2,
       "puerto": "ACAPULCO",
       "region": "COSTA",
       "departamento": "TUMBES",
       "tiene_datos_recientes": true,
       "fecha_ultimo_muestreo": "2026-12-10",
-      "dias_antiguedad_min": 0,
+      "dias_antiguedad_min": 1,
       "total_especies_vigentes": 2,
       "especies": [
         {
@@ -874,7 +679,7 @@
           },
           "fecha_ultimo_registro": "2026-12-10",
           "hora_ultimo_registro": "08:31",
-          "dias_antiguedad": 0,
+          "dias_antiguedad": 1,
           "muestreos_ultimo_dia": 1,
           "historico_reciente": [
             {
@@ -901,7 +706,7 @@
           },
           "fecha_ultimo_registro": "2026-12-10",
           "hora_ultimo_registro": "08:31",
-          "dias_antiguedad": 0,
+          "dias_antiguedad": 1,
           "muestreos_ultimo_dia": 1,
           "historico_reciente": [
             {
@@ -921,7 +726,7 @@
       "departamento": "TUMBES",
       "tiene_datos_recientes": true,
       "fecha_ultimo_muestreo": "2026-12-10",
-      "dias_antiguedad_min": 0,
+      "dias_antiguedad_min": 1,
       "total_especies_vigentes": 17,
       "especies": [
         {
@@ -940,7 +745,7 @@
           },
           "fecha_ultimo_registro": "2026-12-10",
           "hora_ultimo_registro": "08:43",
-          "dias_antiguedad": 0,
+          "dias_antiguedad": 1,
           "muestreos_ultimo_dia": 1,
           "historico_reciente": [
             {
@@ -967,7 +772,7 @@
           },
           "fecha_ultimo_registro": "2026-12-10",
           "hora_ultimo_registro": "08:45",
-          "dias_antiguedad": 0,
+          "dias_antiguedad": 1,
           "muestreos_ultimo_dia": 1,
           "historico_reciente": [
             {
@@ -994,7 +799,7 @@
           },
           "fecha_ultimo_registro": "2026-12-10",
           "hora_ultimo_registro": "08:43",
-          "dias_antiguedad": 0,
+          "dias_antiguedad": 1,
           "muestreos_ultimo_dia": 1,
           "historico_reciente": [
             {
@@ -1023,7 +828,7 @@
           },
           "fecha_ultimo_registro": "2026-12-10",
           "hora_ultimo_registro": "08:44",
-          "dias_antiguedad": 0,
+          "dias_antiguedad": 1,
           "muestreos_ultimo_dia": 3,
           "historico_reciente": [
             {
@@ -1063,7 +868,7 @@
           },
           "fecha_ultimo_registro": "2026-12-10",
           "hora_ultimo_registro": "08:45",
-          "dias_antiguedad": 0,
+          "dias_antiguedad": 1,
           "muestreos_ultimo_dia": 2,
           "historico_reciente": [
             {
@@ -1097,7 +902,7 @@
           },
           "fecha_ultimo_registro": "2026-12-10",
           "hora_ultimo_registro": "08:44",
-          "dias_antiguedad": 0,
+          "dias_antiguedad": 1,
           "muestreos_ultimo_dia": 2,
           "historico_reciente": [
             {
@@ -1130,7 +935,7 @@
           },
           "fecha_ultimo_registro": "2026-12-10",
           "hora_ultimo_registro": "08:44",
-          "dias_antiguedad": 0,
+          "dias_antiguedad": 1,
           "muestreos_ultimo_dia": 1,
           "historico_reciente": [
             {
@@ -1157,7 +962,7 @@
           },
           "fecha_ultimo_registro": "2026-12-10",
           "hora_ultimo_registro": "08:44",
-          "dias_antiguedad": 0,
+          "dias_antiguedad": 1,
           "muestreos_ultimo_dia": 1,
           "historico_reciente": [
             {
@@ -1184,7 +989,7 @@
           },
           "fecha_ultimo_registro": "2026-12-10",
           "hora_ultimo_registro": "08:45",
-          "dias_antiguedad": 0,
+          "dias_antiguedad": 1,
           "muestreos_ultimo_dia": 1,
           "historico_reciente": [
             {
@@ -1211,7 +1016,7 @@
           },
           "fecha_ultimo_registro": "2026-12-10",
           "hora_ultimo_registro": "08:44",
-          "dias_antiguedad": 0,
+          "dias_antiguedad": 1,
           "muestreos_ultimo_dia": 1,
           "historico_reciente": [
             {
@@ -1238,7 +1043,7 @@
           },
           "fecha_ultimo_registro": "2026-12-10",
           "hora_ultimo_registro": "08:45",
-          "dias_antiguedad": 0,
+          "dias_antiguedad": 1,
           "muestreos_ultimo_dia": 1,
           "historico_reciente": [
             {
@@ -1265,7 +1070,7 @@
           },
           "fecha_ultimo_registro": "2026-12-10",
           "hora_ultimo_registro": "08:44",
-          "dias_antiguedad": 0,
+          "dias_antiguedad": 1,
           "muestreos_ultimo_dia": 1,
           "historico_reciente": [
             {
@@ -1294,7 +1099,7 @@
           },
           "fecha_ultimo_registro": "2026-12-10",
           "hora_ultimo_registro": "08:44",
-          "dias_antiguedad": 0,
+          "dias_antiguedad": 1,
           "muestreos_ultimo_dia": 3,
           "historico_reciente": [
             {
@@ -1333,7 +1138,7 @@
           },
           "fecha_ultimo_registro": "2026-12-10",
           "hora_ultimo_registro": "08:43",
-          "dias_antiguedad": 0,
+          "dias_antiguedad": 1,
           "muestreos_ultimo_dia": 1,
           "historico_reciente": [
             {
@@ -1360,7 +1165,7 @@
           },
           "fecha_ultimo_registro": "2026-12-10",
           "hora_ultimo_registro": "08:45",
-          "dias_antiguedad": 0,
+          "dias_antiguedad": 1,
           "muestreos_ultimo_dia": 1,
           "historico_reciente": [
             {
@@ -1387,7 +1192,7 @@
           },
           "fecha_ultimo_registro": "2026-12-10",
           "hora_ultimo_registro": "08:44",
-          "dias_antiguedad": 0,
+          "dias_antiguedad": 1,
           "muestreos_ultimo_dia": 1,
           "historico_reciente": [
             {
@@ -1414,7 +1219,7 @@
           },
           "fecha_ultimo_registro": "2026-12-10",
           "hora_ultimo_registro": "08:45",
-          "dias_antiguedad": 0,
+          "dias_antiguedad": 1,
           "muestreos_ultimo_dia": 1,
           "historico_reciente": [
             {
@@ -1958,6 +1763,17 @@
     {
       "lugar_id": 13,
       "puerto": "PARACHIQUE",
+      "region": "COSTA",
+      "departamento": "PIURA",
+      "tiene_datos_recientes": false,
+      "fecha_ultimo_muestreo": null,
+      "dias_antiguedad_min": null,
+      "total_especies_vigentes": 0,
+      "especies": []
+    },
+    {
+      "lugar_id": 14,
+      "puerto": "PUERTO RICO",
       "region": "COSTA",
       "departamento": "PIURA",
       "tiene_datos_recientes": false,
