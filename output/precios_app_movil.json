@@ -1,15 +1,15 @@
 {
   "estado_actualizacion": "Actualizado hasta hoy 22",
-  "estado_actualizacion_con_hora": "Actualizado hasta hoy 22 (08:47)",
+  "estado_actualizacion_con_hora": "Actualizado hasta hoy 22 (16:16)",
   "actualizado_peru": "Actualizado hasta hoy 22",
   "ultima_fecha_datos": "22/12/2026",
-  "ultima_hora_datos": "08:47",
-  "ultima_revision_sistema": "22/12/2026 15:00",
-  "actualizado_iso": "2026-12-22T15:00:04-05:00",
+  "ultima_hora_datos": "16:16",
+  "ultima_revision_sistema": "22/12/2026 18:00",
+  "actualizado_iso": "2026-12-22T18:00:31-05:00",
   "ventana_dias": 3,
   "total_puertos": 65,
   "puertos_con_datos": 19,
-  "total_filas_precios": 155,
+  "total_filas_precios": 160,
   "puertos": {
     "ACAPULCO": {
       "nombre_puerto": "ACAPULCO",
@@ -1760,21 +1760,57 @@
       "departamento": "AREQUIPA",
       "region": "COSTA",
       "ultima_fecha_muestreo": "22/12/2026",
-      "ultima_hora_muestreo": "08:47",
+      "ultima_hora_muestreo": "16:16",
       "estado_puerto": "Actualizado hasta hoy 22",
-      "estado_puerto_con_hora": "Actualizado hasta hoy 22 (08:47)",
+      "estado_puerto_con_hora": "Actualizado hasta hoy 22 (16:16)",
       "precios": [
+        {
+          "especie_mostrar": "Chanque",
+          "especie_corta": "Chanque",
+          "nombre_cientifico": "Concholepas concholepas",
+          "sinonimos_busqueda": "Chanque, tolina, pata de burro, abalón",
+          "talla": "STANDAR",
+          "precio": 6.0,
+          "precio_mostrar": "S/ 6.00",
+          "hora": "16:16",
+          "fecha": "22/12/2026",
+          "hora_mostrar": "Hoy 16:16"
+        },
+        {
+          "especie_mostrar": "Lapa",
+          "especie_corta": "Lapa",
+          "nombre_cientifico": "Fissurella sp.",
+          "sinonimos_busqueda": "Lapa",
+          "talla": "STANDAR",
+          "precio": 14.0,
+          "precio_mostrar": "S/ 14.00",
+          "hora": "16:16",
+          "fecha": "22/12/2026",
+          "hora_mostrar": "Hoy 16:16"
+        },
         {
           "especie_mostrar": "Perico",
           "especie_corta": "Perico",
           "nombre_cientifico": "Coryphaena hippurus",
           "sinonimos_busqueda": "Perico, dorado",
           "talla": "STANDAR",
-          "precio": 18.0,
-          "precio_mostrar": "S/ 18.00",
-          "hora": "08:47",
+          "precio": 13.0,
+          "precio_mostrar": "S/ 13.00",
+          "hora": "16:16",
           "fecha": "22/12/2026",
-          "hora_mostrar": "Hoy 08:47"
+          "hora_mostrar": "Hoy 16:16"
+        },
+        {
+          "especie_mostrar": "Tiburón azul",
+          "especie_corta": "Tiburón azul",
+          "nombre_cientifico": "Prionace glauca",
+          "sinonimos_busqueda": "Tiburón azul, chiri, tiburón, tintorera",
+          "talla": "STANDAR",
+          "precio": 4.0,
+          "precio_mostrar": "S/ 4.00",
+          "hora": "16:16",
+          "fecha": "22/12/2026",
+          "hora_mostrar": "Hoy 16:16"
         },
         {
           "especie_mostrar": "Ovas de volador",
@@ -1847,9 +1883,9 @@
       "departamento": "AREQUIPA",
       "region": "COSTA",
       "ultima_fecha_muestreo": "22/12/2026",
-      "ultima_hora_muestreo": "08:05",
+      "ultima_hora_muestreo": "16:01",
       "estado_puerto": "Actualizado hasta hoy 22",
-      "estado_puerto_con_hora": "Actualizado hasta hoy 22 (08:05)",
+      "estado_puerto_con_hora": "Actualizado hasta hoy 22 (16:01)",
       "precios": [
         {
           "especie_mostrar": "Bonito",
@@ -1862,6 +1898,30 @@
           "hora": "08:05",
           "fecha": "22/12/2026",
           "hora_mostrar": "Hoy 08:05"
+        },
+        {
+          "especie_mostrar": "Cabinza",
+          "especie_corta": "Cabinza",
+          "nombre_cientifico": "Isacia conceptionis",
+          "sinonimos_busqueda": "Cabinza",
+          "talla": "STANDAR",
+          "precio": 10.0,
+          "precio_mostrar": "S/ 10.00",
+          "hora": "16:01",
+          "fecha": "22/12/2026",
+          "hora_mostrar": "Hoy 16:01"
+        },
+        {
+          "especie_mostrar": "Jurel",
+          "especie_corta": "Jurel",
+          "nombre_cientifico": "Trachurus murphyi",
+          "sinonimos_busqueda": "Jurel, furel, cairel, jurel del Pacífico Sur, jurelillo",
+          "talla": "STANDAR",
+          "precio": 10.0,
+          "precio_mostrar": "S/ 10.00",
+          "hora": "16:01",
+          "fecha": "22/12/2026",
+          "hora_mostrar": "Hoy 16:01"
         }
       ]
     },
