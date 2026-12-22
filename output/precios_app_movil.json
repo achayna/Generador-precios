@@ -1,15 +1,15 @@
 {
   "estado_actualizacion": "Actualizado hasta hoy 21",
-  "estado_actualizacion_con_hora": "Actualizado hasta hoy 21 (12:36)",
+  "estado_actualizacion_con_hora": "Actualizado hasta hoy 21 (16:30)",
   "actualizado_peru": "Actualizado hasta hoy 21",
   "ultima_fecha_datos": "21/12/2026",
-  "ultima_hora_datos": "12:36",
-  "ultima_revision_sistema": "21/12/2026 16:47",
-  "actualizado_iso": "2026-12-21T16:47:45-05:00",
+  "ultima_hora_datos": "16:30",
+  "ultima_revision_sistema": "21/12/2026 19:43",
+  "actualizado_iso": "2026-12-21T19:43:02-05:00",
   "ventana_dias": 3,
   "total_puertos": 65,
-  "puertos_con_datos": 17,
-  "total_filas_precios": 114,
+  "puertos_con_datos": 20,
+  "total_filas_precios": 131,
   "puertos": {
     "ACAPULCO": {
       "nombre_puerto": "ACAPULCO",
@@ -578,11 +578,60 @@
       "nombre_puerto": "CASMA",
       "departamento": "ANCASH",
       "region": "COSTA",
-      "ultima_fecha_muestreo": null,
-      "ultima_hora_muestreo": null,
-      "estado_puerto": "Sin reportes recientes",
-      "estado_puerto_con_hora": "Sin reportes recientes",
-      "precios": []
+      "ultima_fecha_muestreo": "19/12/2026",
+      "ultima_hora_muestreo": "09:00",
+      "estado_puerto": "Actualizado hasta el 19/12",
+      "estado_puerto_con_hora": "Actualizado hasta el 19/12 (09:00)",
+      "precios": [
+        {
+          "especie_mostrar": "Cachema (Grande)",
+          "especie_corta": "Cachema",
+          "nombre_cientifico": "Cynoscion analis",
+          "sinonimos_busqueda": "Cachema, ayanque, ayangue",
+          "talla": "GRANDE",
+          "precio": 12.0,
+          "precio_mostrar": "S/ 12.00",
+          "hora": "09:00",
+          "fecha": "19/12/2026",
+          "hora_mostrar": "19/12 09:00"
+        },
+        {
+          "especie_mostrar": "Cachema (Pequeño)",
+          "especie_corta": "Cachema",
+          "nombre_cientifico": "Cynoscion analis",
+          "sinonimos_busqueda": "Cachema, ayanque, ayangue",
+          "talla": "PEQUEÑO",
+          "precio": 6.0,
+          "precio_mostrar": "S/ 6.00",
+          "hora": "09:00",
+          "fecha": "19/12/2026",
+          "hora_mostrar": "19/12 09:00"
+        },
+        {
+          "especie_mostrar": "Lisa (Grande)",
+          "especie_corta": "Lisa",
+          "nombre_cientifico": "Mugil cephalus",
+          "sinonimos_busqueda": "Lisa, lisa común, comebarro, lisa rayada",
+          "talla": "GRANDE",
+          "precio": 6.0,
+          "precio_mostrar": "S/ 6.00",
+          "hora": "09:00",
+          "fecha": "19/12/2026",
+          "hora_mostrar": "19/12 09:00"
+        },
+        {
+          "especie_mostrar": "Lisa (Pequeño)",
+          "especie_corta": "Lisa",
+          "nombre_cientifico": "Mugil cephalus",
+          "sinonimos_busqueda": "Lisa, lisa común, comebarro, lisa rayada",
+          "talla": "PEQUEÑO",
+          "precio": 3.0,
+          "precio_mostrar": "S/ 3.00",
+          "hora": "09:00",
+          "fecha": "19/12/2026",
+          "hora_mostrar": "19/12 09:00"
+        }
+      ]
     },
     "CERRO AZUL": {
       "nombre_puerto": "CERRO AZUL",
@@ -599,9 +648,9 @@
       "departamento": "AREQUIPA",
       "region": "COSTA",
       "ultima_fecha_muestreo": "21/12/2026",
-      "ultima_hora_muestreo": "12:32",
+      "ultima_hora_muestreo": "16:21",
       "estado_puerto": "Actualizado hasta hoy 21",
-      "estado_puerto_con_hora": "Actualizado hasta hoy 21 (12:32)",
+      "estado_puerto_con_hora": "Actualizado hasta hoy 21 (16:21)",
       "precios": [
         {
           "especie_mostrar": "Corvina",
@@ -614,6 +663,42 @@
           "hora": "12:32",
           "fecha": "21/12/2026",
           "hora_mostrar": "Hoy 12:32"
+        },
+        {
+          "especie_mostrar": "Lapa",
+          "especie_corta": "Lapa",
+          "nombre_cientifico": "Fissurella sp.",
+          "sinonimos_busqueda": "Lapa",
+          "talla": "STANDAR",
+          "precio": 15.0,
+          "precio_mostrar": "S/ 15.00",
+          "hora": "16:21",
+          "fecha": "21/12/2026",
+          "hora_mostrar": "Hoy 16:21"
+        },
+        {
+          "especie_mostrar": "Ovas de volador",
+          "especie_corta": "Ovas de volador",
+          "nombre_cientifico": "Ovas de volador, Cau cau",
+          "sinonimos_busqueda": "Ovas de volador, Cau cau",
+          "talla": "STANDAR",
+          "precio": 60.0,
+          "precio_mostrar": "S/ 60.00",
+          "hora": "16:21",
+          "fecha": "21/12/2026",
+          "hora_mostrar": "Hoy 16:21"
+        },
+        {
+          "especie_mostrar": "Pulpo",
+          "especie_corta": "Pulpo",
+          "nombre_cientifico": "Octopus mimus",
+          "sinonimos_busqueda": "Pulpo",
+          "talla": "STANDAR",
+          "precio": 13.0,
+          "precio_mostrar": "S/ 13.00",
+          "hora": "16:21",
+          "fecha": "21/12/2026",
+          "hora_mostrar": "Hoy 16:21"
         },
         {
           "especie_mostrar": "Raya águila chilena",
@@ -1073,9 +1158,9 @@
       "departamento": "LIMA",
       "region": "COSTA",
       "ultima_fecha_muestreo": "21/12/2026",
-      "ultima_hora_muestreo": "08:11",
+      "ultima_hora_muestreo": "16:30",
       "estado_puerto": "Actualizado hasta hoy 21",
-      "estado_puerto_con_hora": "Actualizado hasta hoy 21 (08:11)",
+      "estado_puerto_con_hora": "Actualizado hasta hoy 21 (16:30)",
       "precios": [
         {
           "especie_mostrar": "Bonito (Grande)",
@@ -1088,6 +1173,18 @@
           "hora": "08:09",
           "fecha": "21/12/2026",
           "hora_mostrar": "Hoy 08:09"
+        },
+        {
+          "especie_mostrar": "Caracol",
+          "especie_corta": "Caracol",
+          "nombre_cientifico": "Thaisella chocolata",
+          "sinonimos_busqueda": "Caracol, caracol negro, caracol común, caracol plomo",
+          "talla": "STANDAR",
+          "precio": 3.0,
+          "precio_mostrar": "S/ 3.00",
+          "hora": "16:29",
+          "fecha": "21/12/2026",
+          "hora_mostrar": "Hoy 16:29"
         },
         {
           "especie_mostrar": "Lisa (Mediano)",
@@ -1112,6 +1209,18 @@
           "hora": "08:11",
           "fecha": "21/12/2026",
           "hora_mostrar": "Hoy 08:11"
+        },
+        {
+          "especie_mostrar": "Pulpo (Grande)",
+          "especie_corta": "Pulpo",
+          "nombre_cientifico": "Octopus mimus",
+          "sinonimos_busqueda": "Pulpo",
+          "talla": "GRANDE",
+          "precio": 16.0,
+          "precio_mostrar": "S/ 16.00",
+          "hora": "16:30",
+          "fecha": "21/12/2026",
+          "hora_mostrar": "Hoy 16:30"
         },
         {
           "especie_mostrar": "Sierra (Grande)",
@@ -1167,11 +1276,36 @@
       "nombre_puerto": "HUARMEY",
       "departamento": "ANCASH",
       "region": "COSTA",
-      "ultima_fecha_muestreo": null,
-      "ultima_hora_muestreo": null,
-      "estado_puerto": "Sin reportes recientes",
-      "estado_puerto_con_hora": "Sin reportes recientes",
-      "precios": []
+      "ultima_fecha_muestreo": "19/12/2026",
+      "ultima_hora_muestreo": "13:00",
+      "estado_puerto": "Actualizado hasta el 19/12",
+      "estado_puerto_con_hora": "Actualizado hasta el 19/12 (13:00)",
+      "precios": [
+        {
+          "especie_mostrar": "Bonito",
+          "especie_corta": "Bonito",
+          "nombre_cientifico": "Sarda chiliensis",
+          "sinonimos_busqueda": "Bonito, chauchilla, cerrajon, mono, marrajo",
+          "talla": "STANDAR",
+          "precio": 4.0,
+          "precio_mostrar": "S/ 4.00",
+          "hora": "13:00",
+          "fecha": "19/12/2026",
+          "hora_mostrar": "19/12 13:00"
+        },
+        {
+          "especie_mostrar": "Cabrilla (Pequeño)",
+          "especie_corta": "Cabrilla",
+          "nombre_cientifico": "Paralabrax humeralis",
+          "sinonimos_busqueda": "Cabrilla, cagálo, bagalo, cabrilla comun",
+          "talla": "PEQUEÑO",
+          "precio": 7.0,
+          "precio_mostrar": "S/ 7.00",
+          "hora": "13:00",
+          "fecha": "19/12/2026",
+          "hora_mostrar": "19/12 13:00"
+        }
+      ]
     },
     "ILO": {
       "nombre_puerto": "ILO",
@@ -1400,9 +1534,9 @@
       "departamento": "AREQUIPA",
       "region": "COSTA",
       "ultima_fecha_muestreo": "21/12/2026",
-      "ultima_hora_muestreo": "12:07",
+      "ultima_hora_muestreo": "16:15",
       "estado_puerto": "Actualizado hasta hoy 21",
-      "estado_puerto_con_hora": "Actualizado hasta hoy 21 (12:07)",
+      "estado_puerto_con_hora": "Actualizado hasta hoy 21 (16:15)",
       "precios": [
         {
           "especie_mostrar": "Ovas de volador",
@@ -1415,6 +1549,18 @@
           "hora": "12:07",
           "fecha": "21/12/2026",
           "hora_mostrar": "Hoy 12:07"
+        },
+        {
+          "especie_mostrar": "Pulpo",
+          "especie_corta": "Pulpo",
+          "nombre_cientifico": "Octopus mimus",
+          "sinonimos_busqueda": "Pulpo",
+          "talla": "STANDAR",
+          "precio": 18.0,
+          "precio_mostrar": "S/ 18.00",
+          "hora": "16:15",
+          "fecha": "21/12/2026",
+          "hora_mostrar": "Hoy 16:15"
         }
       ]
     },
@@ -1485,11 +1631,60 @@
       "nombre_puerto": "LOS CHIMUS",
       "departamento": "ANCASH",
       "region": "COSTA",
-      "ultima_fecha_muestreo": null,
-      "ultima_hora_muestreo": null,
-      "estado_puerto": "Sin reportes recientes",
-      "estado_puerto_con_hora": "Sin reportes recientes",
-      "precios": []
+      "ultima_fecha_muestreo": "19/12/2026",
+      "ultima_hora_muestreo": "12:00",
+      "estado_puerto": "Actualizado hasta el 19/12",
+      "estado_puerto_con_hora": "Actualizado hasta el 19/12 (12:00)",
+      "precios": [
+        {
+          "especie_mostrar": "Corvina (Grande)",
+          "especie_corta": "Corvina",
+          "nombre_cientifico": "Cilus gilberti",
+          "sinonimos_busqueda": "Corvina, corvinilla, corvina pampera, gringa",
+          "talla": "GRANDE",
+          "precio": 18.0,
+          "precio_mostrar": "S/ 18.00",
+          "hora": "08:00",
+          "fecha": "19/12/2026",
+          "hora_mostrar": "19/12 08:00"
+        },
+        {
+          "especie_mostrar": "Lisa",
+          "especie_corta": "Lisa",
+          "nombre_cientifico": "Mugil cephalus",
+          "sinonimos_busqueda": "Lisa, lisa común, comebarro, lisa rayada",
+          "talla": "STANDAR",
+          "precio": 3.0,
+          "precio_mostrar": "S/ 3.00",
+          "hora": "08:00",
+          "fecha": "19/12/2026",
+          "hora_mostrar": "19/12 08:00"
+        },
+        {
+          "especie_mostrar": "Pulpo (Grande)",
+          "especie_corta": "Pulpo",
+          "nombre_cientifico": "Octopus mimus",
+          "sinonimos_busqueda": "Pulpo",
+          "talla": "GRANDE",
+          "precio": 20.0,
+          "precio_mostrar": "S/ 20.00",
+          "hora": "12:00",
+          "fecha": "19/12/2026",
+          "hora_mostrar": "19/12 12:00"
+        },
+        {
+          "especie_mostrar": "Pulpo (Pequeño)",
+          "especie_corta": "Pulpo",
+          "nombre_cientifico": "Octopus mimus",
+          "sinonimos_busqueda": "Pulpo",
+          "talla": "PEQUEÑO",
+          "precio": 10.0,
+          "precio_mostrar": "S/ 10.00",
+          "hora": "12:00",
+          "fecha": "19/12/2026",
+          "hora_mostrar": "19/12 12:00"
+        }
+      ]
     },
     "LOS ORGANOS": {
       "nombre_puerto": "LOS ORGANOS",
@@ -1715,9 +1910,9 @@
       "departamento": "AREQUIPA",
       "region": "COSTA",
       "ultima_fecha_muestreo": "21/12/2026",
-      "ultima_hora_muestreo": "12:28",
+      "ultima_hora_muestreo": "16:25",
       "estado_puerto": "Actualizado hasta hoy 21",
-      "estado_puerto_con_hora": "Actualizado hasta hoy 21 (12:28)",
+      "estado_puerto_con_hora": "Actualizado hasta hoy 21 (16:25)",
       "precios": [
         {
           "especie_mostrar": "Bonito",
@@ -1742,6 +1937,18 @@
           "hora": "12:28",
           "fecha": "21/12/2026",
           "hora_mostrar": "Hoy 12:28"
+        },
+        {
+          "especie_mostrar": "Pulpo",
+          "especie_corta": "Pulpo",
+          "nombre_cientifico": "Octopus mimus",
+          "sinonimos_busqueda": "Pulpo",
+          "talla": "STANDAR",
+          "precio": 20.0,
+          "precio_mostrar": "S/ 20.00",
+          "hora": "16:25",
+          "fecha": "21/12/2026",
+          "hora_mostrar": "Hoy 16:25"
         },
         {
           "especie_mostrar": "Tiburón martillo",
