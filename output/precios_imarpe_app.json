@@ -2,13 +2,13 @@
   "metadata": {
     "sistema_origen": "INFOMAR - Instituto del Mar del Perú (IMARPE)",
     "endpoint_principal": "https://infomar.imarpe.gob.pe/v2/api/especies-por-puertos",
-    "estado_actualizacion": "Actualizado hasta ayer 22",
-    "estado_actualizacion_con_hora": "Actualizado hasta ayer 22 (16:16)",
-    "ultima_fecha_datos": "22/12/2026",
-    "ultima_hora_datos": "16:16",
-    "ultima_revision_sistema": "23/12/2026 14:40",
-    "generado_en_peru": "2026-12-23T14:40:41-05:00",
-    "generado_en_utc": "2026-12-23T19:40:41+00:00",
+    "estado_actualizacion": "Actualizado hasta hoy 23",
+    "estado_actualizacion_con_hora": "Actualizado hasta hoy 23 (17:35)",
+    "ultima_fecha_datos": "23/12/2026",
+    "ultima_hora_datos": "17:35",
+    "ultima_revision_sistema": "23/12/2026 18:00",
+    "generado_en_peru": "2026-12-23T18:00:29-05:00",
+    "generado_en_utc": "2026-12-23T23:00:29+00:00",
     "moneda": "PEN",
     "simbolo_moneda": "S/",
     "unidad": "kg",
@@ -22,9 +22,9 @@
     ],
     "estadisticas": {
       "puertos_consultados": 65,
-      "puertos_con_datos": 19,
-      "total_especies_vigentes_puerto": 146,
-      "total_muestreos_ventana": 203,
+      "puertos_con_datos": 20,
+      "total_especies_vigentes_puerto": 192,
+      "total_muestreos_ventana": 354,
       "catalogo_total_lugares": 80,
       "catalogo_total_especies": 366,
       "puertos_con_error": []
@@ -848,29 +848,113 @@
       "region": "COSTA",
       "departamento": "AREQUIPA",
       "tiene_datos_recientes": true,
-      "fecha_ultimo_muestreo": "2026-12-21",
-      "dias_antiguedad_min": 2,
-      "total_especies_vigentes": 6,
+      "fecha_ultimo_muestreo": "2026-12-23",
+      "dias_antiguedad_min": 0,
+      "total_especies_vigentes": 13,
       "especies": [
+        {
+          "taxon_id": 797,
+          "nombre_comun": "Angelote",
+          "nombre_comun_corto": "Angelote",
+          "nombre_cientifico": "Squatina armata",
+          "precio_playa_kg": {
+            "promedio": 2.5,
+            "minimo": 2.5,
+            "maximo": 2.5,
+            "ultimo": 2.5
+          },
+          "precios_por_tamano": {
+            "STANDAR": 2.5
+          },
+          "fecha_ultimo_registro": "2026-12-23",
+          "hora_ultimo_registro": "08:59",
+          "dias_antiguedad": 0,
+          "muestreos_ultimo_dia": 1,
+          "historico_reciente": [
+            {
+              "fecha": "2026-12-23",
+              "hora": "08:59",
+              "tamano": "STANDAR",
+              "precio_kg": 2.5
+            }
+          ]
+        },
+        {
+          "taxon_id": 122,
+          "nombre_comun": "Bonito, chauchilla, cerrajon, mono, marrajo",
+          "nombre_comun_corto": "Bonito",
+          "nombre_cientifico": "Sarda chiliensis",
+          "precio_playa_kg": {
+            "promedio": 8.0,
+            "minimo": 8.0,
+            "maximo": 8.0,
+            "ultimo": 8.0
+          },
+          "precios_por_tamano": {
+            "STANDAR": 8.0
+          },
+          "fecha_ultimo_registro": "2026-12-23",
+          "hora_ultimo_registro": "12:16",
+          "dias_antiguedad": 0,
+          "muestreos_ultimo_dia": 2,
+          "historico_reciente": [
+            {
+              "fecha": "2026-12-23",
+              "hora": "12:16",
+              "tamano": "STANDAR",
+              "precio_kg": 8.0
+            },
+            {
+              "fecha": "2026-12-23",
+              "hora": "08:59",
+              "tamano": "STANDAR",
+              "precio_kg": 8.0
+            },
+            {
+              "fecha": "2026-12-22",
+              "hora": "12:39",
+              "tamano": "STANDAR",
+              "precio_kg": 6.0
+            }
+          ]
+        },
         {
           "taxon_id": 145,
           "nombre_comun": "Corvina, corvinilla, corvina pampera, gringa",
           "nombre_comun_corto": "Corvina",
           "nombre_cientifico": "Cilus gilberti",
           "precio_playa_kg": {
-            "promedio": 23.5,
-            "minimo": 23.0,
-            "maximo": 24.0,
-            "ultimo": 24.0
+            "promedio": 25.0,
+            "minimo": 25.0,
+            "maximo": 25.0,
+            "ultimo": 25.0
           },
           "precios_por_tamano": {
-            "STANDAR": 23.5
+            "STANDAR": 25.0
           },
-          "fecha_ultimo_registro": "2026-12-21",
-          "hora_ultimo_registro": "12:32",
-          "dias_antiguedad": 2,
+          "fecha_ultimo_registro": "2026-12-23",
+          "hora_ultimo_registro": "12:16",
+          "dias_antiguedad": 0,
           "muestreos_ultimo_dia": 2,
           "historico_reciente": [
+            {
+              "fecha": "2026-12-23",
+              "hora": "12:16",
+              "tamano": "STANDAR",
+              "precio_kg": 25.0
+            },
+            {
+              "fecha": "2026-12-23",
+              "hora": "08:59",
+              "tamano": "STANDAR",
+              "precio_kg": 25.0
+            },
+            {
+              "fecha": "2026-12-22",
+              "hora": "12:39",
+              "tamano": "STANDAR",
+              "precio_kg": 23.0
+            },
             {
               "fecha": "2026-12-21",
               "hora": "12:32",
@@ -886,29 +970,260 @@
           ]
         },
         {
+          "taxon_id": 166,
+          "nombre_comun": "Guitarra común, guitarra",
+          "nombre_comun_corto": "Guitarra común",
+          "nombre_cientifico": "Pseudobatos planiceps",
+          "precio_playa_kg": {
+            "promedio": 2.5,
+            "minimo": 2.5,
+            "maximo": 2.5,
+            "ultimo": 2.5
+          },
+          "precios_por_tamano": {
+            "STANDAR": 2.5
+          },
+          "fecha_ultimo_registro": "2026-12-23",
+          "hora_ultimo_registro": "12:16",
+          "dias_antiguedad": 0,
+          "muestreos_ultimo_dia": 2,
+          "historico_reciente": [
+            {
+              "fecha": "2026-12-23",
+              "hora": "12:16",
+              "tamano": "STANDAR",
+              "precio_kg": 2.5
+            },
+            {
+              "fecha": "2026-12-23",
+              "hora": "08:59",
+              "tamano": "STANDAR",
+              "precio_kg": 2.5
+            }
+          ]
+        },
+        {
+          "taxon_id": 171,
+          "nombre_comun": "Lenguado común, lenguado, lenguado fino",
+          "nombre_comun_corto": "Lenguado común",
+          "nombre_cientifico": "Paralichthys adspersus",
+          "precio_playa_kg": {
+            "promedio": 30.0,
+            "minimo": 30.0,
+            "maximo": 30.0,
+            "ultimo": 30.0
+          },
+          "precios_por_tamano": {
+            "STANDAR": 30.0
+          },
+          "fecha_ultimo_registro": "2026-12-23",
+          "hora_ultimo_registro": "12:16",
+          "dias_antiguedad": 0,
+          "muestreos_ultimo_dia": 2,
+          "historico_reciente": [
+            {
+              "fecha": "2026-12-23",
+              "hora": "12:16",
+              "tamano": "STANDAR",
+              "precio_kg": 30.0
+            },
+            {
+              "fecha": "2026-12-23",
+              "hora": "08:59",
+              "tamano": "STANDAR",
+              "precio_kg": 30.0
+            }
+          ]
+        },
+        {
+          "taxon_id": 469,
+          "nombre_comun": "Manta diablo, manta",
+          "nombre_comun_corto": "Manta diablo",
+          "nombre_cientifico": "Mobula mobular",
+          "precio_playa_kg": {
+            "promedio": 3.0,
+            "minimo": 3.0,
+            "maximo": 3.0,
+            "ultimo": 3.0
+          },
+          "precios_por_tamano": {
+            "STANDAR": 3.0
+          },
+          "fecha_ultimo_registro": "2026-12-23",
+          "hora_ultimo_registro": "12:16",
+          "dias_antiguedad": 0,
+          "muestreos_ultimo_dia": 1,
+          "historico_reciente": [
+            {
+              "fecha": "2026-12-23",
+              "hora": "12:16",
+              "tamano": "STANDAR",
+              "precio_kg": 3.0
+            }
+          ]
+        },
+        {
+          "taxon_id": 220,
+          "nombre_comun": "Raya águila chilena, raya águila, peje águila",
+          "nombre_comun_corto": "Raya águila chilena",
+          "nombre_cientifico": "Myliobatis chilensis",
+          "precio_playa_kg": {
+            "promedio": 2.5,
+            "minimo": 2.5,
+            "maximo": 2.5,
+            "ultimo": 2.5
+          },
+          "precios_por_tamano": {
+            "STANDAR": 2.5
+          },
+          "fecha_ultimo_registro": "2026-12-23",
+          "hora_ultimo_registro": "12:16",
+          "dias_antiguedad": 0,
+          "muestreos_ultimo_dia": 2,
+          "historico_reciente": [
+            {
+              "fecha": "2026-12-23",
+              "hora": "12:16",
+              "tamano": "STANDAR",
+              "precio_kg": 2.5
+            },
+            {
+              "fecha": "2026-12-23",
+              "hora": "08:59",
+              "tamano": "STANDAR",
+              "precio_kg": 2.5
+            },
+            {
+              "fecha": "2026-12-22",
+              "hora": "12:39",
+              "tamano": "STANDAR",
+              "precio_kg": 3.5
+            },
+            {
+              "fecha": "2026-12-21",
+              "hora": "12:32",
+              "tamano": "STANDAR",
+              "precio_kg": 3.5
+            }
+          ]
+        },
+        {
+          "taxon_id": 245,
+          "nombre_comun": "Tollo común, tollo mamita, tollo prieto, piruche",
+          "nombre_comun_corto": "Tollo común",
+          "nombre_cientifico": "Mustelus whitneyi",
+          "precio_playa_kg": {
+            "promedio": 7.0,
+            "minimo": 7.0,
+            "maximo": 7.0,
+            "ultimo": 7.0
+          },
+          "precios_por_tamano": {
+            "STANDAR": 7.0
+          },
+          "fecha_ultimo_registro": "2026-12-23",
+          "hora_ultimo_registro": "08:59",
+          "dias_antiguedad": 0,
+          "muestreos_ultimo_dia": 1,
+          "historico_reciente": [
+            {
+              "fecha": "2026-12-23",
+              "hora": "08:59",
+              "tamano": "STANDAR",
+              "precio_kg": 7.0
+            }
+          ]
+        },
+        {
+          "taxon_id": 128,
+          "nombre_comun": "Cabrilla, cagálo, bagalo, cabrilla comun",
+          "nombre_comun_corto": "Cabrilla",
+          "nombre_cientifico": "Paralabrax humeralis",
+          "precio_playa_kg": {
+            "promedio": 20.0,
+            "minimo": 20.0,
+            "maximo": 20.0,
+            "ultimo": 20.0
+          },
+          "precios_por_tamano": {
+            "STANDAR": 20.0
+          },
+          "fecha_ultimo_registro": "2026-12-22",
+          "hora_ultimo_registro": "12:39",
+          "dias_antiguedad": 1,
+          "muestreos_ultimo_dia": 1,
+          "historico_reciente": [
+            {
+              "fecha": "2026-12-22",
+              "hora": "12:39",
+              "tamano": "STANDAR",
+              "precio_kg": 20.0
+            }
+          ]
+        },
+        {
           "taxon_id": 45,
           "nombre_comun": "Lapa",
           "nombre_comun_corto": "Lapa",
           "nombre_cientifico": "Fissurella sp.",
           "precio_playa_kg": {
-            "promedio": 15.0,
-            "minimo": 15.0,
-            "maximo": 15.0,
-            "ultimo": 15.0
+            "promedio": 45.0,
+            "minimo": 45.0,
+            "maximo": 45.0,
+            "ultimo": 45.0
           },
           "precios_por_tamano": {
-            "STANDAR": 15.0
+            "STANDAR": 45.0
           },
-          "fecha_ultimo_registro": "2026-12-21",
-          "hora_ultimo_registro": "16:21",
-          "dias_antiguedad": 2,
+          "fecha_ultimo_registro": "2026-12-22",
+          "hora_ultimo_registro": "16:53",
+          "dias_antiguedad": 1,
           "muestreos_ultimo_dia": 1,
           "historico_reciente": [
+            {
+              "fecha": "2026-12-22",
+              "hora": "16:53",
+              "tamano": "STANDAR",
+              "precio_kg": 45.0
+            },
             {
               "fecha": "2026-12-21",
               "hora": "16:21",
               "tamano": "STANDAR",
               "precio_kg": 15.0
+            }
+          ]
+        },
+        {
+          "taxon_id": 48,
+          "nombre_comun": "Pulpo",
+          "nombre_comun_corto": "Pulpo",
+          "nombre_cientifico": "Octopus mimus",
+          "precio_playa_kg": {
+            "promedio": 13.0,
+            "minimo": 13.0,
+            "maximo": 13.0,
+            "ultimo": 13.0
+          },
+          "precios_por_tamano": {
+            "STANDAR": 13.0
+          },
+          "fecha_ultimo_registro": "2026-12-22",
+          "hora_ultimo_registro": "16:53",
+          "dias_antiguedad": 1,
+          "muestreos_ultimo_dia": 1,
+          "historico_reciente": [
+            {
+              "fecha": "2026-12-22",
+              "hora": "16:53",
+              "tamano": "STANDAR",
+              "precio_kg": 13.0
+            },
+            {
+              "fecha": "2026-12-21",
+              "hora": "16:21",
+              "tamano": "STANDAR",
+              "precio_kg": 13.0
             }
           ]
         },
@@ -936,60 +1251,6 @@
               "hora": "16:21",
               "tamano": "STANDAR",
               "precio_kg": 60.0
-            }
-          ]
-        },
-        {
-          "taxon_id": 48,
-          "nombre_comun": "Pulpo",
-          "nombre_comun_corto": "Pulpo",
-          "nombre_cientifico": "Octopus mimus",
-          "precio_playa_kg": {
-            "promedio": 13.0,
-            "minimo": 13.0,
-            "maximo": 13.0,
-            "ultimo": 13.0
-          },
-          "precios_por_tamano": {
-            "STANDAR": 13.0
-          },
-          "fecha_ultimo_registro": "2026-12-21",
-          "hora_ultimo_registro": "16:21",
-          "dias_antiguedad": 2,
-          "muestreos_ultimo_dia": 1,
-          "historico_reciente": [
-            {
-              "fecha": "2026-12-21",
-              "hora": "16:21",
-              "tamano": "STANDAR",
-              "precio_kg": 13.0
-            }
-          ]
-        },
-        {
-          "taxon_id": 220,
-          "nombre_comun": "Raya águila chilena, raya águila, peje águila",
-          "nombre_comun_corto": "Raya águila chilena",
-          "nombre_cientifico": "Myliobatis chilensis",
-          "precio_playa_kg": {
-            "promedio": 3.5,
-            "minimo": 3.5,
-            "maximo": 3.5,
-            "ultimo": 3.5
-          },
-          "precios_por_tamano": {
-            "STANDAR": 3.5
-          },
-          "fecha_ultimo_registro": "2026-12-21",
-          "hora_ultimo_registro": "12:32",
-          "dias_antiguedad": 2,
-          "muestreos_ultimo_dia": 1,
-          "historico_reciente": [
-            {
-              "fecha": "2026-12-21",
-              "hora": "12:32",
-              "tamano": "STANDAR",
-              "precio_kg": 3.5
             }
           ]
         },
@@ -1028,9 +1289,9 @@
       "region": "COSTA",
       "departamento": "AREQUIPA",
       "tiene_datos_recientes": true,
-      "fecha_ultimo_muestreo": "2026-12-21",
-      "dias_antiguedad_min": 2,
-      "total_especies_vigentes": 8,
+      "fecha_ultimo_muestreo": "2026-12-22",
+      "dias_antiguedad_min": 1,
+      "total_especies_vigentes": 9,
       "especies": [
         {
           "taxon_id": 267,
@@ -1046,11 +1307,17 @@
           "precios_por_tamano": {
             "STANDAR": 3.0
           },
-          "fecha_ultimo_registro": "2026-12-21",
-          "hora_ultimo_registro": "17:38",
-          "dias_antiguedad": 2,
+          "fecha_ultimo_registro": "2026-12-22",
+          "hora_ultimo_registro": "17:46",
+          "dias_antiguedad": 1,
           "muestreos_ultimo_dia": 1,
           "historico_reciente": [
+            {
+              "fecha": "2026-12-22",
+              "hora": "17:46",
+              "tamano": "STANDAR",
+              "precio_kg": 3.0
+            },
             {
               "fecha": "2026-12-21",
               "hora": "17:38",
@@ -1073,16 +1340,49 @@
           "precios_por_tamano": {
             "STANDAR": 6.0
           },
-          "fecha_ultimo_registro": "2026-12-21",
-          "hora_ultimo_registro": "17:38",
-          "dias_antiguedad": 2,
+          "fecha_ultimo_registro": "2026-12-22",
+          "hora_ultimo_registro": "17:46",
+          "dias_antiguedad": 1,
           "muestreos_ultimo_dia": 1,
           "historico_reciente": [
+            {
+              "fecha": "2026-12-22",
+              "hora": "17:46",
+              "tamano": "STANDAR",
+              "precio_kg": 6.0
+            },
             {
               "fecha": "2026-12-21",
               "hora": "17:38",
               "tamano": "STANDAR",
               "precio_kg": 6.0
+            }
+          ]
+        },
+        {
+          "taxon_id": 130,
+          "nombre_comun": "Cachema, ayanque, ayangue",
+          "nombre_comun_corto": "Cachema",
+          "nombre_cientifico": "Cynoscion analis",
+          "precio_playa_kg": {
+            "promedio": 14.0,
+            "minimo": 14.0,
+            "maximo": 14.0,
+            "ultimo": 14.0
+          },
+          "precios_por_tamano": {
+            "STANDAR": 14.0
+          },
+          "fecha_ultimo_registro": "2026-12-22",
+          "hora_ultimo_registro": "12:48",
+          "dias_antiguedad": 1,
+          "muestreos_ultimo_dia": 1,
+          "historico_reciente": [
+            {
+              "fecha": "2026-12-22",
+              "hora": "12:48",
+              "tamano": "STANDAR",
+              "precio_kg": 14.0
             }
           ]
         },
@@ -1100,11 +1400,23 @@
           "precios_por_tamano": {
             "STANDAR": 16.0
           },
-          "fecha_ultimo_registro": "2026-12-21",
-          "hora_ultimo_registro": "17:38",
-          "dias_antiguedad": 2,
-          "muestreos_ultimo_dia": 1,
+          "fecha_ultimo_registro": "2026-12-22",
+          "hora_ultimo_registro": "17:46",
+          "dias_antiguedad": 1,
+          "muestreos_ultimo_dia": 2,
           "historico_reciente": [
+            {
+              "fecha": "2026-12-22",
+              "hora": "17:46",
+              "tamano": "STANDAR",
+              "precio_kg": 16.0
+            },
+            {
+              "fecha": "2026-12-22",
+              "hora": "12:48",
+              "tamano": "STANDAR",
+              "precio_kg": 16.0
+            },
             {
               "fecha": "2026-12-21",
               "hora": "17:38",
@@ -1119,19 +1431,38 @@
           "nombre_comun_corto": "Corvina",
           "nombre_cientifico": "Cilus gilberti",
           "precio_playa_kg": {
-            "promedio": 25.0,
+            "promedio": 26.67,
             "minimo": 25.0,
-            "maximo": 25.0,
+            "maximo": 30.0,
             "ultimo": 25.0
           },
           "precios_por_tamano": {
-            "MEDIANO": 25.0
+            "MEDIANO": 25.0,
+            "GRANDE": 30.0
           },
-          "fecha_ultimo_registro": "2026-12-21",
-          "hora_ultimo_registro": "17:38",
-          "dias_antiguedad": 2,
-          "muestreos_ultimo_dia": 1,
+          "fecha_ultimo_registro": "2026-12-22",
+          "hora_ultimo_registro": "17:46",
+          "dias_antiguedad": 1,
+          "muestreos_ultimo_dia": 3,
           "historico_reciente": [
+            {
+              "fecha": "2026-12-22",
+              "hora": "17:46",
+              "tamano": "MEDIANO",
+              "precio_kg": 25.0
+            },
+            {
+              "fecha": "2026-12-22",
+              "hora": "12:48",
+              "tamano": "GRANDE",
+              "precio_kg": 30.0
+            },
+            {
+              "fecha": "2026-12-22",
+              "hora": "12:48",
+              "tamano": "MEDIANO",
+              "precio_kg": 25.0
+            },
             {
               "fecha": "2026-12-21",
               "hora": "17:38",
@@ -1146,19 +1477,25 @@
           "nombre_comun_corto": "Lisa",
           "nombre_cientifico": "Mugil cephalus",
           "precio_playa_kg": {
-            "promedio": 6.0,
-            "minimo": 6.0,
-            "maximo": 6.0,
-            "ultimo": 6.0
+            "promedio": 7.0,
+            "minimo": 7.0,
+            "maximo": 7.0,
+            "ultimo": 7.0
           },
           "precios_por_tamano": {
-            "STANDAR": 6.0
+            "STANDAR": 7.0
           },
-          "fecha_ultimo_registro": "2026-12-21",
-          "hora_ultimo_registro": "12:39",
-          "dias_antiguedad": 2,
+          "fecha_ultimo_registro": "2026-12-22",
+          "hora_ultimo_registro": "12:48",
+          "dias_antiguedad": 1,
           "muestreos_ultimo_dia": 1,
           "historico_reciente": [
+            {
+              "fecha": "2026-12-22",
+              "hora": "12:48",
+              "tamano": "STANDAR",
+              "precio_kg": 7.0
+            },
             {
               "fecha": "2026-12-21",
               "hora": "12:39",
@@ -1181,11 +1518,23 @@
           "precios_por_tamano": {
             "STANDAR": 8.0
           },
-          "fecha_ultimo_registro": "2026-12-21",
-          "hora_ultimo_registro": "17:38",
-          "dias_antiguedad": 2,
+          "fecha_ultimo_registro": "2026-12-22",
+          "hora_ultimo_registro": "17:46",
+          "dias_antiguedad": 1,
           "muestreos_ultimo_dia": 2,
           "historico_reciente": [
+            {
+              "fecha": "2026-12-22",
+              "hora": "17:46",
+              "tamano": "STANDAR",
+              "precio_kg": 8.0
+            },
+            {
+              "fecha": "2026-12-22",
+              "hora": "12:48",
+              "tamano": "STANDAR",
+              "precio_kg": 8.0
+            },
             {
               "fecha": "2026-12-21",
               "hora": "17:38",
@@ -1214,11 +1563,23 @@
           "precios_por_tamano": {
             "STANDAR": 15.0
           },
-          "fecha_ultimo_registro": "2026-12-21",
-          "hora_ultimo_registro": "17:38",
-          "dias_antiguedad": 2,
+          "fecha_ultimo_registro": "2026-12-22",
+          "hora_ultimo_registro": "17:46",
+          "dias_antiguedad": 1,
           "muestreos_ultimo_dia": 2,
           "historico_reciente": [
+            {
+              "fecha": "2026-12-22",
+              "hora": "17:46",
+              "tamano": "STANDAR",
+              "precio_kg": 15.0
+            },
+            {
+              "fecha": "2026-12-22",
+              "hora": "12:48",
+              "tamano": "STANDAR",
+              "precio_kg": 15.0
+            },
             {
               "fecha": "2026-12-21",
               "hora": "17:38",
@@ -1247,11 +1608,17 @@
           "precios_por_tamano": {
             "STANDAR": 5.0
           },
-          "fecha_ultimo_registro": "2026-12-21",
-          "hora_ultimo_registro": "17:38",
-          "dias_antiguedad": 2,
+          "fecha_ultimo_registro": "2026-12-22",
+          "hora_ultimo_registro": "17:46",
+          "dias_antiguedad": 1,
           "muestreos_ultimo_dia": 1,
           "historico_reciente": [
+            {
+              "fecha": "2026-12-22",
+              "hora": "17:46",
+              "tamano": "STANDAR",
+              "precio_kg": 5.0
+            },
             {
               "fecha": "2026-12-21",
               "hora": "17:38",
@@ -1268,10 +1635,115 @@
       "region": "COSTA",
       "departamento": "AREQUIPA",
       "tiene_datos_recientes": true,
-      "fecha_ultimo_muestreo": "2026-12-22",
-      "dias_antiguedad_min": 1,
+      "fecha_ultimo_muestreo": "2026-12-23",
+      "dias_antiguedad_min": 0,
       "total_especies_vigentes": 6,
       "especies": [
+        {
+          "taxon_id": 9,
+          "nombre_comun": "Ovas de volador, Cau cau",
+          "nombre_comun_corto": "Ovas de volador",
+          "nombre_cientifico": "Ovas de volador, Cau cau",
+          "precio_playa_kg": {
+            "promedio": 60.0,
+            "minimo": 60.0,
+            "maximo": 60.0,
+            "ultimo": 60.0
+          },
+          "precios_por_tamano": {
+            "STANDAR": 60.0
+          },
+          "fecha_ultimo_registro": "2026-12-23",
+          "hora_ultimo_registro": "08:22",
+          "dias_antiguedad": 0,
+          "muestreos_ultimo_dia": 1,
+          "historico_reciente": [
+            {
+              "fecha": "2026-12-23",
+              "hora": "08:22",
+              "tamano": "STANDAR",
+              "precio_kg": 60.0
+            },
+            {
+              "fecha": "2026-12-21",
+              "hora": "12:07",
+              "tamano": "STANDAR",
+              "precio_kg": 62.0
+            }
+          ]
+        },
+        {
+          "taxon_id": 159,
+          "nombre_comun": "Perico, dorado",
+          "nombre_comun_corto": "Perico",
+          "nombre_cientifico": "Coryphaena hippurus",
+          "precio_playa_kg": {
+            "promedio": 18.0,
+            "minimo": 18.0,
+            "maximo": 18.0,
+            "ultimo": 18.0
+          },
+          "precios_por_tamano": {
+            "STANDAR": 18.0
+          },
+          "fecha_ultimo_registro": "2026-12-23",
+          "hora_ultimo_registro": "08:22",
+          "dias_antiguedad": 0,
+          "muestreos_ultimo_dia": 1,
+          "historico_reciente": [
+            {
+              "fecha": "2026-12-23",
+              "hora": "08:22",
+              "tamano": "STANDAR",
+              "precio_kg": 18.0
+            },
+            {
+              "fecha": "2026-12-22",
+              "hora": "16:16",
+              "tamano": "STANDAR",
+              "precio_kg": 13.0
+            },
+            {
+              "fecha": "2026-12-22",
+              "hora": "08:47",
+              "tamano": "STANDAR",
+              "precio_kg": 18.0
+            }
+          ]
+        },
+        {
+          "taxon_id": 48,
+          "nombre_comun": "Pulpo",
+          "nombre_comun_corto": "Pulpo",
+          "nombre_cientifico": "Octopus mimus",
+          "precio_playa_kg": {
+            "promedio": 17.0,
+            "minimo": 17.0,
+            "maximo": 17.0,
+            "ultimo": 17.0
+          },
+          "precios_por_tamano": {
+            "STANDAR": 17.0
+          },
+          "fecha_ultimo_registro": "2026-12-23",
+          "hora_ultimo_registro": "16:07",
+          "dias_antiguedad": 0,
+          "muestreos_ultimo_dia": 1,
+          "historico_reciente": [
+            {
+              "fecha": "2026-12-23",
+              "hora": "16:07",
+              "tamano": "STANDAR",
+              "precio_kg": 17.0
+            },
+            {
+              "fecha": "2026-12-21",
+              "hora": "16:15",
+              "tamano": "STANDAR",
+              "precio_kg": 18.0
+            }
+          ]
+        },
         {
           "taxon_id": 37,
           "nombre_comun": "Chanque, tolina, pata de burro, abalón",
@@ -1327,39 +1799,6 @@
           ]
         },
         {
-          "taxon_id": 159,
-          "nombre_comun": "Perico, dorado",
-          "nombre_comun_corto": "Perico",
-          "nombre_cientifico": "Coryphaena hippurus",
-          "precio_playa_kg": {
-            "promedio": 15.5,
-            "minimo": 13.0,
-            "maximo": 18.0,
-            "ultimo": 13.0
-          },
-          "precios_por_tamano": {
-            "STANDAR": 15.5
-          },
-          "fecha_ultimo_registro": "2026-12-22",
-          "hora_ultimo_registro": "16:16",
-          "dias_antiguedad": 1,
-          "muestreos_ultimo_dia": 2,
-          "historico_reciente": [
-            {
-              "fecha": "2026-12-22",
-              "hora": "16:16",
-              "tamano": "STANDAR",
-              "precio_kg": 13.0
-            },
-            {
-              "fecha": "2026-12-22",
-              "hora": "08:47",
-              "tamano": "STANDAR",
-              "precio_kg": 18.0
-            }
-          ]
-        },
-        {
           "taxon_id": 109,
           "nombre_comun": "Tiburón azul, chiri, tiburón, tintorera",
           "nombre_comun_corto": "Tiburón azul",
@@ -1385,60 +1824,6 @@
               "precio_kg": 4.0
             }
           ]
-        },
-        {
-          "taxon_id": 9,
-          "nombre_comun": "Ovas de volador, Cau cau",
-          "nombre_comun_corto": "Ovas de volador",
-          "nombre_cientifico": "Ovas de volador, Cau cau",
-          "precio_playa_kg": {
-            "promedio": 62.0,
-            "minimo": 62.0,
-            "maximo": 62.0,
-            "ultimo": 62.0
-          },
-          "precios_por_tamano": {
-            "STANDAR": 62.0
-          },
-          "fecha_ultimo_registro": "2026-12-21",
-          "hora_ultimo_registro": "12:07",
-          "dias_antiguedad": 2,
-          "muestreos_ultimo_dia": 1,
-          "historico_reciente": [
-            {
-              "fecha": "2026-12-21",
-              "hora": "12:07",
-              "tamano": "STANDAR",
-              "precio_kg": 62.0
-            }
-          ]
-        },
-        {
-          "taxon_id": 48,
-          "nombre_comun": "Pulpo",
-          "nombre_comun_corto": "Pulpo",
-          "nombre_cientifico": "Octopus mimus",
-          "precio_playa_kg": {
-            "promedio": 18.0,
-            "minimo": 18.0,
-            "maximo": 18.0,
-            "ultimo": 18.0
-          },
-          "precios_por_tamano": {
-            "STANDAR": 18.0
-          },
-          "fecha_ultimo_registro": "2026-12-21",
-          "hora_ultimo_registro": "16:15",
-          "dias_antiguedad": 2,
-          "muestreos_ultimo_dia": 1,
-          "historico_reciente": [
-            {
-              "fecha": "2026-12-21",
-              "hora": "16:15",
-              "tamano": "STANDAR",
-              "precio_kg": 18.0
-            }
-          ]
         }
       ]
     },
@@ -1448,10 +1833,97 @@
       "region": "COSTA",
       "departamento": "AREQUIPA",
       "tiene_datos_recientes": true,
-      "fecha_ultimo_muestreo": "2026-12-22",
-      "dias_antiguedad_min": 1,
-      "total_especies_vigentes": 3,
+      "fecha_ultimo_muestreo": "2026-12-23",
+      "dias_antiguedad_min": 0,
+      "total_especies_vigentes": 5,
       "especies": [
+        {
+          "taxon_id": 168,
+          "nombre_comun": "Jurel, furel, cairel, jurel del Pacífico Sur, jurelillo",
+          "nombre_comun_corto": "Jurel",
+          "nombre_cientifico": "Trachurus murphyi",
+          "precio_playa_kg": {
+            "promedio": 10.0,
+            "minimo": 10.0,
+            "maximo": 10.0,
+            "ultimo": 10.0
+          },
+          "precios_por_tamano": {
+            "STANDAR": 10.0
+          },
+          "fecha_ultimo_registro": "2026-12-23",
+          "hora_ultimo_registro": "16:01",
+          "dias_antiguedad": 0,
+          "muestreos_ultimo_dia": 1,
+          "historico_reciente": [
+            {
+              "fecha": "2026-12-23",
+              "hora": "16:01",
+              "tamano": "STANDAR",
+              "precio_kg": 10.0
+            },
+            {
+              "fecha": "2026-12-22",
+              "hora": "16:01",
+              "tamano": "STANDAR",
+              "precio_kg": 10.0
+            }
+          ]
+        },
+        {
+          "taxon_id": 45,
+          "nombre_comun": "Lapa",
+          "nombre_comun_corto": "Lapa",
+          "nombre_cientifico": "Fissurella sp.",
+          "precio_playa_kg": {
+            "promedio": 15.0,
+            "minimo": 15.0,
+            "maximo": 15.0,
+            "ultimo": 15.0
+          },
+          "precios_por_tamano": {
+            "STANDAR": 15.0
+          },
+          "fecha_ultimo_registro": "2026-12-23",
+          "hora_ultimo_registro": "16:01",
+          "dias_antiguedad": 0,
+          "muestreos_ultimo_dia": 1,
+          "historico_reciente": [
+            {
+              "fecha": "2026-12-23",
+              "hora": "16:01",
+              "tamano": "STANDAR",
+              "precio_kg": 15.0
+            }
+          ]
+        },
+        {
+          "taxon_id": 48,
+          "nombre_comun": "Pulpo",
+          "nombre_comun_corto": "Pulpo",
+          "nombre_cientifico": "Octopus mimus",
+          "precio_playa_kg": {
+            "promedio": 20.0,
+            "minimo": 20.0,
+            "maximo": 20.0,
+            "ultimo": 20.0
+          },
+          "precios_por_tamano": {
+            "STANDAR": 20.0
+          },
+          "fecha_ultimo_registro": "2026-12-23",
+          "hora_ultimo_registro": "16:01",
+          "dias_antiguedad": 0,
+          "muestreos_ultimo_dia": 1,
+          "historico_reciente": [
+            {
+              "fecha": "2026-12-23",
+              "hora": "16:01",
+              "tamano": "STANDAR",
+              "precio_kg": 20.0
+            }
+          ]
+        },
         {
           "taxon_id": 122,
           "nombre_comun": "Bonito, chauchilla, cerrajon, mono, marrajo",
@@ -1511,30 +1983,103 @@
               "precio_kg": 10.0
             }
           ]
-        },
+        }
+      ]
+    },
+    {
+      "lugar_id": 46,
+      "puerto": "MATARANI",
+      "region": "COSTA",
+      "departamento": "AREQUIPA",
+      "tiene_datos_recientes": true,
+      "fecha_ultimo_muestreo": "2026-12-23",
+      "dias_antiguedad_min": 0,
+      "total_especies_vigentes": 3,
+      "especies": [
         {
-          "taxon_id": 168,
-          "nombre_comun": "Jurel, furel, cairel, jurel del Pacífico Sur, jurelillo",
-          "nombre_comun_corto": "Jurel",
-          "nombre_cientifico": "Trachurus murphyi",
+          "taxon_id": 38,
+          "nombre_comun": "Choro, cholga, mejillón",
+          "nombre_comun_corto": "Choro",
+          "nombre_cientifico": "Aulacomya atra",
           "precio_playa_kg": {
-            "promedio": 10.0,
-            "minimo": 10.0,
-            "maximo": 10.0,
-            "ultimo": 10.0
+            "promedio": 4.0,
+            "minimo": 4.0,
+            "maximo": 4.0,
+            "ultimo": 4.0
           },
           "precios_por_tamano": {
-            "STANDAR": 10.0
+            "STANDAR": 4.0
           },
-          "fecha_ultimo_registro": "2026-12-22",
-          "hora_ultimo_registro": "16:01",
-          "dias_antiguedad": 1,
+          "fecha_ultimo_registro": "2026-12-23",
+          "hora_ultimo_registro": "16:00",
+          "dias_antiguedad": 0,
           "muestreos_ultimo_dia": 1,
           "historico_reciente": [
             {
-              "fecha": "2026-12-22",
-              "hora": "16:01",
+              "fecha": "2026-12-23",
+              "hora": "16:00",
               "tamano": "STANDAR",
+              "precio_kg": 4.0
+            }
+          ]
+        },
+        {
+          "taxon_id": 45,
+          "nombre_comun": "Lapa",
+          "nombre_comun_corto": "Lapa",
+          "nombre_cientifico": "Fissurella sp.",
+          "precio_playa_kg": {
+            "promedio": 14.0,
+            "minimo": 14.0,
+            "maximo": 14.0,
+            "ultimo": 14.0
+          },
+          "precios_por_tamano": {
+            "STANDAR": 14.0
+          },
+          "fecha_ultimo_registro": "2026-12-23",
+          "hora_ultimo_registro": "16:00",
+          "dias_antiguedad": 0,
+          "muestreos_ultimo_dia": 1,
+          "historico_reciente": [
+            {
+              "fecha": "2026-12-23",
+              "hora": "16:00",
+              "tamano": "STANDAR",
+              "precio_kg": 14.0
+            }
+          ]
+        },
+        {
+          "taxon_id": 48,
+          "nombre_comun": "Pulpo",
+          "nombre_comun_corto": "Pulpo",
+          "nombre_cientifico": "Octopus mimus",
+          "precio_playa_kg": {
+            "promedio": 14.25,
+            "minimo": 10.0,
+            "maximo": 18.5,
+            "ultimo": 18.5
+          },
+          "precios_por_tamano": {
+            "PEQUEÑO": 10.0,
+            "GRANDE": 18.5
+          },
+          "fecha_ultimo_registro": "2026-12-23",
+          "hora_ultimo_registro": "16:00",
+          "dias_antiguedad": 0,
+          "muestreos_ultimo_dia": 2,
+          "historico_reciente": [
+            {
+              "fecha": "2026-12-23",
+              "hora": "16:00",
+              "tamano": "GRANDE",
+              "precio_kg": 18.5
+            },
+            {
+              "fecha": "2026-12-23",
+              "hora": "16:00",
+              "tamano": "PEQUEÑO",
               "precio_kg": 10.0
             }
           ]
@@ -1667,10 +2212,615 @@
       "region": "COSTA",
       "departamento": "CALLAO",
       "tiene_datos_recientes": true,
-      "fecha_ultimo_muestreo": "2026-12-21",
-      "dias_antiguedad_min": 2,
-      "total_especies_vigentes": 14,
+      "fecha_ultimo_muestreo": "2026-12-22",
+      "dias_antiguedad_min": 1,
+      "total_especies_vigentes": 19,
       "especies": [
+        {
+          "taxon_id": 122,
+          "nombre_comun": "Bonito, chauchilla, cerrajon, mono, marrajo",
+          "nombre_comun_corto": "Bonito",
+          "nombre_cientifico": "Sarda chiliensis",
+          "precio_playa_kg": {
+            "promedio": 8.0,
+            "minimo": 8.0,
+            "maximo": 8.0,
+            "ultimo": 8.0
+          },
+          "precios_por_tamano": {
+            "STANDAR": 8.0
+          },
+          "fecha_ultimo_registro": "2026-12-22",
+          "hora_ultimo_registro": "08:00",
+          "dias_antiguedad": 1,
+          "muestreos_ultimo_dia": 1,
+          "historico_reciente": [
+            {
+              "fecha": "2026-12-22",
+              "hora": "08:00",
+              "tamano": "STANDAR",
+              "precio_kg": 8.0
+            }
+          ]
+        },
+        {
+          "taxon_id": 130,
+          "nombre_comun": "Cachema, ayanque, ayangue",
+          "nombre_comun_corto": "Cachema",
+          "nombre_cientifico": "Cynoscion analis",
+          "precio_playa_kg": {
+            "promedio": 13.5,
+            "minimo": 13.0,
+            "maximo": 14.0,
+            "ultimo": 13.0
+          },
+          "precios_por_tamano": {
+            "GRANDE": 13.5
+          },
+          "fecha_ultimo_registro": "2026-12-22",
+          "hora_ultimo_registro": "08:00",
+          "dias_antiguedad": 1,
+          "muestreos_ultimo_dia": 2,
+          "historico_reciente": [
+            {
+              "fecha": "2026-12-22",
+              "hora": "08:00",
+              "tamano": "GRANDE",
+              "precio_kg": 14.0
+            },
+            {
+              "fecha": "2026-12-22",
+              "hora": "08:00",
+              "tamano": "GRANDE",
+              "precio_kg": 13.0
+            },
+            {
+              "fecha": "2026-12-21",
+              "hora": "08:00",
+              "tamano": "GRANDE",
+              "precio_kg": 15.0
+            },
+            {
+              "fecha": "2026-12-21",
+              "hora": "08:00",
+              "tamano": "PEQUEÑO",
+              "precio_kg": 3.3
+            }
+          ]
+        },
+        {
+          "taxon_id": 36,
+          "nombre_comun": "Caracol, caracol negro, caracol común, caracol plomo",
+          "nombre_comun_corto": "Caracol",
+          "nombre_cientifico": "Thaisella chocolata",
+          "precio_playa_kg": {
+            "promedio": 3.0,
+            "minimo": 3.0,
+            "maximo": 3.0,
+            "ultimo": 3.0
+          },
+          "precios_por_tamano": {
+            "STANDAR": 3.0
+          },
+          "fecha_ultimo_registro": "2026-12-22",
+          "hora_ultimo_registro": "16:00",
+          "dias_antiguedad": 1,
+          "muestreos_ultimo_dia": 1,
+          "historico_reciente": [
+            {
+              "fecha": "2026-12-22",
+              "hora": "16:00",
+              "tamano": "STANDAR",
+              "precio_kg": 3.0
+            },
+            {
+              "fecha": "2026-12-21",
+              "hora": "16:00",
+              "tamano": "STANDAR",
+              "precio_kg": 3.0
+            }
+          ]
+        },
+        {
+          "taxon_id": 195,
+          "nombre_comun": "Chiri, palometa, cometrapo, pampano, pampanito",
+          "nombre_comun_corto": "Chiri",
+          "nombre_cientifico": "Peprilus medius",
+          "precio_playa_kg": {
+            "promedio": 6.5,
+            "minimo": 3.0,
+            "maximo": 10.0,
+            "ultimo": 10.0
+          },
+          "precios_por_tamano": {
+            "PEQUEÑO": 3.0,
+            "MEDIANO": 10.0
+          },
+          "fecha_ultimo_registro": "2026-12-22",
+          "hora_ultimo_registro": "08:00",
+          "dias_antiguedad": 1,
+          "muestreos_ultimo_dia": 2,
+          "historico_reciente": [
+            {
+              "fecha": "2026-12-22",
+              "hora": "08:00",
+              "tamano": "MEDIANO",
+              "precio_kg": 10.0
+            },
+            {
+              "fecha": "2026-12-22",
+              "hora": "08:00",
+              "tamano": "PEQUEÑO",
+              "precio_kg": 3.0
+            },
+            {
+              "fecha": "2026-12-21",
+              "hora": "16:00",
+              "tamano": "MEDIANO",
+              "precio_kg": 10.0
+            },
+            {
+              "fecha": "2026-12-21",
+              "hora": "16:00",
+              "tamano": "PEQUEÑO",
+              "precio_kg": 5.0
+            }
+          ]
+        },
+        {
+          "taxon_id": 152,
+          "nombre_comun": "Chita, sargo del sur",
+          "nombre_comun_corto": "Chita",
+          "nombre_cientifico": "Anisotremus scapularis",
+          "precio_playa_kg": {
+            "promedio": 20.0,
+            "minimo": 20.0,
+            "maximo": 20.0,
+            "ultimo": 20.0
+          },
+          "precios_por_tamano": {
+            "STANDAR": 20.0
+          },
+          "fecha_ultimo_registro": "2026-12-22",
+          "hora_ultimo_registro": "16:00",
+          "dias_antiguedad": 1,
+          "muestreos_ultimo_dia": 1,
+          "historico_reciente": [
+            {
+              "fecha": "2026-12-22",
+              "hora": "16:00",
+              "tamano": "STANDAR",
+              "precio_kg": 20.0
+            },
+            {
+              "fecha": "2026-12-21",
+              "hora": "16:00",
+              "tamano": "STANDAR",
+              "precio_kg": 20.0
+            }
+          ]
+        },
+        {
+          "taxon_id": 140,
+          "nombre_comun": "Coco, suco, roncador, coco dorado, lambe coco, chula",
+          "nombre_comun_corto": "Coco",
+          "nombre_cientifico": "Paralonchurus peruanus",
+          "precio_playa_kg": {
+            "promedio": 6.15,
+            "minimo": 2.3,
+            "maximo": 10.0,
+            "ultimo": 10.0
+          },
+          "precios_por_tamano": {
+            "PEQUEÑO": 2.3,
+            "MEDIANO": 10.0
+          },
+          "fecha_ultimo_registro": "2026-12-22",
+          "hora_ultimo_registro": "08:00",
+          "dias_antiguedad": 1,
+          "muestreos_ultimo_dia": 2,
+          "historico_reciente": [
+            {
+              "fecha": "2026-12-22",
+              "hora": "08:00",
+              "tamano": "MEDIANO",
+              "precio_kg": 10.0
+            },
+            {
+              "fecha": "2026-12-22",
+              "hora": "08:00",
+              "tamano": "PEQUEÑO",
+              "precio_kg": 2.3
+            },
+            {
+              "fecha": "2026-12-21",
+              "hora": "16:00",
+              "tamano": "MEDIANO",
+              "precio_kg": 10.0
+            },
+            {
+              "fecha": "2026-12-21",
+              "hora": "16:00",
+              "tamano": "PEQUEÑO",
+              "precio_kg": 5.0
+            },
+            {
+              "fecha": "2026-12-21",
+              "hora": "08:00",
+              "tamano": "GRANDE",
+              "precio_kg": 16.0
+            },
+            {
+              "fecha": "2026-12-21",
+              "hora": "08:00",
+              "tamano": "PEQUEÑO",
+              "precio_kg": 3.3
+            }
+          ]
+        },
+        {
+          "taxon_id": 173,
+          "nombre_comun": "Lisa, lisa común, comebarro, lisa rayada",
+          "nombre_comun_corto": "Lisa",
+          "nombre_cientifico": "Mugil cephalus",
+          "precio_playa_kg": {
+            "promedio": 7.0,
+            "minimo": 7.0,
+            "maximo": 7.0,
+            "ultimo": 7.0
+          },
+          "precios_por_tamano": {
+            "MEDIANO": 7.0
+          },
+          "fecha_ultimo_registro": "2026-12-22",
+          "hora_ultimo_registro": "08:00",
+          "dias_antiguedad": 1,
+          "muestreos_ultimo_dia": 1,
+          "historico_reciente": [
+            {
+              "fecha": "2026-12-22",
+              "hora": "08:00",
+              "tamano": "MEDIANO",
+              "precio_kg": 7.0
+            }
+          ]
+        },
+        {
+          "taxon_id": 174,
+          "nombre_comun": "Lorna, cholo, roncacho, losna",
+          "nombre_comun_corto": "Lorna",
+          "nombre_cientifico": "Callaus deliciosa",
+          "precio_playa_kg": {
+            "promedio": 6.0,
+            "minimo": 6.0,
+            "maximo": 6.0,
+            "ultimo": 6.0
+          },
+          "precios_por_tamano": {
+            "STANDAR": 6.0
+          },
+          "fecha_ultimo_registro": "2026-12-22",
+          "hora_ultimo_registro": "08:00",
+          "dias_antiguedad": 1,
+          "muestreos_ultimo_dia": 1,
+          "historico_reciente": [
+            {
+              "fecha": "2026-12-22",
+              "hora": "08:00",
+              "tamano": "STANDAR",
+              "precio_kg": 6.0
+            },
+            {
+              "fecha": "2026-12-21",
+              "hora": "08:00",
+              "tamano": "STANDAR",
+              "precio_kg": 5.3
+            }
+          ]
+        },
+        {
+          "taxon_id": 175,
+          "nombre_comun": "Machete, machetillo, machuelo",
+          "nombre_comun_corto": "Machete",
+          "nombre_cientifico": "Ethmidium maculatum",
+          "precio_playa_kg": {
+            "promedio": 3.0,
+            "minimo": 3.0,
+            "maximo": 3.0,
+            "ultimo": 3.0
+          },
+          "precios_por_tamano": {
+            "STANDAR": 3.0
+          },
+          "fecha_ultimo_registro": "2026-12-22",
+          "hora_ultimo_registro": "08:00",
+          "dias_antiguedad": 1,
+          "muestreos_ultimo_dia": 1,
+          "historico_reciente": [
+            {
+              "fecha": "2026-12-22",
+              "hora": "08:00",
+              "tamano": "STANDAR",
+              "precio_kg": 3.0
+            }
+          ]
+        },
+        {
+          "taxon_id": 176,
+          "nombre_comun": "Machete de hebra, dinamarca, machelo hebra pinchagua",
+          "nombre_comun_corto": "Machete de hebra",
+          "nombre_cientifico": "Opisthonema libertate",
+          "precio_playa_kg": {
+            "promedio": 2.3,
+            "minimo": 2.3,
+            "maximo": 2.3,
+            "ultimo": 2.3
+          },
+          "precios_por_tamano": {
+            "STANDAR": 2.3
+          },
+          "fecha_ultimo_registro": "2026-12-22",
+          "hora_ultimo_registro": "08:00",
+          "dias_antiguedad": 1,
+          "muestreos_ultimo_dia": 1,
+          "historico_reciente": [
+            {
+              "fecha": "2026-12-22",
+              "hora": "08:00",
+              "tamano": "STANDAR",
+              "precio_kg": 2.3
+            },
+            {
+              "fecha": "2026-12-21",
+              "hora": "16:00",
+              "tamano": "STANDAR",
+              "precio_kg": 2.0
+            },
+            {
+              "fecha": "2026-12-21",
+              "hora": "08:00",
+              "tamano": "STANDAR",
+              "precio_kg": 2.3
+            }
+          ]
+        },
+        {
+          "taxon_id": 196,
+          "nombre_comun": "Pámpano, pampanito, cometrapo, palometa",
+          "nombre_comun_corto": "Pámpano",
+          "nombre_cientifico": "Trachinotus paitensis",
+          "precio_playa_kg": {
+            "promedio": 8.67,
+            "minimo": 4.0,
+            "maximo": 12.0,
+            "ultimo": 12.0
+          },
+          "precios_por_tamano": {
+            "PEQUEÑO": 4.0,
+            "MEDIANO": 11.0
+          },
+          "fecha_ultimo_registro": "2026-12-22",
+          "hora_ultimo_registro": "16:00",
+          "dias_antiguedad": 1,
+          "muestreos_ultimo_dia": 3,
+          "historico_reciente": [
+            {
+              "fecha": "2026-12-22",
+              "hora": "16:00",
+              "tamano": "MEDIANO",
+              "precio_kg": 12.0
+            },
+            {
+              "fecha": "2026-12-22",
+              "hora": "08:00",
+              "tamano": "MEDIANO",
+              "precio_kg": 10.0
+            },
+            {
+              "fecha": "2026-12-22",
+              "hora": "08:00",
+              "tamano": "PEQUEÑO",
+              "precio_kg": 4.0
+            },
+            {
+              "fecha": "2026-12-21",
+              "hora": "08:00",
+              "tamano": "MEDIANO",
+              "precio_kg": 10.0
+            },
+            {
+              "fecha": "2026-12-21",
+              "hora": "08:00",
+              "tamano": "PEQUEÑO",
+              "precio_kg": 5.0
+            }
+          ]
+        },
+        {
+          "taxon_id": 48,
+          "nombre_comun": "Pulpo",
+          "nombre_comun_corto": "Pulpo",
+          "nombre_cientifico": "Octopus mimus",
+          "precio_playa_kg": {
+            "promedio": 10.0,
+            "minimo": 5.0,
+            "maximo": 15.0,
+            "ultimo": 15.0
+          },
+          "precios_por_tamano": {
+            "PEQUEÑO": 5.0,
+            "GRANDE": 15.0
+          },
+          "fecha_ultimo_registro": "2026-12-22",
+          "hora_ultimo_registro": "16:00",
+          "dias_antiguedad": 1,
+          "muestreos_ultimo_dia": 2,
+          "historico_reciente": [
+            {
+              "fecha": "2026-12-22",
+              "hora": "16:00",
+              "tamano": "GRANDE",
+              "precio_kg": 15.0
+            },
+            {
+              "fecha": "2026-12-22",
+              "hora": "16:00",
+              "tamano": "PEQUEÑO",
+              "precio_kg": 5.0
+            },
+            {
+              "fecha": "2026-12-21",
+              "hora": "16:00",
+              "tamano": "GRANDE",
+              "precio_kg": 15.0
+            },
+            {
+              "fecha": "2026-12-21",
+              "hora": "16:00",
+              "tamano": "PEQUEÑO",
+              "precio_kg": 5.0
+            }
+          ]
+        },
+        {
+          "taxon_id": 221,
+          "nombre_comun": "Raya águila peruana, raya águila, raya, raya de punta",
+          "nombre_comun_corto": "Raya águila peruana",
+          "nombre_cientifico": "Myliobatis peruviana",
+          "precio_playa_kg": {
+            "promedio": 3.0,
+            "minimo": 3.0,
+            "maximo": 3.0,
+            "ultimo": 3.0
+          },
+          "precios_por_tamano": {
+            "MEDIANO": 3.0
+          },
+          "fecha_ultimo_registro": "2026-12-22",
+          "hora_ultimo_registro": "16:00",
+          "dias_antiguedad": 1,
+          "muestreos_ultimo_dia": 1,
+          "historico_reciente": [
+            {
+              "fecha": "2026-12-22",
+              "hora": "16:00",
+              "tamano": "MEDIANO",
+              "precio_kg": 3.0
+            }
+          ]
+        },
+        {
+          "taxon_id": 233,
+          "nombre_comun": "Sierra, verle",
+          "nombre_comun_corto": "Sierra",
+          "nombre_cientifico": "Scomberomorus sierra",
+          "precio_playa_kg": {
+            "promedio": 12.0,
+            "minimo": 12.0,
+            "maximo": 12.0,
+            "ultimo": 12.0
+          },
+          "precios_por_tamano": {
+            "GRANDE": 12.0
+          },
+          "fecha_ultimo_registro": "2026-12-22",
+          "hora_ultimo_registro": "16:00",
+          "dias_antiguedad": 1,
+          "muestreos_ultimo_dia": 2,
+          "historico_reciente": [
+            {
+              "fecha": "2026-12-22",
+              "hora": "16:00",
+              "tamano": "GRANDE",
+              "precio_kg": 12.0
+            },
+            {
+              "fecha": "2026-12-22",
+              "hora": "08:00",
+              "tamano": "GRANDE",
+              "precio_kg": 12.0
+            },
+            {
+              "fecha": "2026-12-21",
+              "hora": "16:00",
+              "tamano": "STANDAR",
+              "precio_kg": 12.0
+            }
+          ]
+        },
+        {
+          "taxon_id": 246,
+          "nombre_comun": "Tollo manchado, tollo rara",
+          "nombre_comun_corto": "Tollo manchado",
+          "nombre_cientifico": "Triakis maculata",
+          "precio_playa_kg": {
+            "promedio": 8.0,
+            "minimo": 8.0,
+            "maximo": 8.0,
+            "ultimo": 8.0
+          },
+          "precios_por_tamano": {
+            "MEDIANO": 8.0
+          },
+          "fecha_ultimo_registro": "2026-12-22",
+          "hora_ultimo_registro": "16:00",
+          "dias_antiguedad": 1,
+          "muestreos_ultimo_dia": 1,
+          "historico_reciente": [
+            {
+              "fecha": "2026-12-22",
+              "hora": "16:00",
+              "tamano": "MEDIANO",
+              "precio_kg": 8.0
+            }
+          ]
+        },
+        {
+          "taxon_id": 238,
+          "nombre_comun": "Trambollo, tomollo, chalapo ojos",
+          "nombre_comun_corto": "Trambollo",
+          "nombre_cientifico": "Labrisomus philippii",
+          "precio_playa_kg": {
+            "promedio": 11.5,
+            "minimo": 8.0,
+            "maximo": 15.0,
+            "ultimo": 15.0
+          },
+          "precios_por_tamano": {
+            "PEQUEÑO": 8.0,
+            "MEDIANO": 15.0
+          },
+          "fecha_ultimo_registro": "2026-12-22",
+          "hora_ultimo_registro": "16:00",
+          "dias_antiguedad": 1,
+          "muestreos_ultimo_dia": 2,
+          "historico_reciente": [
+            {
+              "fecha": "2026-12-22",
+              "hora": "16:00",
+              "tamano": "MEDIANO",
+              "precio_kg": 15.0
+            },
+            {
+              "fecha": "2026-12-22",
+              "hora": "16:00",
+              "tamano": "PEQUEÑO",
+              "precio_kg": 8.0
+            },
+            {
+              "fecha": "2026-12-21",
+              "hora": "16:00",
+              "tamano": "MEDIANO",
+              "precio_kg": 16.0
+            },
+            {
+              "fecha": "2026-12-21",
+              "hora": "16:00",
+              "tamano": "PEQUEÑO",
+              "precio_kg": 8.0
+            }
+          ]
+        },
         {
           "taxon_id": 115,
           "nombre_comun": "Barrilete negro, tamborin, melva, fragata, botellita",
@@ -1733,303 +2883,6 @@
           ]
         },
         {
-          "taxon_id": 130,
-          "nombre_comun": "Cachema, ayanque, ayangue",
-          "nombre_comun_corto": "Cachema",
-          "nombre_cientifico": "Cynoscion analis",
-          "precio_playa_kg": {
-            "promedio": 9.15,
-            "minimo": 3.3,
-            "maximo": 15.0,
-            "ultimo": 15.0
-          },
-          "precios_por_tamano": {
-            "PEQUEÑO": 3.3,
-            "GRANDE": 15.0
-          },
-          "fecha_ultimo_registro": "2026-12-21",
-          "hora_ultimo_registro": "08:00",
-          "dias_antiguedad": 2,
-          "muestreos_ultimo_dia": 2,
-          "historico_reciente": [
-            {
-              "fecha": "2026-12-21",
-              "hora": "08:00",
-              "tamano": "GRANDE",
-              "precio_kg": 15.0
-            },
-            {
-              "fecha": "2026-12-21",
-              "hora": "08:00",
-              "tamano": "PEQUEÑO",
-              "precio_kg": 3.3
-            }
-          ]
-        },
-        {
-          "taxon_id": 36,
-          "nombre_comun": "Caracol, caracol negro, caracol común, caracol plomo",
-          "nombre_comun_corto": "Caracol",
-          "nombre_cientifico": "Thaisella chocolata",
-          "precio_playa_kg": {
-            "promedio": 3.0,
-            "minimo": 3.0,
-            "maximo": 3.0,
-            "ultimo": 3.0
-          },
-          "precios_por_tamano": {
-            "STANDAR": 3.0
-          },
-          "fecha_ultimo_registro": "2026-12-21",
-          "hora_ultimo_registro": "16:00",
-          "dias_antiguedad": 2,
-          "muestreos_ultimo_dia": 1,
-          "historico_reciente": [
-            {
-              "fecha": "2026-12-21",
-              "hora": "16:00",
-              "tamano": "STANDAR",
-              "precio_kg": 3.0
-            }
-          ]
-        },
-        {
-          "taxon_id": 195,
-          "nombre_comun": "Chiri, palometa, cometrapo, pampano, pampanito",
-          "nombre_comun_corto": "Chiri",
-          "nombre_cientifico": "Peprilus medius",
-          "precio_playa_kg": {
-            "promedio": 7.5,
-            "minimo": 5.0,
-            "maximo": 10.0,
-            "ultimo": 10.0
-          },
-          "precios_por_tamano": {
-            "PEQUEÑO": 5.0,
-            "MEDIANO": 10.0
-          },
-          "fecha_ultimo_registro": "2026-12-21",
-          "hora_ultimo_registro": "16:00",
-          "dias_antiguedad": 2,
-          "muestreos_ultimo_dia": 2,
-          "historico_reciente": [
-            {
-              "fecha": "2026-12-21",
-              "hora": "16:00",
-              "tamano": "MEDIANO",
-              "precio_kg": 10.0
-            },
-            {
-              "fecha": "2026-12-21",
-              "hora": "16:00",
-              "tamano": "PEQUEÑO",
-              "precio_kg": 5.0
-            }
-          ]
-        },
-        {
-          "taxon_id": 152,
-          "nombre_comun": "Chita, sargo del sur",
-          "nombre_comun_corto": "Chita",
-          "nombre_cientifico": "Anisotremus scapularis",
-          "precio_playa_kg": {
-            "promedio": 20.0,
-            "minimo": 20.0,
-            "maximo": 20.0,
-            "ultimo": 20.0
-          },
-          "precios_por_tamano": {
-            "STANDAR": 20.0
-          },
-          "fecha_ultimo_registro": "2026-12-21",
-          "hora_ultimo_registro": "16:00",
-          "dias_antiguedad": 2,
-          "muestreos_ultimo_dia": 1,
-          "historico_reciente": [
-            {
-              "fecha": "2026-12-21",
-              "hora": "16:00",
-              "tamano": "STANDAR",
-              "precio_kg": 20.0
-            }
-          ]
-        },
-        {
-          "taxon_id": 140,
-          "nombre_comun": "Coco, suco, roncador, coco dorado, lambe coco, chula",
-          "nombre_comun_corto": "Coco",
-          "nombre_cientifico": "Paralonchurus peruanus",
-          "precio_playa_kg": {
-            "promedio": 8.57,
-            "minimo": 3.3,
-            "maximo": 16.0,
-            "ultimo": 10.0
-          },
-          "precios_por_tamano": {
-            "PEQUEÑO": 4.15,
-            "MEDIANO": 10.0,
-            "GRANDE": 16.0
-          },
-          "fecha_ultimo_registro": "2026-12-21",
-          "hora_ultimo_registro": "16:00",
-          "dias_antiguedad": 2,
-          "muestreos_ultimo_dia": 4,
-          "historico_reciente": [
-            {
-              "fecha": "2026-12-21",
-              "hora": "16:00",
-              "tamano": "MEDIANO",
-              "precio_kg": 10.0
-            },
-            {
-              "fecha": "2026-12-21",
-              "hora": "16:00",
-              "tamano": "PEQUEÑO",
-              "precio_kg": 5.0
-            },
-            {
-              "fecha": "2026-12-21",
-              "hora": "08:00",
-              "tamano": "GRANDE",
-              "precio_kg": 16.0
-            },
-            {
-              "fecha": "2026-12-21",
-              "hora": "08:00",
-              "tamano": "PEQUEÑO",
-              "precio_kg": 3.3
-            }
-          ]
-        },
-        {
-          "taxon_id": 174,
-          "nombre_comun": "Lorna, cholo, roncacho, losna",
-          "nombre_comun_corto": "Lorna",
-          "nombre_cientifico": "Callaus deliciosa",
-          "precio_playa_kg": {
-            "promedio": 5.3,
-            "minimo": 5.3,
-            "maximo": 5.3,
-            "ultimo": 5.3
-          },
-          "precios_por_tamano": {
-            "STANDAR": 5.3
-          },
-          "fecha_ultimo_registro": "2026-12-21",
-          "hora_ultimo_registro": "08:00",
-          "dias_antiguedad": 2,
-          "muestreos_ultimo_dia": 1,
-          "historico_reciente": [
-            {
-              "fecha": "2026-12-21",
-              "hora": "08:00",
-              "tamano": "STANDAR",
-              "precio_kg": 5.3
-            }
-          ]
-        },
-        {
-          "taxon_id": 176,
-          "nombre_comun": "Machete de hebra, dinamarca, machelo hebra pinchagua",
-          "nombre_comun_corto": "Machete de hebra",
-          "nombre_cientifico": "Opisthonema libertate",
-          "precio_playa_kg": {
-            "promedio": 2.15,
-            "minimo": 2.0,
-            "maximo": 2.3,
-            "ultimo": 2.0
-          },
-          "precios_por_tamano": {
-            "STANDAR": 2.15
-          },
-          "fecha_ultimo_registro": "2026-12-21",
-          "hora_ultimo_registro": "16:00",
-          "dias_antiguedad": 2,
-          "muestreos_ultimo_dia": 2,
-          "historico_reciente": [
-            {
-              "fecha": "2026-12-21",
-              "hora": "16:00",
-              "tamano": "STANDAR",
-              "precio_kg": 2.0
-            },
-            {
-              "fecha": "2026-12-21",
-              "hora": "08:00",
-              "tamano": "STANDAR",
-              "precio_kg": 2.3
-            }
-          ]
-        },
-        {
-          "taxon_id": 196,
-          "nombre_comun": "Pámpano, pampanito, cometrapo, palometa",
-          "nombre_comun_corto": "Pámpano",
-          "nombre_cientifico": "Trachinotus paitensis",
-          "precio_playa_kg": {
-            "promedio": 7.5,
-            "minimo": 5.0,
-            "maximo": 10.0,
-            "ultimo": 10.0
-          },
-          "precios_por_tamano": {
-            "PEQUEÑO": 5.0,
-            "MEDIANO": 10.0
-          },
-          "fecha_ultimo_registro": "2026-12-21",
-          "hora_ultimo_registro": "08:00",
-          "dias_antiguedad": 2,
-          "muestreos_ultimo_dia": 2,
-          "historico_reciente": [
-            {
-              "fecha": "2026-12-21",
-              "hora": "08:00",
-              "tamano": "MEDIANO",
-              "precio_kg": 10.0
-            },
-            {
-              "fecha": "2026-12-21",
-              "hora": "08:00",
-              "tamano": "PEQUEÑO",
-              "precio_kg": 5.0
-            }
-          ]
-        },
-        {
-          "taxon_id": 48,
-          "nombre_comun": "Pulpo",
-          "nombre_comun_corto": "Pulpo",
-          "nombre_cientifico": "Octopus mimus",
-          "precio_playa_kg": {
-            "promedio": 10.0,
-            "minimo": 5.0,
-            "maximo": 15.0,
-            "ultimo": 15.0
-          },
-          "precios_por_tamano": {
-            "PEQUEÑO": 5.0,
-            "GRANDE": 15.0
-          },
-          "fecha_ultimo_registro": "2026-12-21",
-          "hora_ultimo_registro": "16:00",
-          "dias_antiguedad": 2,
-          "muestreos_ultimo_dia": 2,
-          "historico_reciente": [
-            {
-              "fecha": "2026-12-21",
-              "hora": "16:00",
-              "tamano": "GRANDE",
-              "precio_kg": 15.0
-            },
-            {
-              "fecha": "2026-12-21",
-              "hora": "16:00",
-              "tamano": "PEQUEÑO",
-              "precio_kg": 5.0
-            }
-          ]
-        },
-        {
           "taxon_id": 220,
           "nombre_comun": "Raya águila chilena, raya águila, peje águila",
           "nombre_comun_corto": "Raya águila chilena",
@@ -2055,67 +2908,6 @@
               "precio_kg": 3.8
             }
           ]
-        },
-        {
-          "taxon_id": 233,
-          "nombre_comun": "Sierra, verle",
-          "nombre_comun_corto": "Sierra",
-          "nombre_cientifico": "Scomberomorus sierra",
-          "precio_playa_kg": {
-            "promedio": 12.0,
-            "minimo": 12.0,
-            "maximo": 12.0,
-            "ultimo": 12.0
-          },
-          "precios_por_tamano": {
-            "STANDAR": 12.0
-          },
-          "fecha_ultimo_registro": "2026-12-21",
-          "hora_ultimo_registro": "16:00",
-          "dias_antiguedad": 2,
-          "muestreos_ultimo_dia": 1,
-          "historico_reciente": [
-            {
-              "fecha": "2026-12-21",
-              "hora": "16:00",
-              "tamano": "STANDAR",
-              "precio_kg": 12.0
-            }
-          ]
-        },
-        {
-          "taxon_id": 238,
-          "nombre_comun": "Trambollo, tomollo, chalapo ojos",
-          "nombre_comun_corto": "Trambollo",
-          "nombre_cientifico": "Labrisomus philippii",
-          "precio_playa_kg": {
-            "promedio": 12.0,
-            "minimo": 8.0,
-            "maximo": 16.0,
-            "ultimo": 16.0
-          },
-          "precios_por_tamano": {
-            "PEQUEÑO": 8.0,
-            "MEDIANO": 16.0
-          },
-          "fecha_ultimo_registro": "2026-12-21",
-          "hora_ultimo_registro": "16:00",
-          "dias_antiguedad": 2,
-          "muestreos_ultimo_dia": 2,
-          "historico_reciente": [
-            {
-              "fecha": "2026-12-21",
-              "hora": "16:00",
-              "tamano": "MEDIANO",
-              "precio_kg": 16.0
-            },
-            {
-              "fecha": "2026-12-21",
-              "hora": "16:00",
-              "tamano": "PEQUEÑO",
-              "precio_kg": 8.0
-            }
-          ]
         }
       ]
     },
@@ -2125,29 +2917,68 @@
       "region": "COSTA",
       "departamento": "ICA",
       "tiene_datos_recientes": true,
-      "fecha_ultimo_muestreo": "2026-12-22",
-      "dias_antiguedad_min": 1,
-      "total_especies_vigentes": 8,
+      "fecha_ultimo_muestreo": "2026-12-23",
+      "dias_antiguedad_min": 0,
+      "total_especies_vigentes": 10,
       "especies": [
+        {
+          "taxon_id": 122,
+          "nombre_comun": "Bonito, chauchilla, cerrajon, mono, marrajo",
+          "nombre_comun_corto": "Bonito",
+          "nombre_cientifico": "Sarda chiliensis",
+          "precio_playa_kg": {
+            "promedio": 12.0,
+            "minimo": 12.0,
+            "maximo": 12.0,
+            "ultimo": 12.0
+          },
+          "precios_por_tamano": {
+            "GRANDE": 12.0
+          },
+          "fecha_ultimo_registro": "2026-12-23",
+          "hora_ultimo_registro": "07:47",
+          "dias_antiguedad": 0,
+          "muestreos_ultimo_dia": 1,
+          "historico_reciente": [
+            {
+              "fecha": "2026-12-23",
+              "hora": "07:47",
+              "tamano": "GRANDE",
+              "precio_kg": 12.0
+            },
+            {
+              "fecha": "2026-12-21",
+              "hora": "08:20",
+              "tamano": "GRANDE",
+              "precio_kg": 10.0
+            }
+          ]
+        },
         {
           "taxon_id": 130,
           "nombre_comun": "Cachema, ayanque, ayangue",
           "nombre_comun_corto": "Cachema",
           "nombre_cientifico": "Cynoscion analis",
           "precio_playa_kg": {
-            "promedio": 11.0,
-            "minimo": 11.0,
-            "maximo": 11.0,
-            "ultimo": 11.0
+            "promedio": 12.5,
+            "minimo": 12.5,
+            "maximo": 12.5,
+            "ultimo": 12.5
           },
           "precios_por_tamano": {
-            "GRANDE": 11.0
+            "GRANDE": 12.5
           },
-          "fecha_ultimo_registro": "2026-12-22",
-          "hora_ultimo_registro": "08:20",
-          "dias_antiguedad": 1,
+          "fecha_ultimo_registro": "2026-12-23",
+          "hora_ultimo_registro": "07:48",
+          "dias_antiguedad": 0,
           "muestreos_ultimo_dia": 1,
           "historico_reciente": [
+            {
+              "fecha": "2026-12-23",
+              "hora": "07:48",
+              "tamano": "GRANDE",
+              "precio_kg": 12.5
+            },
             {
               "fecha": "2026-12-22",
               "hora": "08:20",
@@ -2176,11 +3007,17 @@
           "precios_por_tamano": {
             "PEQUEÑO": 5.0
           },
-          "fecha_ultimo_registro": "2026-12-22",
-          "hora_ultimo_registro": "08:20",
-          "dias_antiguedad": 1,
+          "fecha_ultimo_registro": "2026-12-23",
+          "hora_ultimo_registro": "07:48",
+          "dias_antiguedad": 0,
           "muestreos_ultimo_dia": 1,
           "historico_reciente": [
+            {
+              "fecha": "2026-12-23",
+              "hora": "07:48",
+              "tamano": "PEQUEÑO",
+              "precio_kg": 5.0
+            },
             {
               "fecha": "2026-12-22",
               "hora": "08:20",
@@ -2192,6 +3029,112 @@
               "hora": "15:45",
               "tamano": "PEQUEÑO",
               "precio_kg": 5.0
+            }
+          ]
+        },
+        {
+          "taxon_id": 196,
+          "nombre_comun": "Pámpano, pampanito, cometrapo, palometa",
+          "nombre_comun_corto": "Pámpano",
+          "nombre_cientifico": "Trachinotus paitensis",
+          "precio_playa_kg": {
+            "promedio": 20.0,
+            "minimo": 15.0,
+            "maximo": 25.0,
+            "ultimo": 25.0
+          },
+          "precios_por_tamano": {
+            "MEDIANO": 15.0,
+            "GRANDE": 25.0
+          },
+          "fecha_ultimo_registro": "2026-12-23",
+          "hora_ultimo_registro": "07:48",
+          "dias_antiguedad": 0,
+          "muestreos_ultimo_dia": 2,
+          "historico_reciente": [
+            {
+              "fecha": "2026-12-23",
+              "hora": "07:48",
+              "tamano": "GRANDE",
+              "precio_kg": 25.0
+            },
+            {
+              "fecha": "2026-12-23",
+              "hora": "07:47",
+              "tamano": "MEDIANO",
+              "precio_kg": 15.0
+            },
+            {
+              "fecha": "2026-12-22",
+              "hora": "08:19",
+              "tamano": "MEDIANO",
+              "precio_kg": 15.0
+            },
+            {
+              "fecha": "2026-12-21",
+              "hora": "15:45",
+              "tamano": "MEDIANO",
+              "precio_kg": 15.0
+            }
+          ]
+        },
+        {
+          "taxon_id": 241,
+          "nombre_comun": "Tiburón martillo, cruceta",
+          "nombre_comun_corto": "Tiburón martillo",
+          "nombre_cientifico": "Sphyrna zygaena",
+          "precio_playa_kg": {
+            "promedio": 11.0,
+            "minimo": 11.0,
+            "maximo": 11.0,
+            "ultimo": 11.0
+          },
+          "precios_por_tamano": {
+            "PEQUEÑO": 11.0
+          },
+          "fecha_ultimo_registro": "2026-12-23",
+          "hora_ultimo_registro": "07:48",
+          "dias_antiguedad": 0,
+          "muestreos_ultimo_dia": 1,
+          "historico_reciente": [
+            {
+              "fecha": "2026-12-23",
+              "hora": "07:48",
+              "tamano": "PEQUEÑO",
+              "precio_kg": 11.0
+            }
+          ]
+        },
+        {
+          "taxon_id": 36,
+          "nombre_comun": "Caracol, caracol negro, caracol común, caracol plomo",
+          "nombre_comun_corto": "Caracol",
+          "nombre_cientifico": "Thaisella chocolata",
+          "precio_playa_kg": {
+            "promedio": 3.2,
+            "minimo": 3.2,
+            "maximo": 3.2,
+            "ultimo": 3.2
+          },
+          "precios_por_tamano": {
+            "STANDAR": 3.2
+          },
+          "fecha_ultimo_registro": "2026-12-22",
+          "hora_ultimo_registro": "15:45",
+          "dias_antiguedad": 1,
+          "muestreos_ultimo_dia": 1,
+          "historico_reciente": [
+            {
+              "fecha": "2026-12-22",
+              "hora": "15:45",
+              "tamano": "STANDAR",
+              "precio_kg": 3.2
+            },
+            {
+              "fecha": "2026-12-21",
+              "hora": "15:45",
+              "tamano": "STANDAR",
+              "precio_kg": 2.8
             }
           ]
         },
@@ -2229,89 +3172,62 @@
           ]
         },
         {
-          "taxon_id": 196,
-          "nombre_comun": "Pámpano, pampanito, cometrapo, palometa",
-          "nombre_comun_corto": "Pámpano",
-          "nombre_cientifico": "Trachinotus paitensis",
+          "taxon_id": 48,
+          "nombre_comun": "Pulpo",
+          "nombre_comun_corto": "Pulpo",
+          "nombre_cientifico": "Octopus mimus",
           "precio_playa_kg": {
-            "promedio": 15.0,
-            "minimo": 15.0,
-            "maximo": 15.0,
-            "ultimo": 15.0
+            "promedio": 18.0,
+            "minimo": 18.0,
+            "maximo": 18.0,
+            "ultimo": 18.0
           },
           "precios_por_tamano": {
-            "MEDIANO": 15.0
+            "GRANDE": 18.0
           },
           "fecha_ultimo_registro": "2026-12-22",
-          "hora_ultimo_registro": "08:19",
+          "hora_ultimo_registro": "15:45",
           "dias_antiguedad": 1,
           "muestreos_ultimo_dia": 1,
           "historico_reciente": [
             {
               "fecha": "2026-12-22",
-              "hora": "08:19",
-              "tamano": "MEDIANO",
-              "precio_kg": 15.0
+              "hora": "15:45",
+              "tamano": "GRANDE",
+              "precio_kg": 18.0
             },
             {
               "fecha": "2026-12-21",
               "hora": "15:45",
-              "tamano": "MEDIANO",
-              "precio_kg": 15.0
-            }
-          ]
-        },
-        {
-          "taxon_id": 122,
-          "nombre_comun": "Bonito, chauchilla, cerrajon, mono, marrajo",
-          "nombre_comun_corto": "Bonito",
-          "nombre_cientifico": "Sarda chiliensis",
-          "precio_playa_kg": {
-            "promedio": 10.0,
-            "minimo": 10.0,
-            "maximo": 10.0,
-            "ultimo": 10.0
-          },
-          "precios_por_tamano": {
-            "GRANDE": 10.0
-          },
-          "fecha_ultimo_registro": "2026-12-21",
-          "hora_ultimo_registro": "08:20",
-          "dias_antiguedad": 2,
-          "muestreos_ultimo_dia": 1,
-          "historico_reciente": [
-            {
-              "fecha": "2026-12-21",
-              "hora": "08:20",
-              "tamano": "GRANDE",
-              "precio_kg": 10.0
-            }
-          ]
-        },
-        {
-          "taxon_id": 36,
-          "nombre_comun": "Caracol, caracol negro, caracol común, caracol plomo",
-          "nombre_comun_corto": "Caracol",
-          "nombre_cientifico": "Thaisella chocolata",
-          "precio_playa_kg": {
-            "promedio": 2.8,
-            "minimo": 2.8,
-            "maximo": 2.8,
-            "ultimo": 2.8
-          },
-          "precios_por_tamano": {
-            "STANDAR": 2.8
-          },
-          "fecha_ultimo_registro": "2026-12-21",
-          "hora_ultimo_registro": "15:45",
-          "dias_antiguedad": 2,
-          "muestreos_ultimo_dia": 1,
-          "historico_reciente": [
-            {
-              "fecha": "2026-12-21",
-              "hora": "15:45",
               "tamano": "STANDAR",
-              "precio_kg": 2.8
+              "precio_kg": 18.0
+            }
+          ]
+        },
+        {
+          "taxon_id": 238,
+          "nombre_comun": "Trambollo, tomollo, chalapo ojos",
+          "nombre_comun_corto": "Trambollo",
+          "nombre_cientifico": "Labrisomus philippii",
+          "precio_playa_kg": {
+            "promedio": 25.0,
+            "minimo": 25.0,
+            "maximo": 25.0,
+            "ultimo": 25.0
+          },
+          "precios_por_tamano": {
+            "MEDIANO": 25.0
+          },
+          "fecha_ultimo_registro": "2026-12-22",
+          "hora_ultimo_registro": "15:45",
+          "dias_antiguedad": 1,
+          "muestreos_ultimo_dia": 1,
+          "historico_reciente": [
+            {
+              "fecha": "2026-12-22",
+              "hora": "15:45",
+              "tamano": "MEDIANO",
+              "precio_kg": 25.0
             }
           ]
         },
@@ -2341,33 +3257,6 @@
               "precio_kg": 6.5
             }
           ]
-        },
-        {
-          "taxon_id": 48,
-          "nombre_comun": "Pulpo",
-          "nombre_comun_corto": "Pulpo",
-          "nombre_cientifico": "Octopus mimus",
-          "precio_playa_kg": {
-            "promedio": 18.0,
-            "minimo": 18.0,
-            "maximo": 18.0,
-            "ultimo": 18.0
-          },
-          "precios_por_tamano": {
-            "STANDAR": 18.0
-          },
-          "fecha_ultimo_registro": "2026-12-21",
-          "hora_ultimo_registro": "15:45",
-          "dias_antiguedad": 2,
-          "muestreos_ultimo_dia": 1,
-          "historico_reciente": [
-            {
-              "fecha": "2026-12-21",
-              "hora": "15:45",
-              "tamano": "STANDAR",
-              "precio_kg": 18.0
-            }
-          ]
         }
       ]
     },
@@ -2377,10 +3266,43 @@
       "region": "COSTA",
       "departamento": "ICA",
       "tiene_datos_recientes": true,
-      "fecha_ultimo_muestreo": "2026-12-21",
-      "dias_antiguedad_min": 2,
-      "total_especies_vigentes": 3,
+      "fecha_ultimo_muestreo": "2026-12-22",
+      "dias_antiguedad_min": 1,
+      "total_especies_vigentes": 8,
       "especies": [
+        {
+          "taxon_id": 797,
+          "nombre_comun": "Angelote",
+          "nombre_comun_corto": "Angelote",
+          "nombre_cientifico": "Squatina armata",
+          "precio_playa_kg": {
+            "promedio": 3.0,
+            "minimo": 3.0,
+            "maximo": 3.0,
+            "ultimo": 3.0
+          },
+          "precios_por_tamano": {
+            "STANDAR": 3.0
+          },
+          "fecha_ultimo_registro": "2026-12-22",
+          "hora_ultimo_registro": "18:00",
+          "dias_antiguedad": 1,
+          "muestreos_ultimo_dia": 2,
+          "historico_reciente": [
+            {
+              "fecha": "2026-12-22",
+              "hora": "18:00",
+              "tamano": "STANDAR",
+              "precio_kg": 3.0
+            },
+            {
+              "fecha": "2026-12-22",
+              "hora": "12:00",
+              "tamano": "STANDAR",
+              "precio_kg": 3.0
+            }
+          ]
+        },
         {
           "taxon_id": 122,
           "nombre_comun": "Bonito, chauchilla, cerrajon, mono, marrajo",
@@ -2393,13 +3315,19 @@
             "ultimo": 10.0
           },
           "precios_por_tamano": {
-            "MEDIANO": 10.0
+            "GRANDE": 10.0
           },
-          "fecha_ultimo_registro": "2026-12-21",
-          "hora_ultimo_registro": "18:00",
-          "dias_antiguedad": 2,
-          "muestreos_ultimo_dia": 2,
+          "fecha_ultimo_registro": "2026-12-22",
+          "hora_ultimo_registro": "12:00",
+          "dias_antiguedad": 1,
+          "muestreos_ultimo_dia": 1,
           "historico_reciente": [
+            {
+              "fecha": "2026-12-22",
+              "hora": "12:00",
+              "tamano": "GRANDE",
+              "precio_kg": 10.0
+            },
             {
               "fecha": "2026-12-21",
               "hora": "18:00",
@@ -2410,6 +3338,60 @@
               "fecha": "2026-12-21",
               "hora": "12:00",
               "tamano": "MEDIANO",
+              "precio_kg": 10.0
+            }
+          ]
+        },
+        {
+          "taxon_id": 125,
+          "nombre_comun": "Caballa, caballa verle, macarela, caballeta, estornino",
+          "nombre_comun_corto": "Caballa",
+          "nombre_cientifico": "Scomber japonicus",
+          "precio_playa_kg": {
+            "promedio": 7.0,
+            "minimo": 7.0,
+            "maximo": 7.0,
+            "ultimo": 7.0
+          },
+          "precios_por_tamano": {
+            "GRANDE": 7.0
+          },
+          "fecha_ultimo_registro": "2026-12-22",
+          "hora_ultimo_registro": "12:00",
+          "dias_antiguedad": 1,
+          "muestreos_ultimo_dia": 1,
+          "historico_reciente": [
+            {
+              "fecha": "2026-12-22",
+              "hora": "12:00",
+              "tamano": "GRANDE",
+              "precio_kg": 7.0
+            }
+          ]
+        },
+        {
+          "taxon_id": 138,
+          "nombre_comun": "Cazón, cazón de aleta, tiburon de aleta, tollo cazón",
+          "nombre_comun_corto": "Cazón",
+          "nombre_cientifico": "Galeorhinus galeus",
+          "precio_playa_kg": {
+            "promedio": 10.0,
+            "minimo": 10.0,
+            "maximo": 10.0,
+            "ultimo": 10.0
+          },
+          "precios_por_tamano": {
+            "STANDAR": 10.0
+          },
+          "fecha_ultimo_registro": "2026-12-22",
+          "hora_ultimo_registro": "18:00",
+          "dias_antiguedad": 1,
+          "muestreos_ultimo_dia": 1,
+          "historico_reciente": [
+            {
+              "fecha": "2026-12-22",
+              "hora": "18:00",
+              "tamano": "STANDAR",
               "precio_kg": 10.0
             }
           ]
@@ -2428,16 +3410,76 @@
           "precios_por_tamano": {
             "GRANDE": 32.0
           },
-          "fecha_ultimo_registro": "2026-12-21",
-          "hora_ultimo_registro": "12:00",
-          "dias_antiguedad": 2,
+          "fecha_ultimo_registro": "2026-12-22",
+          "hora_ultimo_registro": "18:00",
+          "dias_antiguedad": 1,
           "muestreos_ultimo_dia": 1,
           "historico_reciente": [
+            {
+              "fecha": "2026-12-22",
+              "hora": "18:00",
+              "tamano": "GRANDE",
+              "precio_kg": 32.0
+            },
             {
               "fecha": "2026-12-21",
               "hora": "12:00",
               "tamano": "GRANDE",
               "precio_kg": 32.0
+            }
+          ]
+        },
+        {
+          "taxon_id": 241,
+          "nombre_comun": "Tiburón martillo, cruceta",
+          "nombre_comun_corto": "Tiburón martillo",
+          "nombre_cientifico": "Sphyrna zygaena",
+          "precio_playa_kg": {
+            "promedio": 11.0,
+            "minimo": 11.0,
+            "maximo": 11.0,
+            "ultimo": 11.0
+          },
+          "precios_por_tamano": {
+            "STANDAR": 11.0
+          },
+          "fecha_ultimo_registro": "2026-12-22",
+          "hora_ultimo_registro": "18:00",
+          "dias_antiguedad": 1,
+          "muestreos_ultimo_dia": 1,
+          "historico_reciente": [
+            {
+              "fecha": "2026-12-22",
+              "hora": "18:00",
+              "tamano": "STANDAR",
+              "precio_kg": 11.0
+            }
+          ]
+        },
+        {
+          "taxon_id": 250,
+          "nombre_comun": "Tollo fino, tollo con bandas, Tollo ley",
+          "nombre_comun_corto": "Tollo fino",
+          "nombre_cientifico": "Mustelus mento",
+          "precio_playa_kg": {
+            "promedio": 15.0,
+            "minimo": 15.0,
+            "maximo": 15.0,
+            "ultimo": 15.0
+          },
+          "precios_por_tamano": {
+            "STANDAR": 15.0
+          },
+          "fecha_ultimo_registro": "2026-12-22",
+          "hora_ultimo_registro": "18:00",
+          "dias_antiguedad": 1,
+          "muestreos_ultimo_dia": 1,
+          "historico_reciente": [
+            {
+              "fecha": "2026-12-22",
+              "hora": "18:00",
+              "tamano": "STANDAR",
+              "precio_kg": 15.0
             }
           ]
         },
@@ -2476,9 +3518,9 @@
       "region": "COSTA",
       "departamento": "LIMA",
       "tiene_datos_recientes": true,
-      "fecha_ultimo_muestreo": "2026-12-21",
-      "dias_antiguedad_min": 2,
-      "total_especies_vigentes": 12,
+      "fecha_ultimo_muestreo": "2026-12-22",
+      "dias_antiguedad_min": 1,
+      "total_especies_vigentes": 21,
       "especies": [
         {
           "taxon_id": 122,
@@ -2486,21 +3528,39 @@
           "nombre_comun_corto": "Bonito",
           "nombre_cientifico": "Sarda chiliensis",
           "precio_playa_kg": {
-            "promedio": 9.67,
+            "promedio": 7.33,
             "minimo": 6.0,
-            "maximo": 15.0,
-            "ultimo": 15.0
+            "maximo": 8.0,
+            "ultimo": 8.0
           },
           "precios_por_tamano": {
-            "PEQUEÑO": 15.0,
+            "PEQUEÑO": 8.0,
             "MEDIANO": 6.0,
             "GRANDE": 8.0
           },
-          "fecha_ultimo_registro": "2026-12-21",
-          "hora_ultimo_registro": "17:30",
-          "dias_antiguedad": 2,
+          "fecha_ultimo_registro": "2026-12-22",
+          "hora_ultimo_registro": "17:15",
+          "dias_antiguedad": 1,
           "muestreos_ultimo_dia": 3,
           "historico_reciente": [
+            {
+              "fecha": "2026-12-22",
+              "hora": "17:15",
+              "tamano": "PEQUEÑO",
+              "precio_kg": 8.0
+            },
+            {
+              "fecha": "2026-12-22",
+              "hora": "08:00",
+              "tamano": "GRANDE",
+              "precio_kg": 8.0
+            },
+            {
+              "fecha": "2026-12-22",
+              "hora": "08:00",
+              "tamano": "MEDIANO",
+              "precio_kg": 6.0
+            },
             {
               "fecha": "2026-12-21",
               "hora": "17:30",
@@ -2527,19 +3587,25 @@
           "nombre_comun_corto": "Botellita",
           "nombre_cientifico": "Auxis eudorax",
           "precio_playa_kg": {
-            "promedio": 5.0,
-            "minimo": 5.0,
-            "maximo": 5.0,
-            "ultimo": 5.0
+            "promedio": 2.0,
+            "minimo": 2.0,
+            "maximo": 2.0,
+            "ultimo": 2.0
           },
           "precios_por_tamano": {
-            "STANDAR": 5.0
+            "STANDAR": 2.0
           },
-          "fecha_ultimo_registro": "2026-12-21",
-          "hora_ultimo_registro": "18:00",
-          "dias_antiguedad": 2,
+          "fecha_ultimo_registro": "2026-12-22",
+          "hora_ultimo_registro": "17:15",
+          "dias_antiguedad": 1,
           "muestreos_ultimo_dia": 1,
           "historico_reciente": [
+            {
+              "fecha": "2026-12-22",
+              "hora": "17:15",
+              "tamano": "STANDAR",
+              "precio_kg": 2.0
+            },
             {
               "fecha": "2026-12-21",
               "hora": "18:00",
@@ -2562,16 +3628,543 @@
           "precios_por_tamano": {
             "STANDAR": 30.0
           },
-          "fecha_ultimo_registro": "2026-12-21",
-          "hora_ultimo_registro": "17:45",
-          "dias_antiguedad": 2,
+          "fecha_ultimo_registro": "2026-12-22",
+          "hora_ultimo_registro": "17:15",
+          "dias_antiguedad": 1,
           "muestreos_ultimo_dia": 1,
           "historico_reciente": [
+            {
+              "fecha": "2026-12-22",
+              "hora": "17:15",
+              "tamano": "STANDAR",
+              "precio_kg": 30.0
+            },
             {
               "fecha": "2026-12-21",
               "hora": "17:45",
               "tamano": "STANDAR",
               "precio_kg": 30.0
+            }
+          ]
+        },
+        {
+          "taxon_id": 36,
+          "nombre_comun": "Caracol, caracol negro, caracol común, caracol plomo",
+          "nombre_comun_corto": "Caracol",
+          "nombre_cientifico": "Thaisella chocolata",
+          "precio_playa_kg": {
+            "promedio": 8.0,
+            "minimo": 8.0,
+            "maximo": 8.0,
+            "ultimo": 8.0
+          },
+          "precios_por_tamano": {
+            "STANDAR": 8.0
+          },
+          "fecha_ultimo_registro": "2026-12-22",
+          "hora_ultimo_registro": "16:00",
+          "dias_antiguedad": 1,
+          "muestreos_ultimo_dia": 1,
+          "historico_reciente": [
+            {
+              "fecha": "2026-12-22",
+              "hora": "16:00",
+              "tamano": "STANDAR",
+              "precio_kg": 8.0
+            }
+          ]
+        },
+        {
+          "taxon_id": 195,
+          "nombre_comun": "Chiri, palometa, cometrapo, pampano, pampanito",
+          "nombre_comun_corto": "Chiri",
+          "nombre_cientifico": "Peprilus medius",
+          "precio_playa_kg": {
+            "promedio": 3.0,
+            "minimo": 3.0,
+            "maximo": 3.0,
+            "ultimo": 3.0
+          },
+          "precios_por_tamano": {
+            "PEQUEÑO": 3.0
+          },
+          "fecha_ultimo_registro": "2026-12-22",
+          "hora_ultimo_registro": "17:15",
+          "dias_antiguedad": 1,
+          "muestreos_ultimo_dia": 1,
+          "historico_reciente": [
+            {
+              "fecha": "2026-12-22",
+              "hora": "17:15",
+              "tamano": "PEQUEÑO",
+              "precio_kg": 3.0
+            }
+          ]
+        },
+        {
+          "taxon_id": 152,
+          "nombre_comun": "Chita, sargo del sur",
+          "nombre_comun_corto": "Chita",
+          "nombre_cientifico": "Anisotremus scapularis",
+          "precio_playa_kg": {
+            "promedio": 30.0,
+            "minimo": 30.0,
+            "maximo": 30.0,
+            "ultimo": 30.0
+          },
+          "precios_por_tamano": {
+            "MEDIANO": 30.0
+          },
+          "fecha_ultimo_registro": "2026-12-22",
+          "hora_ultimo_registro": "08:00",
+          "dias_antiguedad": 1,
+          "muestreos_ultimo_dia": 1,
+          "historico_reciente": [
+            {
+              "fecha": "2026-12-22",
+              "hora": "08:00",
+              "tamano": "MEDIANO",
+              "precio_kg": 30.0
+            }
+          ]
+        },
+        {
+          "taxon_id": 168,
+          "nombre_comun": "Jurel, furel, cairel, jurel del Pacífico Sur, jurelillo",
+          "nombre_comun_corto": "Jurel",
+          "nombre_cientifico": "Trachurus murphyi",
+          "precio_playa_kg": {
+            "promedio": 4.0,
+            "minimo": 4.0,
+            "maximo": 4.0,
+            "ultimo": 4.0
+          },
+          "precios_por_tamano": {
+            "PEQUEÑO": 4.0
+          },
+          "fecha_ultimo_registro": "2026-12-22",
+          "hora_ultimo_registro": "17:15",
+          "dias_antiguedad": 1,
+          "muestreos_ultimo_dia": 1,
+          "historico_reciente": [
+            {
+              "fecha": "2026-12-22",
+              "hora": "17:15",
+              "tamano": "PEQUEÑO",
+              "precio_kg": 4.0
+            }
+          ]
+        },
+        {
+          "taxon_id": 4923,
+          "nombre_comun": "lisa",
+          "nombre_comun_corto": "Lisa",
+          "nombre_cientifico": "Rhytiodus microlepis",
+          "precio_playa_kg": {
+            "promedio": 7.0,
+            "minimo": 7.0,
+            "maximo": 7.0,
+            "ultimo": 7.0
+          },
+          "precios_por_tamano": {
+            "STANDAR": 7.0
+          },
+          "fecha_ultimo_registro": "2026-12-22",
+          "hora_ultimo_registro": "17:15",
+          "dias_antiguedad": 1,
+          "muestreos_ultimo_dia": 1,
+          "historico_reciente": [
+            {
+              "fecha": "2026-12-22",
+              "hora": "17:15",
+              "tamano": "STANDAR",
+              "precio_kg": 7.0
+            }
+          ]
+        },
+        {
+          "taxon_id": 173,
+          "nombre_comun": "Lisa, lisa común, comebarro, lisa rayada",
+          "nombre_comun_corto": "Lisa",
+          "nombre_cientifico": "Mugil cephalus",
+          "precio_playa_kg": {
+            "promedio": 6.0,
+            "minimo": 6.0,
+            "maximo": 6.0,
+            "ultimo": 6.0
+          },
+          "precios_por_tamano": {
+            "STANDAR": 6.0
+          },
+          "fecha_ultimo_registro": "2026-12-22",
+          "hora_ultimo_registro": "08:00",
+          "dias_antiguedad": 1,
+          "muestreos_ultimo_dia": 1,
+          "historico_reciente": [
+            {
+              "fecha": "2026-12-22",
+              "hora": "08:00",
+              "tamano": "STANDAR",
+              "precio_kg": 6.0
+            }
+          ]
+        },
+        {
+          "taxon_id": 175,
+          "nombre_comun": "Machete, machetillo, machuelo",
+          "nombre_comun_corto": "Machete",
+          "nombre_cientifico": "Ethmidium maculatum",
+          "precio_playa_kg": {
+            "promedio": 2.5,
+            "minimo": 2.5,
+            "maximo": 2.5,
+            "ultimo": 2.5
+          },
+          "precios_por_tamano": {
+            "STANDAR": 2.5
+          },
+          "fecha_ultimo_registro": "2026-12-22",
+          "hora_ultimo_registro": "08:00",
+          "dias_antiguedad": 1,
+          "muestreos_ultimo_dia": 1,
+          "historico_reciente": [
+            {
+              "fecha": "2026-12-22",
+              "hora": "08:00",
+              "tamano": "STANDAR",
+              "precio_kg": 2.5
+            }
+          ]
+        },
+        {
+          "taxon_id": 196,
+          "nombre_comun": "Pámpano, pampanito, cometrapo, palometa",
+          "nombre_comun_corto": "Pámpano",
+          "nombre_cientifico": "Trachinotus paitensis",
+          "precio_playa_kg": {
+            "promedio": 18.0,
+            "minimo": 18.0,
+            "maximo": 18.0,
+            "ultimo": 18.0
+          },
+          "precios_por_tamano": {
+            "PEQUEÑO": 18.0
+          },
+          "fecha_ultimo_registro": "2026-12-22",
+          "hora_ultimo_registro": "08:00",
+          "dias_antiguedad": 1,
+          "muestreos_ultimo_dia": 1,
+          "historico_reciente": [
+            {
+              "fecha": "2026-12-22",
+              "hora": "08:00",
+              "tamano": "PEQUEÑO",
+              "precio_kg": 18.0
+            },
+            {
+              "fecha": "2026-12-21",
+              "hora": "16:00",
+              "tamano": "PEQUEÑO",
+              "precio_kg": 20.0
+            },
+            {
+              "fecha": "2026-12-21",
+              "hora": "08:00",
+              "tamano": "PEQUEÑO",
+              "precio_kg": 20.0
+            }
+          ]
+        },
+        {
+          "taxon_id": 159,
+          "nombre_comun": "Perico, dorado",
+          "nombre_comun_corto": "Perico",
+          "nombre_cientifico": "Coryphaena hippurus",
+          "precio_playa_kg": {
+            "promedio": 19.0,
+            "minimo": 19.0,
+            "maximo": 19.0,
+            "ultimo": 19.0
+          },
+          "precios_por_tamano": {
+            "GRANDE": 19.0,
+            "STANDAR": 19.0
+          },
+          "fecha_ultimo_registro": "2026-12-22",
+          "hora_ultimo_registro": "17:15",
+          "dias_antiguedad": 1,
+          "muestreos_ultimo_dia": 2,
+          "historico_reciente": [
+            {
+              "fecha": "2026-12-22",
+              "hora": "17:15",
+              "tamano": "STANDAR",
+              "precio_kg": 19.0
+            },
+            {
+              "fecha": "2026-12-22",
+              "hora": "08:00",
+              "tamano": "GRANDE",
+              "precio_kg": 19.0
+            },
+            {
+              "fecha": "2026-12-21",
+              "hora": "18:00",
+              "tamano": "MEDIANO",
+              "precio_kg": 18.0
+            }
+          ]
+        },
+        {
+          "taxon_id": 47,
+          "nombre_comun": "Pota, calamar gigante",
+          "nombre_comun_corto": "Pota",
+          "nombre_cientifico": "Dosidicus gigas",
+          "precio_playa_kg": {
+            "promedio": 3.73,
+            "minimo": 3.7,
+            "maximo": 3.8,
+            "ultimo": 3.8
+          },
+          "precios_por_tamano": {
+            "STANDAR": 3.73
+          },
+          "fecha_ultimo_registro": "2026-12-22",
+          "hora_ultimo_registro": "17:15",
+          "dias_antiguedad": 1,
+          "muestreos_ultimo_dia": 3,
+          "historico_reciente": [
+            {
+              "fecha": "2026-12-22",
+              "hora": "17:15",
+              "tamano": "STANDAR",
+              "precio_kg": 3.8
+            },
+            {
+              "fecha": "2026-12-22",
+              "hora": "16:00",
+              "tamano": "STANDAR",
+              "precio_kg": 3.7
+            },
+            {
+              "fecha": "2026-12-22",
+              "hora": "08:00",
+              "tamano": "STANDAR",
+              "precio_kg": 3.7
+            },
+            {
+              "fecha": "2026-12-21",
+              "hora": "18:00",
+              "tamano": "STANDAR",
+              "precio_kg": 3.5
+            },
+            {
+              "fecha": "2026-12-21",
+              "hora": "16:00",
+              "tamano": "STANDAR",
+              "precio_kg": 3.7
+            },
+            {
+              "fecha": "2026-12-21",
+              "hora": "08:00",
+              "tamano": "STANDAR",
+              "precio_kg": 3.7
+            }
+          ]
+        },
+        {
+          "taxon_id": 48,
+          "nombre_comun": "Pulpo",
+          "nombre_comun_corto": "Pulpo",
+          "nombre_cientifico": "Octopus mimus",
+          "precio_playa_kg": {
+            "promedio": 16.67,
+            "minimo": 16.0,
+            "maximo": 17.0,
+            "ultimo": 16.0
+          },
+          "precios_por_tamano": {
+            "GRANDE": 16.67
+          },
+          "fecha_ultimo_registro": "2026-12-22",
+          "hora_ultimo_registro": "17:15",
+          "dias_antiguedad": 1,
+          "muestreos_ultimo_dia": 3,
+          "historico_reciente": [
+            {
+              "fecha": "2026-12-22",
+              "hora": "17:15",
+              "tamano": "GRANDE",
+              "precio_kg": 16.0
+            },
+            {
+              "fecha": "2026-12-22",
+              "hora": "16:00",
+              "tamano": "GRANDE",
+              "precio_kg": 17.0
+            },
+            {
+              "fecha": "2026-12-22",
+              "hora": "12:00",
+              "tamano": "GRANDE",
+              "precio_kg": 17.0
+            },
+            {
+              "fecha": "2026-12-21",
+              "hora": "17:45",
+              "tamano": "STANDAR",
+              "precio_kg": 10.0
+            },
+            {
+              "fecha": "2026-12-21",
+              "hora": "16:00",
+              "tamano": "GRANDE",
+              "precio_kg": 17.0
+            },
+            {
+              "fecha": "2026-12-21",
+              "hora": "12:00",
+              "tamano": "GRANDE",
+              "precio_kg": 17.0
+            }
+          ]
+        },
+        {
+          "taxon_id": 233,
+          "nombre_comun": "Sierra, verle",
+          "nombre_comun_corto": "Sierra",
+          "nombre_cientifico": "Scomberomorus sierra",
+          "precio_playa_kg": {
+            "promedio": 12.0,
+            "minimo": 12.0,
+            "maximo": 12.0,
+            "ultimo": 12.0
+          },
+          "precios_por_tamano": {
+            "MEDIANO": 12.0
+          },
+          "fecha_ultimo_registro": "2026-12-22",
+          "hora_ultimo_registro": "08:00",
+          "dias_antiguedad": 1,
+          "muestreos_ultimo_dia": 1,
+          "historico_reciente": [
+            {
+              "fecha": "2026-12-22",
+              "hora": "08:00",
+              "tamano": "MEDIANO",
+              "precio_kg": 12.0
+            }
+          ]
+        },
+        {
+          "taxon_id": 109,
+          "nombre_comun": "Tiburón azul, chiri, tiburón, tintorera",
+          "nombre_comun_corto": "Tiburón azul",
+          "nombre_cientifico": "Prionace glauca",
+          "precio_playa_kg": {
+            "promedio": 5.0,
+            "minimo": 5.0,
+            "maximo": 5.0,
+            "ultimo": 5.0
+          },
+          "precios_por_tamano": {
+            "STANDAR": 5.0
+          },
+          "fecha_ultimo_registro": "2026-12-22",
+          "hora_ultimo_registro": "08:00",
+          "dias_antiguedad": 1,
+          "muestreos_ultimo_dia": 1,
+          "historico_reciente": [
+            {
+              "fecha": "2026-12-22",
+              "hora": "08:00",
+              "tamano": "STANDAR",
+              "precio_kg": 5.0
+            }
+          ]
+        },
+        {
+          "taxon_id": 241,
+          "nombre_comun": "Tiburón martillo, cruceta",
+          "nombre_comun_corto": "Tiburón martillo",
+          "nombre_cientifico": "Sphyrna zygaena",
+          "precio_playa_kg": {
+            "promedio": 10.0,
+            "minimo": 10.0,
+            "maximo": 10.0,
+            "ultimo": 10.0
+          },
+          "precios_por_tamano": {
+            "PEQUEÑO": 10.0
+          },
+          "fecha_ultimo_registro": "2026-12-22",
+          "hora_ultimo_registro": "08:00",
+          "dias_antiguedad": 1,
+          "muestreos_ultimo_dia": 1,
+          "historico_reciente": [
+            {
+              "fecha": "2026-12-22",
+              "hora": "08:00",
+              "tamano": "PEQUEÑO",
+              "precio_kg": 10.0
+            },
+            {
+              "fecha": "2026-12-21",
+              "hora": "16:00",
+              "tamano": "PEQUEÑO",
+              "precio_kg": 11.0
+            },
+            {
+              "fecha": "2026-12-21",
+              "hora": "08:00",
+              "tamano": "PEQUEÑO",
+              "precio_kg": 10.0
+            }
+          ]
+        },
+        {
+          "taxon_id": 238,
+          "nombre_comun": "Trambollo, tomollo, chalapo ojos",
+          "nombre_comun_corto": "Trambollo",
+          "nombre_cientifico": "Labrisomus philippii",
+          "precio_playa_kg": {
+            "promedio": 20.0,
+            "minimo": 20.0,
+            "maximo": 20.0,
+            "ultimo": 20.0
+          },
+          "precios_por_tamano": {
+            "MEDIANO": 20.0,
+            "GRANDE": 20.0
+          },
+          "fecha_ultimo_registro": "2026-12-22",
+          "hora_ultimo_registro": "17:15",
+          "dias_antiguedad": 1,
+          "muestreos_ultimo_dia": 2,
+          "historico_reciente": [
+            {
+              "fecha": "2026-12-22",
+              "hora": "17:15",
+              "tamano": "GRANDE",
+              "precio_kg": 20.0
+            },
+            {
+              "fecha": "2026-12-22",
+              "hora": "16:00",
+              "tamano": "MEDIANO",
+              "precio_kg": 20.0
+            },
+            {
+              "fecha": "2026-12-21",
+              "hora": "18:00",
+              "tamano": "PEQUEÑO",
+              "precio_kg": 20.0
+            },
+            {
+              "fecha": "2026-12-21",
+              "hora": "16:00",
+              "tamano": "GRANDE",
+              "precio_kg": 20.0
             }
           ]
         },
@@ -2662,212 +4255,6 @@
               "precio_kg": 20.0
             }
           ]
-        },
-        {
-          "taxon_id": 196,
-          "nombre_comun": "Pámpano, pampanito, cometrapo, palometa",
-          "nombre_comun_corto": "Pámpano",
-          "nombre_cientifico": "Trachinotus paitensis",
-          "precio_playa_kg": {
-            "promedio": 20.0,
-            "minimo": 20.0,
-            "maximo": 20.0,
-            "ultimo": 20.0
-          },
-          "precios_por_tamano": {
-            "PEQUEÑO": 20.0
-          },
-          "fecha_ultimo_registro": "2026-12-21",
-          "hora_ultimo_registro": "16:00",
-          "dias_antiguedad": 2,
-          "muestreos_ultimo_dia": 2,
-          "historico_reciente": [
-            {
-              "fecha": "2026-12-21",
-              "hora": "16:00",
-              "tamano": "PEQUEÑO",
-              "precio_kg": 20.0
-            },
-            {
-              "fecha": "2026-12-21",
-              "hora": "08:00",
-              "tamano": "PEQUEÑO",
-              "precio_kg": 20.0
-            }
-          ]
-        },
-        {
-          "taxon_id": 159,
-          "nombre_comun": "Perico, dorado",
-          "nombre_comun_corto": "Perico",
-          "nombre_cientifico": "Coryphaena hippurus",
-          "precio_playa_kg": {
-            "promedio": 18.0,
-            "minimo": 18.0,
-            "maximo": 18.0,
-            "ultimo": 18.0
-          },
-          "precios_por_tamano": {
-            "MEDIANO": 18.0
-          },
-          "fecha_ultimo_registro": "2026-12-21",
-          "hora_ultimo_registro": "18:00",
-          "dias_antiguedad": 2,
-          "muestreos_ultimo_dia": 1,
-          "historico_reciente": [
-            {
-              "fecha": "2026-12-21",
-              "hora": "18:00",
-              "tamano": "MEDIANO",
-              "precio_kg": 18.0
-            }
-          ]
-        },
-        {
-          "taxon_id": 47,
-          "nombre_comun": "Pota, calamar gigante",
-          "nombre_comun_corto": "Pota",
-          "nombre_cientifico": "Dosidicus gigas",
-          "precio_playa_kg": {
-            "promedio": 3.63,
-            "minimo": 3.5,
-            "maximo": 3.7,
-            "ultimo": 3.5
-          },
-          "precios_por_tamano": {
-            "STANDAR": 3.63
-          },
-          "fecha_ultimo_registro": "2026-12-21",
-          "hora_ultimo_registro": "18:00",
-          "dias_antiguedad": 2,
-          "muestreos_ultimo_dia": 3,
-          "historico_reciente": [
-            {
-              "fecha": "2026-12-21",
-              "hora": "18:00",
-              "tamano": "STANDAR",
-              "precio_kg": 3.5
-            },
-            {
-              "fecha": "2026-12-21",
-              "hora": "16:00",
-              "tamano": "STANDAR",
-              "precio_kg": 3.7
-            },
-            {
-              "fecha": "2026-12-21",
-              "hora": "08:00",
-              "tamano": "STANDAR",
-              "precio_kg": 3.7
-            }
-          ]
-        },
-        {
-          "taxon_id": 48,
-          "nombre_comun": "Pulpo",
-          "nombre_comun_corto": "Pulpo",
-          "nombre_cientifico": "Octopus mimus",
-          "precio_playa_kg": {
-            "promedio": 14.67,
-            "minimo": 10.0,
-            "maximo": 17.0,
-            "ultimo": 10.0
-          },
-          "precios_por_tamano": {
-            "GRANDE": 17.0,
-            "STANDAR": 10.0
-          },
-          "fecha_ultimo_registro": "2026-12-21",
-          "hora_ultimo_registro": "17:45",
-          "dias_antiguedad": 2,
-          "muestreos_ultimo_dia": 3,
-          "historico_reciente": [
-            {
-              "fecha": "2026-12-21",
-              "hora": "17:45",
-              "tamano": "STANDAR",
-              "precio_kg": 10.0
-            },
-            {
-              "fecha": "2026-12-21",
-              "hora": "16:00",
-              "tamano": "GRANDE",
-              "precio_kg": 17.0
-            },
-            {
-              "fecha": "2026-12-21",
-              "hora": "12:00",
-              "tamano": "GRANDE",
-              "precio_kg": 17.0
-            }
-          ]
-        },
-        {
-          "taxon_id": 241,
-          "nombre_comun": "Tiburón martillo, cruceta",
-          "nombre_comun_corto": "Tiburón martillo",
-          "nombre_cientifico": "Sphyrna zygaena",
-          "precio_playa_kg": {
-            "promedio": 10.5,
-            "minimo": 10.0,
-            "maximo": 11.0,
-            "ultimo": 11.0
-          },
-          "precios_por_tamano": {
-            "PEQUEÑO": 10.5
-          },
-          "fecha_ultimo_registro": "2026-12-21",
-          "hora_ultimo_registro": "16:00",
-          "dias_antiguedad": 2,
-          "muestreos_ultimo_dia": 2,
-          "historico_reciente": [
-            {
-              "fecha": "2026-12-21",
-              "hora": "16:00",
-              "tamano": "PEQUEÑO",
-              "precio_kg": 11.0
-            },
-            {
-              "fecha": "2026-12-21",
-              "hora": "08:00",
-              "tamano": "PEQUEÑO",
-              "precio_kg": 10.0
-            }
-          ]
-        },
-        {
-          "taxon_id": 238,
-          "nombre_comun": "Trambollo, tomollo, chalapo ojos",
-          "nombre_comun_corto": "Trambollo",
-          "nombre_cientifico": "Labrisomus philippii",
-          "precio_playa_kg": {
-            "promedio": 20.0,
-            "minimo": 20.0,
-            "maximo": 20.0,
-            "ultimo": 20.0
-          },
-          "precios_por_tamano": {
-            "PEQUEÑO": 20.0,
-            "GRANDE": 20.0
-          },
-          "fecha_ultimo_registro": "2026-12-21",
-          "hora_ultimo_registro": "18:00",
-          "dias_antiguedad": 2,
-          "muestreos_ultimo_dia": 2,
-          "historico_reciente": [
-            {
-              "fecha": "2026-12-21",
-              "hora": "18:00",
-              "tamano": "PEQUEÑO",
-              "precio_kg": 20.0
-            },
-            {
-              "fecha": "2026-12-21",
-              "hora": "16:00",
-              "tamano": "GRANDE",
-              "precio_kg": 20.0
-            }
-          ]
         }
       ]
     },
@@ -2877,9 +4264,9 @@
       "region": "COSTA",
       "departamento": "LIMA",
       "tiene_datos_recientes": true,
-      "fecha_ultimo_muestreo": "2026-12-22",
-      "dias_antiguedad_min": 1,
-      "total_especies_vigentes": 6,
+      "fecha_ultimo_muestreo": "2026-12-23",
+      "dias_antiguedad_min": 0,
+      "total_especies_vigentes": 8,
       "especies": [
         {
           "taxon_id": 122,
@@ -2895,11 +4282,17 @@
           "precios_por_tamano": {
             "MEDIANO": 10.0
           },
-          "fecha_ultimo_registro": "2026-12-22",
-          "hora_ultimo_registro": "08:06",
-          "dias_antiguedad": 1,
+          "fecha_ultimo_registro": "2026-12-23",
+          "hora_ultimo_registro": "08:00",
+          "dias_antiguedad": 0,
           "muestreos_ultimo_dia": 1,
           "historico_reciente": [
+            {
+              "fecha": "2026-12-23",
+              "hora": "08:00",
+              "tamano": "MEDIANO",
+              "precio_kg": 10.0
+            },
             {
               "fecha": "2026-12-22",
               "hora": "08:06",
@@ -2911,6 +4304,126 @@
               "hora": "08:04",
               "tamano": "MEDIANO",
               "precio_kg": 10.0
+            }
+          ]
+        },
+        {
+          "taxon_id": 34,
+          "nombre_comun": "Cangrejo violáceo",
+          "nombre_comun_corto": "Cangrejo violáceo",
+          "nombre_cientifico": "Platyxanthus orbignyi",
+          "precio_playa_kg": {
+            "promedio": 10.0,
+            "minimo": 10.0,
+            "maximo": 10.0,
+            "ultimo": 10.0
+          },
+          "precios_por_tamano": {
+            "PEQUEÑO": 10.0
+          },
+          "fecha_ultimo_registro": "2026-12-23",
+          "hora_ultimo_registro": "08:02",
+          "dias_antiguedad": 0,
+          "muestreos_ultimo_dia": 1,
+          "historico_reciente": [
+            {
+              "fecha": "2026-12-23",
+              "hora": "08:02",
+              "tamano": "PEQUEÑO",
+              "precio_kg": 10.0
+            }
+          ]
+        },
+        {
+          "taxon_id": 173,
+          "nombre_comun": "Lisa, lisa común, comebarro, lisa rayada",
+          "nombre_comun_corto": "Lisa",
+          "nombre_cientifico": "Mugil cephalus",
+          "precio_playa_kg": {
+            "promedio": 7.0,
+            "minimo": 7.0,
+            "maximo": 7.0,
+            "ultimo": 7.0
+          },
+          "precios_por_tamano": {
+            "MEDIANO": 7.0
+          },
+          "fecha_ultimo_registro": "2026-12-23",
+          "hora_ultimo_registro": "08:01",
+          "dias_antiguedad": 0,
+          "muestreos_ultimo_dia": 1,
+          "historico_reciente": [
+            {
+              "fecha": "2026-12-23",
+              "hora": "08:01",
+              "tamano": "MEDIANO",
+              "precio_kg": 7.0
+            },
+            {
+              "fecha": "2026-12-21",
+              "hora": "08:05",
+              "tamano": "MEDIANO",
+              "precio_kg": 9.0
+            }
+          ]
+        },
+        {
+          "taxon_id": 196,
+          "nombre_comun": "Pámpano, pampanito, cometrapo, palometa",
+          "nombre_comun_corto": "Pámpano",
+          "nombre_cientifico": "Trachinotus paitensis",
+          "precio_playa_kg": {
+            "promedio": 20.0,
+            "minimo": 20.0,
+            "maximo": 20.0,
+            "ultimo": 20.0
+          },
+          "precios_por_tamano": {
+            "MEDIANO": 20.0
+          },
+          "fecha_ultimo_registro": "2026-12-23",
+          "hora_ultimo_registro": "08:01",
+          "dias_antiguedad": 0,
+          "muestreos_ultimo_dia": 1,
+          "historico_reciente": [
+            {
+              "fecha": "2026-12-23",
+              "hora": "08:01",
+              "tamano": "MEDIANO",
+              "precio_kg": 20.0
+            },
+            {
+              "fecha": "2026-12-21",
+              "hora": "08:05",
+              "tamano": "MEDIANO",
+              "precio_kg": 17.0
+            }
+          ]
+        },
+        {
+          "taxon_id": 233,
+          "nombre_comun": "Sierra, verle",
+          "nombre_comun_corto": "Sierra",
+          "nombre_cientifico": "Scomberomorus sierra",
+          "precio_playa_kg": {
+            "promedio": 12.0,
+            "minimo": 12.0,
+            "maximo": 12.0,
+            "ultimo": 12.0
+          },
+          "precios_por_tamano": {
+            "MEDIANO": 12.0
+          },
+          "fecha_ultimo_registro": "2026-12-23",
+          "hora_ultimo_registro": "08:01",
+          "dias_antiguedad": 0,
+          "muestreos_ultimo_dia": 1,
+          "historico_reciente": [
+            {
+              "fecha": "2026-12-23",
+              "hora": "08:01",
+              "tamano": "MEDIANO",
+              "precio_kg": 12.0
             }
           ]
         },
@@ -2969,60 +4482,6 @@
           ]
         },
         {
-          "taxon_id": 173,
-          "nombre_comun": "Lisa, lisa común, comebarro, lisa rayada",
-          "nombre_comun_corto": "Lisa",
-          "nombre_cientifico": "Mugil cephalus",
-          "precio_playa_kg": {
-            "promedio": 9.0,
-            "minimo": 9.0,
-            "maximo": 9.0,
-            "ultimo": 9.0
-          },
-          "precios_por_tamano": {
-            "MEDIANO": 9.0
-          },
-          "fecha_ultimo_registro": "2026-12-21",
-          "hora_ultimo_registro": "08:05",
-          "dias_antiguedad": 2,
-          "muestreos_ultimo_dia": 1,
-          "historico_reciente": [
-            {
-              "fecha": "2026-12-21",
-              "hora": "08:05",
-              "tamano": "MEDIANO",
-              "precio_kg": 9.0
-            }
-          ]
-        },
-        {
-          "taxon_id": 196,
-          "nombre_comun": "Pámpano, pampanito, cometrapo, palometa",
-          "nombre_comun_corto": "Pámpano",
-          "nombre_cientifico": "Trachinotus paitensis",
-          "precio_playa_kg": {
-            "promedio": 17.0,
-            "minimo": 17.0,
-            "maximo": 17.0,
-            "ultimo": 17.0
-          },
-          "precios_por_tamano": {
-            "MEDIANO": 17.0
-          },
-          "fecha_ultimo_registro": "2026-12-21",
-          "hora_ultimo_registro": "08:05",
-          "dias_antiguedad": 2,
-          "muestreos_ultimo_dia": 1,
-          "historico_reciente": [
-            {
-              "fecha": "2026-12-21",
-              "hora": "08:05",
-              "tamano": "MEDIANO",
-              "precio_kg": 17.0
-            }
-          ]
-        },
-        {
           "taxon_id": 241,
           "nombre_comun": "Tiburón martillo, cruceta",
           "nombre_comun_corto": "Tiburón martillo",
@@ -3057,9 +4516,9 @@
       "region": "COSTA",
       "departamento": "LIMA",
       "tiene_datos_recientes": true,
-      "fecha_ultimo_muestreo": "2026-12-21",
-      "dias_antiguedad_min": 2,
-      "total_especies_vigentes": 9,
+      "fecha_ultimo_muestreo": "2026-12-22",
+      "dias_antiguedad_min": 1,
+      "total_especies_vigentes": 13,
       "especies": [
         {
           "taxon_id": 115,
@@ -3067,19 +4526,25 @@
           "nombre_comun_corto": "Barrilete negro",
           "nombre_cientifico": "Auxis rochei",
           "precio_playa_kg": {
-            "promedio": 0.8,
-            "minimo": 0.8,
-            "maximo": 0.8,
-            "ultimo": 0.8
+            "promedio": 0.5,
+            "minimo": 0.5,
+            "maximo": 0.5,
+            "ultimo": 0.5
           },
           "precios_por_tamano": {
-            "STANDAR": 0.8
+            "STANDAR": 0.5
           },
-          "fecha_ultimo_registro": "2026-12-21",
+          "fecha_ultimo_registro": "2026-12-22",
           "hora_ultimo_registro": "16:00",
-          "dias_antiguedad": 2,
+          "dias_antiguedad": 1,
           "muestreos_ultimo_dia": 1,
           "historico_reciente": [
+            {
+              "fecha": "2026-12-22",
+              "hora": "16:00",
+              "tamano": "STANDAR",
+              "precio_kg": 0.5
+            },
             {
               "fecha": "2026-12-21",
               "hora": "16:00",
@@ -3094,6 +4559,72 @@
           "nombre_comun_corto": "Bonito",
           "nombre_cientifico": "Sarda chiliensis",
           "precio_playa_kg": {
+            "promedio": 8.0,
+            "minimo": 8.0,
+            "maximo": 8.0,
+            "ultimo": 8.0
+          },
+          "precios_por_tamano": {
+            "STANDAR": 8.0
+          },
+          "fecha_ultimo_registro": "2026-12-22",
+          "hora_ultimo_registro": "16:00",
+          "dias_antiguedad": 1,
+          "muestreos_ultimo_dia": 2,
+          "historico_reciente": [
+            {
+              "fecha": "2026-12-22",
+              "hora": "16:00",
+              "tamano": "STANDAR",
+              "precio_kg": 8.0
+            },
+            {
+              "fecha": "2026-12-22",
+              "hora": "08:00",
+              "tamano": "STANDAR",
+              "precio_kg": 8.0
+            },
+            {
+              "fecha": "2026-12-21",
+              "hora": "16:00",
+              "tamano": "STANDAR",
+              "precio_kg": 7.0
+            }
+          ]
+        },
+        {
+          "taxon_id": 152,
+          "nombre_comun": "Chita, sargo del sur",
+          "nombre_comun_corto": "Chita",
+          "nombre_cientifico": "Anisotremus scapularis",
+          "precio_playa_kg": {
+            "promedio": 25.0,
+            "minimo": 25.0,
+            "maximo": 25.0,
+            "ultimo": 25.0
+          },
+          "precios_por_tamano": {
+            "MEDIANO": 25.0
+          },
+          "fecha_ultimo_registro": "2026-12-22",
+          "hora_ultimo_registro": "08:00",
+          "dias_antiguedad": 1,
+          "muestreos_ultimo_dia": 1,
+          "historico_reciente": [
+            {
+              "fecha": "2026-12-22",
+              "hora": "08:00",
+              "tamano": "MEDIANO",
+              "precio_kg": 25.0
+            }
+          ]
+        },
+        {
+          "taxon_id": 173,
+          "nombre_comun": "Lisa, lisa común, comebarro, lisa rayada",
+          "nombre_comun_corto": "Lisa",
+          "nombre_cientifico": "Mugil cephalus",
+          "precio_playa_kg": {
             "promedio": 7.0,
             "minimo": 7.0,
             "maximo": 7.0,
@@ -3102,16 +4633,221 @@
           "precios_por_tamano": {
             "STANDAR": 7.0
           },
-          "fecha_ultimo_registro": "2026-12-21",
-          "hora_ultimo_registro": "16:00",
-          "dias_antiguedad": 2,
+          "fecha_ultimo_registro": "2026-12-22",
+          "hora_ultimo_registro": "08:00",
+          "dias_antiguedad": 1,
           "muestreos_ultimo_dia": 1,
           "historico_reciente": [
+            {
+              "fecha": "2026-12-22",
+              "hora": "08:00",
+              "tamano": "STANDAR",
+              "precio_kg": 7.0
+            },
             {
               "fecha": "2026-12-21",
               "hora": "16:00",
               "tamano": "STANDAR",
-              "precio_kg": 7.0
+              "precio_kg": 8.0
+            }
+          ]
+        },
+        {
+          "taxon_id": 174,
+          "nombre_comun": "Lorna, cholo, roncacho, losna",
+          "nombre_comun_corto": "Lorna",
+          "nombre_cientifico": "Callaus deliciosa",
+          "precio_playa_kg": {
+            "promedio": 5.0,
+            "minimo": 5.0,
+            "maximo": 5.0,
+            "ultimo": 5.0
+          },
+          "precios_por_tamano": {
+            "STANDAR": 5.0
+          },
+          "fecha_ultimo_registro": "2026-12-22",
+          "hora_ultimo_registro": "16:00",
+          "dias_antiguedad": 1,
+          "muestreos_ultimo_dia": 2,
+          "historico_reciente": [
+            {
+              "fecha": "2026-12-22",
+              "hora": "16:00",
+              "tamano": "STANDAR",
+              "precio_kg": 5.0
+            },
+            {
+              "fecha": "2026-12-22",
+              "hora": "08:00",
+              "tamano": "STANDAR",
+              "precio_kg": 5.0
+            }
+          ]
+        },
+        {
+          "taxon_id": 176,
+          "nombre_comun": "Machete de hebra, dinamarca, machelo hebra pinchagua",
+          "nombre_comun_corto": "Machete de hebra",
+          "nombre_cientifico": "Opisthonema libertate",
+          "precio_playa_kg": {
+            "promedio": 1.0,
+            "minimo": 1.0,
+            "maximo": 1.0,
+            "ultimo": 1.0
+          },
+          "precios_por_tamano": {
+            "STANDAR": 1.0
+          },
+          "fecha_ultimo_registro": "2026-12-22",
+          "hora_ultimo_registro": "16:00",
+          "dias_antiguedad": 1,
+          "muestreos_ultimo_dia": 1,
+          "historico_reciente": [
+            {
+              "fecha": "2026-12-22",
+              "hora": "16:00",
+              "tamano": "STANDAR",
+              "precio_kg": 1.0
+            },
+            {
+              "fecha": "2026-12-21",
+              "hora": "16:00",
+              "tamano": "STANDAR",
+              "precio_kg": 1.0
+            }
+          ]
+        },
+        {
+          "taxon_id": 196,
+          "nombre_comun": "Pámpano, pampanito, cometrapo, palometa",
+          "nombre_comun_corto": "Pámpano",
+          "nombre_cientifico": "Trachinotus paitensis",
+          "precio_playa_kg": {
+            "promedio": 7.5,
+            "minimo": 5.0,
+            "maximo": 10.0,
+            "ultimo": 10.0
+          },
+          "precios_por_tamano": {
+            "PEQUEÑO": 5.0,
+            "GRANDE": 10.0
+          },
+          "fecha_ultimo_registro": "2026-12-22",
+          "hora_ultimo_registro": "08:00",
+          "dias_antiguedad": 1,
+          "muestreos_ultimo_dia": 2,
+          "historico_reciente": [
+            {
+              "fecha": "2026-12-22",
+              "hora": "08:00",
+              "tamano": "GRANDE",
+              "precio_kg": 10.0
+            },
+            {
+              "fecha": "2026-12-22",
+              "hora": "08:00",
+              "tamano": "PEQUEÑO",
+              "precio_kg": 5.0
+            }
+          ]
+        },
+        {
+          "taxon_id": 48,
+          "nombre_comun": "Pulpo",
+          "nombre_comun_corto": "Pulpo",
+          "nombre_cientifico": "Octopus mimus",
+          "precio_playa_kg": {
+            "promedio": 17.0,
+            "minimo": 17.0,
+            "maximo": 17.0,
+            "ultimo": 17.0
+          },
+          "precios_por_tamano": {
+            "STANDAR": 17.0
+          },
+          "fecha_ultimo_registro": "2026-12-22",
+          "hora_ultimo_registro": "16:00",
+          "dias_antiguedad": 1,
+          "muestreos_ultimo_dia": 1,
+          "historico_reciente": [
+            {
+              "fecha": "2026-12-22",
+              "hora": "16:00",
+              "tamano": "STANDAR",
+              "precio_kg": 17.0
+            }
+          ]
+        },
+        {
+          "taxon_id": 233,
+          "nombre_comun": "Sierra, verle",
+          "nombre_comun_corto": "Sierra",
+          "nombre_cientifico": "Scomberomorus sierra",
+          "precio_playa_kg": {
+            "promedio": 9.0,
+            "minimo": 9.0,
+            "maximo": 9.0,
+            "ultimo": 9.0
+          },
+          "precios_por_tamano": {
+            "STANDAR": 9.0
+          },
+          "fecha_ultimo_registro": "2026-12-22",
+          "hora_ultimo_registro": "16:00",
+          "dias_antiguedad": 1,
+          "muestreos_ultimo_dia": 2,
+          "historico_reciente": [
+            {
+              "fecha": "2026-12-22",
+              "hora": "16:00",
+              "tamano": "STANDAR",
+              "precio_kg": 9.0
+            },
+            {
+              "fecha": "2026-12-22",
+              "hora": "08:00",
+              "tamano": "STANDAR",
+              "precio_kg": 9.0
+            },
+            {
+              "fecha": "2026-12-21",
+              "hora": "16:00",
+              "tamano": "STANDAR",
+              "precio_kg": 9.0
+            }
+          ]
+        },
+        {
+          "taxon_id": 245,
+          "nombre_comun": "Tollo común, tollo mamita, tollo prieto, piruche",
+          "nombre_comun_corto": "Tollo común",
+          "nombre_cientifico": "Mustelus whitneyi",
+          "precio_playa_kg": {
+            "promedio": 10.0,
+            "minimo": 10.0,
+            "maximo": 10.0,
+            "ultimo": 10.0
+          },
+          "precios_por_tamano": {
+            "STANDAR": 10.0
+          },
+          "fecha_ultimo_registro": "2026-12-22",
+          "hora_ultimo_registro": "08:00",
+          "dias_antiguedad": 1,
+          "muestreos_ultimo_dia": 1,
+          "historico_reciente": [
+            {
+              "fecha": "2026-12-22",
+              "hora": "08:00",
+              "tamano": "STANDAR",
+              "precio_kg": 10.0
+            },
+            {
+              "fecha": "2026-12-21",
+              "hora": "08:00",
+              "tamano": "MEDIANO",
+              "precio_kg": 10.0
             }
           ]
         },
@@ -3143,60 +4879,6 @@
           ]
         },
         {
-          "taxon_id": 173,
-          "nombre_comun": "Lisa, lisa común, comebarro, lisa rayada",
-          "nombre_comun_corto": "Lisa",
-          "nombre_cientifico": "Mugil cephalus",
-          "precio_playa_kg": {
-            "promedio": 8.0,
-            "minimo": 8.0,
-            "maximo": 8.0,
-            "ultimo": 8.0
-          },
-          "precios_por_tamano": {
-            "STANDAR": 8.0
-          },
-          "fecha_ultimo_registro": "2026-12-21",
-          "hora_ultimo_registro": "16:00",
-          "dias_antiguedad": 2,
-          "muestreos_ultimo_dia": 1,
-          "historico_reciente": [
-            {
-              "fecha": "2026-12-21",
-              "hora": "16:00",
-              "tamano": "STANDAR",
-              "precio_kg": 8.0
-            }
-          ]
-        },
-        {
-          "taxon_id": 176,
-          "nombre_comun": "Machete de hebra, dinamarca, machelo hebra pinchagua",
-          "nombre_comun_corto": "Machete de hebra",
-          "nombre_cientifico": "Opisthonema libertate",
-          "precio_playa_kg": {
-            "promedio": 1.0,
-            "minimo": 1.0,
-            "maximo": 1.0,
-            "ultimo": 1.0
-          },
-          "precios_por_tamano": {
-            "STANDAR": 1.0
-          },
-          "fecha_ultimo_registro": "2026-12-21",
-          "hora_ultimo_registro": "16:00",
-          "dias_antiguedad": 2,
-          "muestreos_ultimo_dia": 1,
-          "historico_reciente": [
-            {
-              "fecha": "2026-12-21",
-              "hora": "16:00",
-              "tamano": "STANDAR",
-              "precio_kg": 1.0
-            }
-          ]
-        },
-        {
           "taxon_id": 220,
           "nombre_comun": "Raya águila chilena, raya águila, peje águila",
           "nombre_comun_corto": "Raya águila chilena",
@@ -3220,33 +4902,6 @@
               "hora": "08:00",
               "tamano": "STANDAR",
               "precio_kg": 3.0
-            }
-          ]
-        },
-        {
-          "taxon_id": 233,
-          "nombre_comun": "Sierra, verle",
-          "nombre_comun_corto": "Sierra",
-          "nombre_cientifico": "Scomberomorus sierra",
-          "precio_playa_kg": {
-            "promedio": 9.0,
-            "minimo": 9.0,
-            "maximo": 9.0,
-            "ultimo": 9.0
-          },
-          "precios_por_tamano": {
-            "STANDAR": 9.0
-          },
-          "fecha_ultimo_registro": "2026-12-21",
-          "hora_ultimo_registro": "16:00",
-          "dias_antiguedad": 2,
-          "muestreos_ultimo_dia": 1,
-          "historico_reciente": [
-            {
-              "fecha": "2026-12-21",
-              "hora": "16:00",
-              "tamano": "STANDAR",
-              "precio_kg": 9.0
             }
           ]
         },
@@ -3276,33 +4931,6 @@
               "precio_kg": 8.0
             }
           ]
-        },
-        {
-          "taxon_id": 245,
-          "nombre_comun": "Tollo común, tollo mamita, tollo prieto, piruche",
-          "nombre_comun_corto": "Tollo común",
-          "nombre_cientifico": "Mustelus whitneyi",
-          "precio_playa_kg": {
-            "promedio": 10.0,
-            "minimo": 10.0,
-            "maximo": 10.0,
-            "ultimo": 10.0
-          },
-          "precios_por_tamano": {
-            "MEDIANO": 10.0
-          },
-          "fecha_ultimo_registro": "2026-12-21",
-          "hora_ultimo_registro": "08:00",
-          "dias_antiguedad": 2,
-          "muestreos_ultimo_dia": 1,
-          "historico_reciente": [
-            {
-              "fecha": "2026-12-21",
-              "hora": "08:00",
-              "tamano": "MEDIANO",
-              "precio_kg": 10.0
-            }
-          ]
         }
       ]
     },
@@ -3312,8 +4940,8 @@
       "region": "COSTA",
       "departamento": "LIMA",
       "tiene_datos_recientes": true,
-      "fecha_ultimo_muestreo": "2026-12-22",
-      "dias_antiguedad_min": 1,
+      "fecha_ultimo_muestreo": "2026-12-23",
+      "dias_antiguedad_min": 0,
       "total_especies_vigentes": 12,
       "especies": [
         {
@@ -3322,19 +4950,25 @@
           "nombre_comun_corto": "Bonito",
           "nombre_cientifico": "Sarda chiliensis",
           "precio_playa_kg": {
-            "promedio": 5.0,
-            "minimo": 5.0,
-            "maximo": 5.0,
-            "ultimo": 5.0
+            "promedio": 6.0,
+            "minimo": 6.0,
+            "maximo": 6.0,
+            "ultimo": 6.0
           },
           "precios_por_tamano": {
-            "GRANDE": 5.0
+            "GRANDE": 6.0
           },
-          "fecha_ultimo_registro": "2026-12-22",
-          "hora_ultimo_registro": "08:14",
-          "dias_antiguedad": 1,
+          "fecha_ultimo_registro": "2026-12-23",
+          "hora_ultimo_registro": "08:05",
+          "dias_antiguedad": 0,
           "muestreos_ultimo_dia": 1,
           "historico_reciente": [
+            {
+              "fecha": "2026-12-23",
+              "hora": "08:05",
+              "tamano": "GRANDE",
+              "precio_kg": 6.0
+            },
             {
               "fecha": "2026-12-22",
               "hora": "08:14",
@@ -3346,6 +4980,111 @@
               "hora": "08:09",
               "tamano": "GRANDE",
               "precio_kg": 8.0
+            }
+          ]
+        },
+        {
+          "taxon_id": 196,
+          "nombre_comun": "Pámpano, pampanito, cometrapo, palometa",
+          "nombre_comun_corto": "Pámpano",
+          "nombre_cientifico": "Trachinotus paitensis",
+          "precio_playa_kg": {
+            "promedio": 18.0,
+            "minimo": 18.0,
+            "maximo": 18.0,
+            "ultimo": 18.0
+          },
+          "precios_por_tamano": {
+            "MEDIANO": 18.0
+          },
+          "fecha_ultimo_registro": "2026-12-23",
+          "hora_ultimo_registro": "08:05",
+          "dias_antiguedad": 0,
+          "muestreos_ultimo_dia": 1,
+          "historico_reciente": [
+            {
+              "fecha": "2026-12-23",
+              "hora": "08:05",
+              "tamano": "MEDIANO",
+              "precio_kg": 18.0
+            },
+            {
+              "fecha": "2026-12-22",
+              "hora": "08:17",
+              "tamano": "MEDIANO",
+              "precio_kg": 15.0
+            }
+          ]
+        },
+        {
+          "taxon_id": 48,
+          "nombre_comun": "Pulpo",
+          "nombre_comun_corto": "Pulpo",
+          "nombre_cientifico": "Octopus mimus",
+          "precio_playa_kg": {
+            "promedio": 15.0,
+            "minimo": 15.0,
+            "maximo": 15.0,
+            "ultimo": 15.0
+          },
+          "precios_por_tamano": {
+            "GRANDE": 15.0
+          },
+          "fecha_ultimo_registro": "2026-12-23",
+          "hora_ultimo_registro": "17:35",
+          "dias_antiguedad": 0,
+          "muestreos_ultimo_dia": 1,
+          "historico_reciente": [
+            {
+              "fecha": "2026-12-23",
+              "hora": "17:35",
+              "tamano": "GRANDE",
+              "precio_kg": 15.0
+            },
+            {
+              "fecha": "2026-12-21",
+              "hora": "16:30",
+              "tamano": "GRANDE",
+              "precio_kg": 16.0
+            }
+          ]
+        },
+        {
+          "taxon_id": 233,
+          "nombre_comun": "Sierra, verle",
+          "nombre_comun_corto": "Sierra",
+          "nombre_cientifico": "Scomberomorus sierra",
+          "precio_playa_kg": {
+            "promedio": 8.0,
+            "minimo": 8.0,
+            "maximo": 8.0,
+            "ultimo": 8.0
+          },
+          "precios_por_tamano": {
+            "GRANDE": 8.0
+          },
+          "fecha_ultimo_registro": "2026-12-23",
+          "hora_ultimo_registro": "08:05",
+          "dias_antiguedad": 0,
+          "muestreos_ultimo_dia": 1,
+          "historico_reciente": [
+            {
+              "fecha": "2026-12-23",
+              "hora": "08:05",
+              "tamano": "GRANDE",
+              "precio_kg": 8.0
+            },
+            {
+              "fecha": "2026-12-22",
+              "hora": "08:14",
+              "tamano": "MEDIANO",
+              "precio_kg": 8.0
+            },
+            {
+              "fecha": "2026-12-21",
+              "hora": "08:09",
+              "tamano": "GRANDE",
+              "precio_kg": 12.0
             }
           ]
         },
@@ -3400,66 +5139,6 @@
               "hora": "08:16",
               "tamano": "MEDIANO",
               "precio_kg": 10.0
-            }
-          ]
-        },
-        {
-          "taxon_id": 196,
-          "nombre_comun": "Pámpano, pampanito, cometrapo, palometa",
-          "nombre_comun_corto": "Pámpano",
-          "nombre_cientifico": "Trachinotus paitensis",
-          "precio_playa_kg": {
-            "promedio": 15.0,
-            "minimo": 15.0,
-            "maximo": 15.0,
-            "ultimo": 15.0
-          },
-          "precios_por_tamano": {
-            "MEDIANO": 15.0
-          },
-          "fecha_ultimo_registro": "2026-12-22",
-          "hora_ultimo_registro": "08:17",
-          "dias_antiguedad": 1,
-          "muestreos_ultimo_dia": 1,
-          "historico_reciente": [
-            {
-              "fecha": "2026-12-22",
-              "hora": "08:17",
-              "tamano": "MEDIANO",
-              "precio_kg": 15.0
-            }
-          ]
-        },
-        {
-          "taxon_id": 233,
-          "nombre_comun": "Sierra, verle",
-          "nombre_comun_corto": "Sierra",
-          "nombre_cientifico": "Scomberomorus sierra",
-          "precio_playa_kg": {
-            "promedio": 8.0,
-            "minimo": 8.0,
-            "maximo": 8.0,
-            "ultimo": 8.0
-          },
-          "precios_por_tamano": {
-            "MEDIANO": 8.0
-          },
-          "fecha_ultimo_registro": "2026-12-22",
-          "hora_ultimo_registro": "08:14",
-          "dias_antiguedad": 1,
-          "muestreos_ultimo_dia": 1,
-          "historico_reciente": [
-            {
-              "fecha": "2026-12-22",
-              "hora": "08:14",
-              "tamano": "MEDIANO",
-              "precio_kg": 8.0
-            },
-            {
-              "fecha": "2026-12-21",
-              "hora": "08:09",
-              "tamano": "GRANDE",
-              "precio_kg": 12.0
             }
           ]
         },
@@ -3578,33 +5257,6 @@
           ]
         },
         {
-          "taxon_id": 48,
-          "nombre_comun": "Pulpo",
-          "nombre_comun_corto": "Pulpo",
-          "nombre_cientifico": "Octopus mimus",
-          "precio_playa_kg": {
-            "promedio": 16.0,
-            "minimo": 16.0,
-            "maximo": 16.0,
-            "ultimo": 16.0
-          },
-          "precios_por_tamano": {
-            "GRANDE": 16.0
-          },
-          "fecha_ultimo_registro": "2026-12-21",
-          "hora_ultimo_registro": "16:30",
-          "dias_antiguedad": 2,
-          "muestreos_ultimo_dia": 1,
-          "historico_reciente": [
-            {
-              "fecha": "2026-12-21",
-              "hora": "16:30",
-              "tamano": "GRANDE",
-              "precio_kg": 16.0
-            }
-          ]
-        },
-        {
           "taxon_id": 109,
           "nombre_comun": "Tiburón azul, chiri, tiburón, tintorera",
           "nombre_comun_corto": "Tiburón azul",
@@ -3666,8 +5318,8 @@
       "region": "COSTA",
       "departamento": "LIMA",
       "tiene_datos_recientes": true,
-      "fecha_ultimo_muestreo": "2026-12-21",
-      "dias_antiguedad_min": 2,
+      "fecha_ultimo_muestreo": "2026-12-22",
+      "dias_antiguedad_min": 1,
       "total_especies_vigentes": 3,
       "especies": [
         {
@@ -3676,19 +5328,31 @@
           "nombre_comun_corto": "Perico",
           "nombre_cientifico": "Coryphaena hippurus",
           "precio_playa_kg": {
-            "promedio": 19.5,
+            "promedio": 19.75,
             "minimo": 19.5,
-            "maximo": 19.5,
-            "ultimo": 19.5
+            "maximo": 20.0,
+            "ultimo": 20.0
           },
           "precios_por_tamano": {
-            "STANDAR": 19.5
+            "STANDAR": 19.75
           },
-          "fecha_ultimo_registro": "2026-12-21",
+          "fecha_ultimo_registro": "2026-12-22",
           "hora_ultimo_registro": "16:00",
-          "dias_antiguedad": 2,
+          "dias_antiguedad": 1,
           "muestreos_ultimo_dia": 2,
           "historico_reciente": [
+            {
+              "fecha": "2026-12-22",
+              "hora": "16:00",
+              "tamano": "STANDAR",
+              "precio_kg": 20.0
+            },
+            {
+              "fecha": "2026-12-22",
+              "hora": "08:00",
+              "tamano": "STANDAR",
+              "precio_kg": 19.5
+            },
             {
               "fecha": "2026-12-21",
               "hora": "16:00",
@@ -3709,19 +5373,25 @@
           "nombre_comun_corto": "Pota",
           "nombre_cientifico": "Dosidicus gigas",
           "precio_playa_kg": {
-            "promedio": 3.85,
-            "minimo": 3.8,
+            "promedio": 3.9,
+            "minimo": 3.9,
             "maximo": 3.9,
-            "ultimo": 3.8
+            "ultimo": 3.9
           },
           "precios_por_tamano": {
-            "STANDAR": 3.85
+            "STANDAR": 3.9
           },
-          "fecha_ultimo_registro": "2026-12-21",
-          "hora_ultimo_registro": "11:19",
-          "dias_antiguedad": 2,
-          "muestreos_ultimo_dia": 2,
+          "fecha_ultimo_registro": "2026-12-22",
+          "hora_ultimo_registro": "08:00",
+          "dias_antiguedad": 1,
+          "muestreos_ultimo_dia": 1,
           "historico_reciente": [
+            {
+              "fecha": "2026-12-22",
+              "hora": "08:00",
+              "tamano": "STANDAR",
+              "precio_kg": 3.9
+            },
             {
               "fecha": "2026-12-21",
               "hora": "11:19",
@@ -3771,9 +5441,9 @@
       "region": "COSTA",
       "departamento": "LIMA",
       "tiene_datos_recientes": true,
-      "fecha_ultimo_muestreo": "2026-12-22",
-      "dias_antiguedad_min": 1,
-      "total_especies_vigentes": 5,
+      "fecha_ultimo_muestreo": "2026-12-23",
+      "dias_antiguedad_min": 0,
+      "total_especies_vigentes": 6,
       "especies": [
         {
           "taxon_id": 122,
@@ -3781,19 +5451,25 @@
           "nombre_comun_corto": "Bonito",
           "nombre_cientifico": "Sarda chiliensis",
           "precio_playa_kg": {
-            "promedio": 4.0,
-            "minimo": 4.0,
-            "maximo": 4.0,
-            "ultimo": 4.0
+            "promedio": 5.0,
+            "minimo": 5.0,
+            "maximo": 5.0,
+            "ultimo": 5.0
           },
           "precios_por_tamano": {
-            "GRANDE": 4.0
+            "MEDIANO": 5.0
           },
-          "fecha_ultimo_registro": "2026-12-22",
-          "hora_ultimo_registro": "08:09",
-          "dias_antiguedad": 1,
+          "fecha_ultimo_registro": "2026-12-23",
+          "hora_ultimo_registro": "08:03",
+          "dias_antiguedad": 0,
           "muestreos_ultimo_dia": 1,
           "historico_reciente": [
+            {
+              "fecha": "2026-12-23",
+              "hora": "08:03",
+              "tamano": "MEDIANO",
+              "precio_kg": 5.0
+            },
             {
               "fecha": "2026-12-22",
               "hora": "08:09",
@@ -3809,24 +5485,57 @@
           ]
         },
         {
+          "taxon_id": 174,
+          "nombre_comun": "Lorna, cholo, roncacho, losna",
+          "nombre_comun_corto": "Lorna",
+          "nombre_cientifico": "Callaus deliciosa",
+          "precio_playa_kg": {
+            "promedio": 7.0,
+            "minimo": 7.0,
+            "maximo": 7.0,
+            "ultimo": 7.0
+          },
+          "precios_por_tamano": {
+            "MEDIANO": 7.0
+          },
+          "fecha_ultimo_registro": "2026-12-23",
+          "hora_ultimo_registro": "08:05",
+          "dias_antiguedad": 0,
+          "muestreos_ultimo_dia": 1,
+          "historico_reciente": [
+            {
+              "fecha": "2026-12-23",
+              "hora": "08:05",
+              "tamano": "MEDIANO",
+              "precio_kg": 7.0
+            }
+          ]
+        },
+        {
           "taxon_id": 196,
           "nombre_comun": "Pámpano, pampanito, cometrapo, palometa",
           "nombre_comun_corto": "Pámpano",
           "nombre_cientifico": "Trachinotus paitensis",
           "precio_playa_kg": {
-            "promedio": 18.0,
-            "minimo": 18.0,
-            "maximo": 18.0,
-            "ultimo": 18.0
+            "promedio": 12.0,
+            "minimo": 12.0,
+            "maximo": 12.0,
+            "ultimo": 12.0
           },
           "precios_por_tamano": {
-            "MEDIANO": 18.0
+            "MEDIANO": 12.0
           },
-          "fecha_ultimo_registro": "2026-12-22",
-          "hora_ultimo_registro": "08:10",
-          "dias_antiguedad": 1,
+          "fecha_ultimo_registro": "2026-12-23",
+          "hora_ultimo_registro": "08:04",
+          "dias_antiguedad": 0,
           "muestreos_ultimo_dia": 1,
           "historico_reciente": [
+            {
+              "fecha": "2026-12-23",
+              "hora": "08:04",
+              "tamano": "MEDIANO",
+              "precio_kg": 12.0
+            },
             {
               "fecha": "2026-12-22",
               "hora": "08:10",
@@ -3847,19 +5556,25 @@
           "nombre_comun_corto": "Sierra",
           "nombre_cientifico": "Scomberomorus sierra",
           "precio_playa_kg": {
-            "promedio": 8.0,
-            "minimo": 8.0,
-            "maximo": 8.0,
-            "ultimo": 8.0
+            "promedio": 7.0,
+            "minimo": 7.0,
+            "maximo": 7.0,
+            "ultimo": 7.0
           },
           "precios_por_tamano": {
-            "MEDIANO": 8.0
+            "GRANDE": 7.0
           },
-          "fecha_ultimo_registro": "2026-12-22",
-          "hora_ultimo_registro": "08:09",
-          "dias_antiguedad": 1,
+          "fecha_ultimo_registro": "2026-12-23",
+          "hora_ultimo_registro": "08:03",
+          "dias_antiguedad": 0,
           "muestreos_ultimo_dia": 1,
           "historico_reciente": [
+            {
+              "fecha": "2026-12-23",
+              "hora": "08:03",
+              "tamano": "GRANDE",
+              "precio_kg": 7.0
+            },
             {
               "fecha": "2026-12-22",
               "hora": "08:09",
@@ -3880,19 +5595,25 @@
           "nombre_comun_corto": "Tiburón martillo",
           "nombre_cientifico": "Sphyrna zygaena",
           "precio_playa_kg": {
-            "promedio": 9.0,
-            "minimo": 9.0,
-            "maximo": 9.0,
-            "ultimo": 9.0
+            "promedio": 8.0,
+            "minimo": 8.0,
+            "maximo": 8.0,
+            "ultimo": 8.0
           },
           "precios_por_tamano": {
-            "MEDIANO": 9.0
+            "MEDIANO": 8.0
           },
-          "fecha_ultimo_registro": "2026-12-22",
-          "hora_ultimo_registro": "08:09",
-          "dias_antiguedad": 1,
+          "fecha_ultimo_registro": "2026-12-23",
+          "hora_ultimo_registro": "08:03",
+          "dias_antiguedad": 0,
           "muestreos_ultimo_dia": 1,
           "historico_reciente": [
+            {
+              "fecha": "2026-12-23",
+              "hora": "08:03",
+              "tamano": "MEDIANO",
+              "precio_kg": 8.0
+            },
             {
               "fecha": "2026-12-22",
               "hora": "08:09",
@@ -3942,8 +5663,8 @@
       "region": "COSTA",
       "departamento": "LIMA",
       "tiene_datos_recientes": true,
-      "fecha_ultimo_muestreo": "2026-12-22",
-      "dias_antiguedad_min": 1,
+      "fecha_ultimo_muestreo": "2026-12-23",
+      "dias_antiguedad_min": 0,
       "total_especies_vigentes": 5,
       "especies": [
         {
@@ -3952,19 +5673,25 @@
           "nombre_comun_corto": "Bonito",
           "nombre_cientifico": "Sarda chiliensis",
           "precio_playa_kg": {
-            "promedio": 8.0,
-            "minimo": 8.0,
-            "maximo": 8.0,
-            "ultimo": 8.0
+            "promedio": 4.0,
+            "minimo": 4.0,
+            "maximo": 4.0,
+            "ultimo": 4.0
           },
           "precios_por_tamano": {
-            "STANDAR": 8.0
+            "STANDAR": 4.0
           },
-          "fecha_ultimo_registro": "2026-12-22",
-          "hora_ultimo_registro": "08:12",
-          "dias_antiguedad": 1,
+          "fecha_ultimo_registro": "2026-12-23",
+          "hora_ultimo_registro": "08:33",
+          "dias_antiguedad": 0,
           "muestreos_ultimo_dia": 1,
           "historico_reciente": [
+            {
+              "fecha": "2026-12-23",
+              "hora": "08:33",
+              "tamano": "STANDAR",
+              "precio_kg": 4.0
+            },
             {
               "fecha": "2026-12-22",
               "hora": "08:12",
@@ -3987,11 +5714,17 @@
           "precios_por_tamano": {
             "STANDAR": 12.0
           },
-          "fecha_ultimo_registro": "2026-12-22",
-          "hora_ultimo_registro": "08:12",
-          "dias_antiguedad": 1,
+          "fecha_ultimo_registro": "2026-12-23",
+          "hora_ultimo_registro": "08:33",
+          "dias_antiguedad": 0,
           "muestreos_ultimo_dia": 1,
           "historico_reciente": [
+            {
+              "fecha": "2026-12-23",
+              "hora": "08:33",
+              "tamano": "STANDAR",
+              "precio_kg": 12.0
+            },
             {
               "fecha": "2026-12-22",
               "hora": "08:12",
@@ -4012,19 +5745,25 @@
           "nombre_comun_corto": "Coco",
           "nombre_cientifico": "Paralonchurus peruanus",
           "precio_playa_kg": {
-            "promedio": 12.0,
-            "minimo": 12.0,
-            "maximo": 12.0,
-            "ultimo": 12.0
+            "promedio": 10.0,
+            "minimo": 10.0,
+            "maximo": 10.0,
+            "ultimo": 10.0
           },
           "precios_por_tamano": {
-            "STANDAR": 12.0
+            "STANDAR": 10.0
           },
-          "fecha_ultimo_registro": "2026-12-22",
-          "hora_ultimo_registro": "08:11",
-          "dias_antiguedad": 1,
+          "fecha_ultimo_registro": "2026-12-23",
+          "hora_ultimo_registro": "08:32",
+          "dias_antiguedad": 0,
           "muestreos_ultimo_dia": 1,
           "historico_reciente": [
+            {
+              "fecha": "2026-12-23",
+              "hora": "08:32",
+              "tamano": "STANDAR",
+              "precio_kg": 10.0
+            },
             {
               "fecha": "2026-12-22",
               "hora": "08:11",
@@ -4526,8 +6265,41 @@
       "tiene_datos_recientes": true,
       "fecha_ultimo_muestreo": "2026-12-22",
       "dias_antiguedad_min": 1,
-      "total_especies_vigentes": 1,
+      "total_especies_vigentes": 6,
       "especies": [
+        {
+          "taxon_id": 122,
+          "nombre_comun": "Bonito, chauchilla, cerrajon, mono, marrajo",
+          "nombre_comun_corto": "Bonito",
+          "nombre_cientifico": "Sarda chiliensis",
+          "precio_playa_kg": {
+            "promedio": 7.0,
+            "minimo": 7.0,
+            "maximo": 7.0,
+            "ultimo": 7.0
+          },
+          "precios_por_tamano": {
+            "STANDAR": 7.0
+          },
+          "fecha_ultimo_registro": "2026-12-22",
+          "hora_ultimo_registro": "08:30",
+          "dias_antiguedad": 1,
+          "muestreos_ultimo_dia": 1,
+          "historico_reciente": [
+            {
+              "fecha": "2026-12-22",
+              "hora": "08:30",
+              "tamano": "STANDAR",
+              "precio_kg": 7.0
+            },
+            {
+              "fecha": "2026-12-21",
+              "hora": "08:37",
+              "tamano": "STANDAR",
+              "precio_kg": 7.0
+            }
+          ]
+        },
         {
           "taxon_id": 159,
           "nombre_comun": "Perico, dorado",
@@ -4552,6 +6324,120 @@
               "hora": "07:52",
               "tamano": "STANDAR",
               "precio_kg": 20.0
+            }
+          ]
+        },
+        {
+          "taxon_id": 48,
+          "nombre_comun": "Pulpo",
+          "nombre_comun_corto": "Pulpo",
+          "nombre_cientifico": "Octopus mimus",
+          "precio_playa_kg": {
+            "promedio": 16.0,
+            "minimo": 16.0,
+            "maximo": 16.0,
+            "ultimo": 16.0
+          },
+          "precios_por_tamano": {
+            "STANDAR": 16.0
+          },
+          "fecha_ultimo_registro": "2026-12-22",
+          "hora_ultimo_registro": "08:30",
+          "dias_antiguedad": 1,
+          "muestreos_ultimo_dia": 1,
+          "historico_reciente": [
+            {
+              "fecha": "2026-12-22",
+              "hora": "08:30",
+              "tamano": "STANDAR",
+              "precio_kg": 16.0
+            },
+            {
+              "fecha": "2026-12-21",
+              "hora": "08:37",
+              "tamano": "STANDAR",
+              "precio_kg": 16.0
+            }
+          ]
+        },
+        {
+          "taxon_id": 5700,
+          "nombre_comun": "Botellita, melva",
+          "nombre_comun_corto": "Botellita",
+          "nombre_cientifico": "Auxis eudorax",
+          "precio_playa_kg": {
+            "promedio": 1.3,
+            "minimo": 1.3,
+            "maximo": 1.3,
+            "ultimo": 1.3
+          },
+          "precios_por_tamano": {
+            "STANDAR": 1.3
+          },
+          "fecha_ultimo_registro": "2026-12-21",
+          "hora_ultimo_registro": "08:37",
+          "dias_antiguedad": 2,
+          "muestreos_ultimo_dia": 1,
+          "historico_reciente": [
+            {
+              "fecha": "2026-12-21",
+              "hora": "08:37",
+              "tamano": "STANDAR",
+              "precio_kg": 1.3
+            }
+          ]
+        },
+        {
+          "taxon_id": 9,
+          "nombre_comun": "Ovas de volador, Cau cau",
+          "nombre_comun_corto": "Ovas de volador",
+          "nombre_cientifico": "Ovas de volador, Cau cau",
+          "precio_playa_kg": {
+            "promedio": 60.0,
+            "minimo": 60.0,
+            "maximo": 60.0,
+            "ultimo": 60.0
+          },
+          "precios_por_tamano": {
+            "STANDAR": 60.0
+          },
+          "fecha_ultimo_registro": "2026-12-21",
+          "hora_ultimo_registro": "08:37",
+          "dias_antiguedad": 2,
+          "muestreos_ultimo_dia": 1,
+          "historico_reciente": [
+            {
+              "fecha": "2026-12-21",
+              "hora": "08:37",
+              "tamano": "STANDAR",
+              "precio_kg": 60.0
+            }
+          ]
+        },
+        {
+          "taxon_id": 212,
+          "nombre_comun": "Pez volador, lisa voladora",
+          "nombre_comun_corto": "Pez volador",
+          "nombre_cientifico": "Cheilopogon heterurus",
+          "precio_playa_kg": {
+            "promedio": 5.0,
+            "minimo": 5.0,
+            "maximo": 5.0,
+            "ultimo": 5.0
+          },
+          "precios_por_tamano": {
+            "STANDAR": 5.0
+          },
+          "fecha_ultimo_registro": "2026-12-21",
+          "hora_ultimo_registro": "08:37",
+          "dias_antiguedad": 2,
+          "muestreos_ultimo_dia": 1,
+          "historico_reciente": [
+            {
+              "fecha": "2026-12-21",
+              "hora": "08:37",
+              "tamano": "STANDAR",
+              "precio_kg": 5.0
             }
           ]
         }
@@ -4626,17 +6512,6 @@
     {
       "lugar_id": 137,
       "puerto": "CAMANA",
-      "region": "COSTA",
-      "departamento": "AREQUIPA",
-      "tiene_datos_recientes": false,
-      "fecha_ultimo_muestreo": null,
-      "dias_antiguedad_min": null,
-      "total_especies_vigentes": 0,
-      "especies": []
-    },
-    {
-      "lugar_id": 46,
-      "puerto": "MATARANI",
       "region": "COSTA",
       "departamento": "AREQUIPA",
       "tiene_datos_recientes": false,
