@@ -4,8 +4,8 @@
   "actualizado_peru": "Actualizado hasta hoy 24",
   "ultima_fecha_datos": "24/12/2026",
   "ultima_hora_datos": "08:09",
-  "ultima_revision_sistema": "24/12/2026 11:01",
-  "actualizado_iso": "2026-12-24T11:01:26-05:00",
+  "ultima_revision_sistema": "24/12/2026 11:30",
+  "actualizado_iso": "2026-12-24T11:30:30-05:00",
   "ventana_dias": 3,
   "total_puertos": 65,
   "puertos_con_datos": 20,
@@ -2317,9 +2317,9 @@
       "departamento": "LIMA",
       "region": "COSTA",
       "ultima_fecha_muestreo": "23/12/2026",
-      "ultima_hora_muestreo": "16:00",
+      "ultima_hora_muestreo": "20:00",
       "estado_puerto": "Actualizado hasta ayer 23",
-      "estado_puerto_con_hora": "Actualizado hasta ayer 23 (16:00)",
+      "estado_puerto_con_hora": "Actualizado hasta ayer 23 (20:00)",
       "precios": [
         {
           "especie_mostrar": "Perico",
@@ -2327,11 +2327,11 @@
           "nombre_cientifico": "Coryphaena hippurus",
           "sinonimos_busqueda": "Perico, dorado",
           "talla": "STANDAR",
-          "precio": 19.8,
-          "precio_mostrar": "S/ 19.80",
-          "hora": "16:00",
+          "precio": 20.0,
+          "precio_mostrar": "S/ 20.00",
+          "hora": "20:00",
           "fecha": "23/12/2026",
-          "hora_mostrar": "Ayer 16:00"
+          "hora_mostrar": "Ayer 20:00"
         },
         {
           "especie_mostrar": "Pota",
@@ -2341,6 +2341,18 @@
           "talla": "STANDAR",
           "precio": 3.8,
           "precio_mostrar": "S/ 3.80",
+          "hora": "20:00",
+          "fecha": "23/12/2026",
+          "hora_mostrar": "Ayer 20:00"
+        },
+        {
+          "especie_mostrar": "Tiburón azul (Mediano)",
+          "especie_corta": "Tiburón azul",
+          "nombre_cientifico": "Prionace glauca",
+          "sinonimos_busqueda": "Tiburón azul, chiri, tiburón, tintorera",
+          "talla": "MEDIANO",
+          "precio": 4.3,
+          "precio_mostrar": "S/ 4.30",
           "hora": "16:00",
           "fecha": "23/12/2026",
           "hora_mostrar": "Ayer 16:00"
@@ -2356,18 +2368,6 @@
           "hora": "20:00",
           "fecha": "22/12/2026",
           "hora_mostrar": "22/12 20:00"
-        },
-        {
-          "especie_mostrar": "Tiburón azul (Mediano)",
-          "especie_corta": "Tiburón azul",
-          "nombre_cientifico": "Prionace glauca",
-          "sinonimos_busqueda": "Tiburón azul, chiri, tiburón, tintorera",
-          "talla": "MEDIANO",
-          "precio": 4.0,
-          "precio_mostrar": "S/ 4.00",
-          "hora": "16:00",
-          "fecha": "22/12/2026",
-          "hora_mostrar": "22/12 16:00"
         }
       ]
     },
