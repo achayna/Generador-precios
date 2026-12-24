@@ -1,11 +1,11 @@
 {
   "estado_actualizacion": "Actualizado hasta hoy 24",
-  "estado_actualizacion_con_hora": "Actualizado hasta hoy 24 (10:00)",
+  "estado_actualizacion_con_hora": "Actualizado hasta hoy 24 (17:13)",
   "actualizado_peru": "Actualizado hasta hoy 24",
   "ultima_fecha_datos": "24/12/2026",
-  "ultima_hora_datos": "10:00",
-  "ultima_revision_sistema": "24/12/2026 14:38",
-  "actualizado_iso": "2026-12-24T14:38:21-05:00",
+  "ultima_hora_datos": "17:13",
+  "ultima_revision_sistema": "24/12/2026 18:40",
+  "actualizado_iso": "2026-12-24T18:40:02-05:00",
   "ventana_dias": 3,
   "total_puertos": 65,
   "puertos_con_datos": 25,
@@ -1556,9 +1556,9 @@
       "departamento": "LIMA",
       "region": "COSTA",
       "ultima_fecha_muestreo": "24/12/2026",
-      "ultima_hora_muestreo": "07:49",
+      "ultima_hora_muestreo": "17:13",
       "estado_puerto": "Actualizado hasta hoy 24",
-      "estado_puerto_con_hora": "Actualizado hasta hoy 24 (07:49)",
+      "estado_puerto_con_hora": "Actualizado hasta hoy 24 (17:13)",
       "precios": [
         {
           "especie_mostrar": "Bonito (Grande)",
@@ -1585,6 +1585,18 @@
           "hora_mostrar": "Hoy 07:49"
         },
         {
+          "especie_mostrar": "Pulpo (Grande)",
+          "especie_corta": "Pulpo",
+          "nombre_cientifico": "Octopus mimus",
+          "sinonimos_busqueda": "Pulpo",
+          "talla": "GRANDE",
+          "precio": 15.0,
+          "precio_mostrar": "S/ 15.00",
+          "hora": "17:13",
+          "fecha": "24/12/2026",
+          "hora_mostrar": "Hoy 17:13"
+        },
+        {
           "especie_mostrar": "Tiburón martillo (Pequeño)",
           "especie_corta": "Tiburón martillo",
           "nombre_cientifico": "Sphyrna zygaena",
@@ -1595,18 +1607,6 @@
           "hora": "07:48",
           "fecha": "24/12/2026",
           "hora_mostrar": "Hoy 07:48"
-        },
-        {
-          "especie_mostrar": "Pulpo (Grande)",
-          "especie_corta": "Pulpo",
-          "nombre_cientifico": "Octopus mimus",
-          "sinonimos_busqueda": "Pulpo",
-          "talla": "GRANDE",
-          "precio": 15.0,
-          "precio_mostrar": "S/ 15.00",
-          "hora": "17:35",
-          "fecha": "23/12/2026",
-          "hora_mostrar": "Ayer 17:35"
         },
         {
           "especie_mostrar": "Sierra (Grande)",
