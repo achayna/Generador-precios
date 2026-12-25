@@ -1,15 +1,15 @@
 {
-  "estado_actualizacion": "Actualizado hasta hoy 24",
-  "estado_actualizacion_con_hora": "Actualizado hasta hoy 24 (17:13)",
-  "actualizado_peru": "Actualizado hasta hoy 24",
+  "estado_actualizacion": "Actualizado hasta ayer 24",
+  "estado_actualizacion_con_hora": "Actualizado hasta ayer 24 (17:13)",
+  "actualizado_peru": "Actualizado hasta ayer 24",
   "ultima_fecha_datos": "24/12/2026",
   "ultima_hora_datos": "17:13",
-  "ultima_revision_sistema": "24/12/2026 21:51",
-  "actualizado_iso": "2026-12-24T21:51:57-05:00",
+  "ultima_revision_sistema": "25/12/2026 07:03",
+  "actualizado_iso": "2026-12-25T07:03:57-05:00",
   "ventana_dias": 3,
   "total_puertos": 65,
-  "puertos_con_datos": 25,
-  "total_filas_precios": 218,
+  "puertos_con_datos": 20,
+  "total_filas_precios": 145,
   "puertos": {
     "ACAPULCO": {
       "nombre_puerto": "ACAPULCO",
@@ -27,8 +27,8 @@
       "region": "COSTA",
       "ultima_fecha_muestreo": "23/12/2026",
       "ultima_hora_muestreo": "16:00",
-      "estado_puerto": "Actualizado hasta ayer 23",
-      "estado_puerto_con_hora": "Actualizado hasta ayer 23 (16:00)",
+      "estado_puerto": "Actualizado hasta el 23/12",
+      "estado_puerto_con_hora": "Actualizado hasta el 23/12 (16:00)",
       "precios": [
         {
           "especie_mostrar": "Bonito (Grande)",
@@ -40,7 +40,7 @@
           "precio_mostrar": "S/ 8.00",
           "hora": "08:00",
           "fecha": "23/12/2026",
-          "hora_mostrar": "Ayer 08:00"
+          "hora_mostrar": "23/12 08:00"
         },
         {
           "especie_mostrar": "Bonito (Mediano)",
@@ -52,7 +52,7 @@
           "precio_mostrar": "S/ 6.00",
           "hora": "08:00",
           "fecha": "23/12/2026",
-          "hora_mostrar": "Ayer 08:00"
+          "hora_mostrar": "23/12 08:00"
         },
         {
           "especie_mostrar": "Cachema (Mediano)",
@@ -64,7 +64,7 @@
           "precio_mostrar": "S/ 15.00",
           "hora": "08:00",
           "fecha": "23/12/2026",
-          "hora_mostrar": "Ayer 08:00"
+          "hora_mostrar": "23/12 08:00"
         },
         {
           "especie_mostrar": "Chita (Mediano)",
@@ -76,7 +76,7 @@
           "precio_mostrar": "S/ 35.00",
           "hora": "08:00",
           "fecha": "23/12/2026",
-          "hora_mostrar": "Ayer 08:00"
+          "hora_mostrar": "23/12 08:00"
         },
         {
           "especie_mostrar": "Lisa (Mediano)",
@@ -88,7 +88,7 @@
           "precio_mostrar": "S/ 6.00",
           "hora": "08:00",
           "fecha": "23/12/2026",
-          "hora_mostrar": "Ayer 08:00"
+          "hora_mostrar": "23/12 08:00"
         },
         {
           "especie_mostrar": "Lorna (Grande)",
@@ -100,7 +100,7 @@
           "precio_mostrar": "S/ 15.00",
           "hora": "08:00",
           "fecha": "23/12/2026",
-          "hora_mostrar": "Ayer 08:00"
+          "hora_mostrar": "23/12 08:00"
         },
         {
           "especie_mostrar": "Pámpano (Pequeño)",
@@ -112,7 +112,7 @@
           "precio_mostrar": "S/ 15.00",
           "hora": "08:00",
           "fecha": "23/12/2026",
-          "hora_mostrar": "Ayer 08:00"
+          "hora_mostrar": "23/12 08:00"
         },
         {
           "especie_mostrar": "Pota",
@@ -124,7 +124,7 @@
           "precio_mostrar": "S/ 3.70",
           "hora": "16:00",
           "fecha": "23/12/2026",
-          "hora_mostrar": "Ayer 16:00"
+          "hora_mostrar": "23/12 16:00"
         },
         {
           "especie_mostrar": "Pulpo (Grande)",
@@ -136,7 +136,7 @@
           "precio_mostrar": "S/ 17.00",
           "hora": "16:00",
           "fecha": "23/12/2026",
-          "hora_mostrar": "Ayer 16:00"
+          "hora_mostrar": "23/12 16:00"
         },
         {
           "especie_mostrar": "Sierra (Pequeño)",
@@ -148,7 +148,7 @@
           "precio_mostrar": "S/ 10.00",
           "hora": "08:00",
           "fecha": "23/12/2026",
-          "hora_mostrar": "Ayer 08:00"
+          "hora_mostrar": "23/12 08:00"
         },
         {
           "especie_mostrar": "Tiburón martillo (Pequeño)",
@@ -160,7 +160,7 @@
           "precio_mostrar": "S/ 10.00",
           "hora": "08:00",
           "fecha": "23/12/2026",
-          "hora_mostrar": "Ayer 08:00"
+          "hora_mostrar": "23/12 08:00"
         },
         {
           "especie_mostrar": "Trambollo (Mediano)",
@@ -172,7 +172,7 @@
           "precio_mostrar": "S/ 30.00",
           "hora": "16:00",
           "fecha": "23/12/2026",
-          "hora_mostrar": "Ayer 16:00"
+          "hora_mostrar": "23/12 16:00"
         },
         {
           "especie_mostrar": "Trambollo (Pequeño)",
@@ -184,127 +184,7 @@
           "precio_mostrar": "S/ 20.00",
           "hora": "16:00",
           "fecha": "23/12/2026",
-          "hora_mostrar": "Ayer 16:00"
-        },
-        {
-          "especie_mostrar": "Botellita",
-          "especie_corta": "Botellita",
-          "nombre_cientifico": "Auxis eudorax",
-          "sinonimos_busqueda": "Botellita, melva",
-          "talla": "STANDAR",
-          "precio": 2.0,
-          "precio_mostrar": "S/ 2.00",
-          "hora": "17:15",
-          "fecha": "22/12/2026",
-          "hora_mostrar": "22/12 17:15"
-        },
-        {
-          "especie_mostrar": "Cabrilla",
-          "especie_corta": "Cabrilla",
-          "nombre_cientifico": "Paralabrax humeralis",
-          "sinonimos_busqueda": "Cabrilla, cagálo, bagalo, cabrilla comun",
-          "talla": "STANDAR",
-          "precio": 30.0,
-          "precio_mostrar": "S/ 30.00",
-          "hora": "17:15",
-          "fecha": "22/12/2026",
-          "hora_mostrar": "22/12 17:15"
-        },
-        {
-          "especie_mostrar": "Caracol",
-          "especie_corta": "Caracol",
-          "nombre_cientifico": "Thaisella chocolata",
-          "sinonimos_busqueda": "Caracol, caracol negro, caracol común, caracol plomo",
-          "talla": "STANDAR",
-          "precio": 8.0,
-          "precio_mostrar": "S/ 8.00",
-          "hora": "16:00",
-          "fecha": "22/12/2026",
-          "hora_mostrar": "22/12 16:00"
-        },
-        {
-          "especie_mostrar": "Chiri (Pequeño)",
-          "especie_corta": "Chiri",
-          "nombre_cientifico": "Peprilus medius",
-          "sinonimos_busqueda": "Chiri, palometa, cometrapo, pampano, pampanito",
-          "talla": "PEQUEÑO",
-          "precio": 3.0,
-          "precio_mostrar": "S/ 3.00",
-          "hora": "17:15",
-          "fecha": "22/12/2026",
-          "hora_mostrar": "22/12 17:15"
-        },
-        {
-          "especie_mostrar": "Jurel (Pequeño)",
-          "especie_corta": "Jurel",
-          "nombre_cientifico": "Trachurus murphyi",
-          "sinonimos_busqueda": "Jurel, furel, cairel, jurel del Pacífico Sur, jurelillo",
-          "talla": "PEQUEÑO",
-          "precio": 4.0,
-          "precio_mostrar": "S/ 4.00",
-          "hora": "17:15",
-          "fecha": "22/12/2026",
-          "hora_mostrar": "22/12 17:15"
-        },
-        {
-          "especie_mostrar": "Lisa",
-          "especie_corta": "Lisa",
-          "nombre_cientifico": "Rhytiodus microlepis",
-          "sinonimos_busqueda": "lisa",
-          "talla": "STANDAR",
-          "precio": 7.0,
-          "precio_mostrar": "S/ 7.00",
-          "hora": "17:15",
-          "fecha": "22/12/2026",
-          "hora_mostrar": "22/12 17:15"
-        },
-        {
-          "especie_mostrar": "Machete",
-          "especie_corta": "Machete",
-          "nombre_cientifico": "Ethmidium maculatum",
-          "sinonimos_busqueda": "Machete, machetillo, machuelo",
-          "talla": "STANDAR",
-          "precio": 2.5,
-          "precio_mostrar": "S/ 2.50",
-          "hora": "08:00",
-          "fecha": "22/12/2026",
-          "hora_mostrar": "22/12 08:00"
-        },
-        {
-          "especie_mostrar": "Perico",
-          "especie_corta": "Perico",
-          "nombre_cientifico": "Coryphaena hippurus",
-          "sinonimos_busqueda": "Perico, dorado",
-          "talla": "STANDAR",
-          "precio": 19.0,
-          "precio_mostrar": "S/ 19.00",
-          "hora": "17:15",
-          "fecha": "22/12/2026",
-          "hora_mostrar": "22/12 17:15"
-        },
-        {
-          "especie_mostrar": "Perico (Grande)",
-          "especie_corta": "Perico",
-          "nombre_cientifico": "Coryphaena hippurus",
-          "sinonimos_busqueda": "Perico, dorado",
-          "talla": "GRANDE",
-          "precio": 19.0,
-          "precio_mostrar": "S/ 19.00",
-          "hora": "08:00",
-          "fecha": "22/12/2026",
-          "hora_mostrar": "22/12 08:00"
-        },
-        {
-          "especie_mostrar": "Tiburón azul",
-          "especie_corta": "Tiburón azul",
-          "nombre_cientifico": "Prionace glauca",
-          "sinonimos_busqueda": "Tiburón azul, chiri, tiburón, tintorera",
-          "talla": "STANDAR",
-          "precio": 5.0,
-          "precio_mostrar": "S/ 5.00",
-          "hora": "08:00",
-          "fecha": "22/12/2026",
-          "hora_mostrar": "22/12 08:00"
+          "hora_mostrar": "23/12 16:00"
         }
       ]
     },
@@ -312,24 +192,11 @@
       "nombre_puerto": "ATICO",
       "departamento": "AREQUIPA",
       "region": "COSTA",
-      "ultima_fecha_muestreo": "22/12/2026",
-      "ultima_hora_muestreo": "08:23",
-      "estado_puerto": "Actualizado hasta el 22/12",
-      "estado_puerto_con_hora": "Actualizado hasta el 22/12 (08:23)",
-      "precios": [
-        {
-          "especie_mostrar": "Bonito",
-          "especie_corta": "Bonito",
-          "nombre_cientifico": "Sarda chiliensis",
-          "sinonimos_busqueda": "Bonito, chauchilla, cerrajon, mono, marrajo",
-          "talla": "STANDAR",
-          "precio": 6.5,
-          "precio_mostrar": "S/ 6.50",
-          "hora": "08:23",
-          "fecha": "22/12/2026",
-          "hora_mostrar": "22/12 08:23"
-        }
-      ]
+      "ultima_fecha_muestreo": null,
+      "ultima_hora_muestreo": null,
+      "estado_puerto": "Sin reportes recientes",
+      "estado_puerto_con_hora": "Sin reportes recientes",
+      "precios": []
     },
     "CABO BLANCO": {
       "nombre_puerto": "CABO BLANCO",
@@ -347,8 +214,8 @@
       "region": "COSTA",
       "ultima_fecha_muestreo": "23/12/2026",
       "ultima_hora_muestreo": "16:00",
-      "estado_puerto": "Actualizado hasta ayer 23",
-      "estado_puerto_con_hora": "Actualizado hasta ayer 23 (16:00)",
+      "estado_puerto": "Actualizado hasta el 23/12",
+      "estado_puerto_con_hora": "Actualizado hasta el 23/12 (16:00)",
       "precios": [
         {
           "especie_mostrar": "Bonito",
@@ -360,7 +227,7 @@
           "precio_mostrar": "S/ 7.00",
           "hora": "08:00",
           "fecha": "23/12/2026",
-          "hora_mostrar": "Ayer 08:00"
+          "hora_mostrar": "23/12 08:00"
         },
         {
           "especie_mostrar": "Burro",
@@ -372,7 +239,7 @@
           "precio_mostrar": "S/ 15.00",
           "hora": "16:00",
           "fecha": "23/12/2026",
-          "hora_mostrar": "Ayer 16:00"
+          "hora_mostrar": "23/12 16:00"
         },
         {
           "especie_mostrar": "Cachema (Grande)",
@@ -384,7 +251,7 @@
           "precio_mostrar": "S/ 16.00",
           "hora": "08:00",
           "fecha": "23/12/2026",
-          "hora_mostrar": "Ayer 08:00"
+          "hora_mostrar": "23/12 08:00"
         },
         {
           "especie_mostrar": "Caracol",
@@ -396,7 +263,7 @@
           "precio_mostrar": "S/ 3.00",
           "hora": "16:00",
           "fecha": "23/12/2026",
-          "hora_mostrar": "Ayer 16:00"
+          "hora_mostrar": "23/12 16:00"
         },
         {
           "especie_mostrar": "Chiri (Mediano)",
@@ -408,7 +275,7 @@
           "precio_mostrar": "S/ 5.00",
           "hora": "16:00",
           "fecha": "23/12/2026",
-          "hora_mostrar": "Ayer 16:00"
+          "hora_mostrar": "23/12 16:00"
         },
         {
           "especie_mostrar": "Chiri (Pequeño)",
@@ -420,7 +287,7 @@
           "precio_mostrar": "S/ 3.00",
           "hora": "16:00",
           "fecha": "23/12/2026",
-          "hora_mostrar": "Ayer 16:00"
+          "hora_mostrar": "23/12 16:00"
         },
         {
           "especie_mostrar": "Chita",
@@ -432,7 +299,7 @@
           "precio_mostrar": "S/ 20.00",
           "hora": "16:00",
           "fecha": "23/12/2026",
-          "hora_mostrar": "Ayer 16:00"
+          "hora_mostrar": "23/12 16:00"
         },
         {
           "especie_mostrar": "Coco (Mediano)",
@@ -444,7 +311,7 @@
           "precio_mostrar": "S/ 12.00",
           "hora": "08:00",
           "fecha": "23/12/2026",
-          "hora_mostrar": "Ayer 08:00"
+          "hora_mostrar": "23/12 08:00"
         },
         {
           "especie_mostrar": "Lisa",
@@ -456,7 +323,7 @@
           "precio_mostrar": "S/ 4.50",
           "hora": "16:00",
           "fecha": "23/12/2026",
-          "hora_mostrar": "Ayer 16:00"
+          "hora_mostrar": "23/12 16:00"
         },
         {
           "especie_mostrar": "Lorna",
@@ -468,7 +335,7 @@
           "precio_mostrar": "S/ 6.00",
           "hora": "08:00",
           "fecha": "23/12/2026",
-          "hora_mostrar": "Ayer 08:00"
+          "hora_mostrar": "23/12 08:00"
         },
         {
           "especie_mostrar": "Machete de hebra",
@@ -480,7 +347,7 @@
           "precio_mostrar": "S/ 1.50",
           "hora": "16:00",
           "fecha": "23/12/2026",
-          "hora_mostrar": "Ayer 16:00"
+          "hora_mostrar": "23/12 16:00"
         },
         {
           "especie_mostrar": "Pámpano (Mediano)",
@@ -492,7 +359,7 @@
           "precio_mostrar": "S/ 14.00",
           "hora": "08:00",
           "fecha": "23/12/2026",
-          "hora_mostrar": "Ayer 08:00"
+          "hora_mostrar": "23/12 08:00"
         },
         {
           "especie_mostrar": "Pámpano (Pequeño)",
@@ -504,7 +371,7 @@
           "precio_mostrar": "S/ 4.00",
           "hora": "16:00",
           "fecha": "23/12/2026",
-          "hora_mostrar": "Ayer 16:00"
+          "hora_mostrar": "23/12 16:00"
         },
         {
           "especie_mostrar": "Pulpo (Grande)",
@@ -516,7 +383,7 @@
           "precio_mostrar": "S/ 15.00",
           "hora": "16:00",
           "fecha": "23/12/2026",
-          "hora_mostrar": "Ayer 16:00"
+          "hora_mostrar": "23/12 16:00"
         },
         {
           "especie_mostrar": "Pulpo (Pequeño)",
@@ -528,7 +395,7 @@
           "precio_mostrar": "S/ 5.00",
           "hora": "16:00",
           "fecha": "23/12/2026",
-          "hora_mostrar": "Ayer 16:00"
+          "hora_mostrar": "23/12 16:00"
         },
         {
           "especie_mostrar": "Sierra",
@@ -540,7 +407,7 @@
           "precio_mostrar": "S/ 10.00",
           "hora": "08:00",
           "fecha": "23/12/2026",
-          "hora_mostrar": "Ayer 08:00"
+          "hora_mostrar": "23/12 08:00"
         },
         {
           "especie_mostrar": "Tiburón martillo (Pequeño)",
@@ -552,7 +419,7 @@
           "precio_mostrar": "S/ 7.00",
           "hora": "08:00",
           "fecha": "23/12/2026",
-          "hora_mostrar": "Ayer 08:00"
+          "hora_mostrar": "23/12 08:00"
         },
         {
           "especie_mostrar": "Trambollo (Grande)",
@@ -564,7 +431,7 @@
           "precio_mostrar": "S/ 20.00",
           "hora": "16:00",
           "fecha": "23/12/2026",
-          "hora_mostrar": "Ayer 16:00"
+          "hora_mostrar": "23/12 16:00"
         },
         {
           "especie_mostrar": "Trambollo (Pequeño)",
@@ -576,43 +443,7 @@
           "precio_mostrar": "S/ 8.00",
           "hora": "16:00",
           "fecha": "23/12/2026",
-          "hora_mostrar": "Ayer 16:00"
-        },
-        {
-          "especie_mostrar": "Machete",
-          "especie_corta": "Machete",
-          "nombre_cientifico": "Ethmidium maculatum",
-          "sinonimos_busqueda": "Machete, machetillo, machuelo",
-          "talla": "STANDAR",
-          "precio": 3.0,
-          "precio_mostrar": "S/ 3.00",
-          "hora": "08:00",
-          "fecha": "22/12/2026",
-          "hora_mostrar": "22/12 08:00"
-        },
-        {
-          "especie_mostrar": "Raya águila peruana (Mediano)",
-          "especie_corta": "Raya águila peruana",
-          "nombre_cientifico": "Myliobatis peruviana",
-          "sinonimos_busqueda": "Raya águila peruana, raya águila, raya, raya de punta",
-          "talla": "MEDIANO",
-          "precio": 3.0,
-          "precio_mostrar": "S/ 3.00",
-          "hora": "16:00",
-          "fecha": "22/12/2026",
-          "hora_mostrar": "22/12 16:00"
-        },
-        {
-          "especie_mostrar": "Tollo manchado (Mediano)",
-          "especie_corta": "Tollo manchado",
-          "nombre_cientifico": "Triakis maculata",
-          "sinonimos_busqueda": "Tollo manchado, tollo rara",
-          "talla": "MEDIANO",
-          "precio": 8.0,
-          "precio_mostrar": "S/ 8.00",
-          "hora": "16:00",
-          "fecha": "22/12/2026",
-          "hora_mostrar": "22/12 16:00"
+          "hora_mostrar": "23/12 16:00"
         }
       ]
     },
@@ -662,8 +493,8 @@
       "region": "COSTA",
       "ultima_fecha_muestreo": "24/12/2026",
       "ultima_hora_muestreo": "07:29",
-      "estado_puerto": "Actualizado hasta hoy 24",
-      "estado_puerto_con_hora": "Actualizado hasta hoy 24 (07:29)",
+      "estado_puerto": "Actualizado hasta ayer 24",
+      "estado_puerto_con_hora": "Actualizado hasta ayer 24 (07:29)",
       "precios": [
         {
           "especie_mostrar": "Cangrejo violáceo",
@@ -675,7 +506,7 @@
           "precio_mostrar": "S/ 20.00",
           "hora": "07:29",
           "fecha": "24/12/2026",
-          "hora_mostrar": "Hoy 07:29"
+          "hora_mostrar": "Ayer 07:29"
         }
       ]
     },
@@ -685,8 +516,8 @@
       "region": "COSTA",
       "ultima_fecha_muestreo": "24/12/2026",
       "ultima_hora_muestreo": "08:09",
-      "estado_puerto": "Actualizado hasta hoy 24",
-      "estado_puerto_con_hora": "Actualizado hasta hoy 24 (08:09)",
+      "estado_puerto": "Actualizado hasta ayer 24",
+      "estado_puerto_con_hora": "Actualizado hasta ayer 24 (08:09)",
       "precios": [
         {
           "especie_mostrar": "Bonito",
@@ -698,7 +529,7 @@
           "precio_mostrar": "S/ 8.00",
           "hora": "08:09",
           "fecha": "24/12/2026",
-          "hora_mostrar": "Hoy 08:09"
+          "hora_mostrar": "Ayer 08:09"
         },
         {
           "especie_mostrar": "Cabinza",
@@ -710,7 +541,7 @@
           "precio_mostrar": "S/ 6.00",
           "hora": "08:09",
           "fecha": "24/12/2026",
-          "hora_mostrar": "Hoy 08:09"
+          "hora_mostrar": "Ayer 08:09"
         },
         {
           "especie_mostrar": "Jerguilla",
@@ -722,7 +553,7 @@
           "precio_mostrar": "S/ 6.00",
           "hora": "08:09",
           "fecha": "24/12/2026",
-          "hora_mostrar": "Hoy 08:09"
+          "hora_mostrar": "Ayer 08:09"
         },
         {
           "especie_mostrar": "Lenguado común",
@@ -734,7 +565,7 @@
           "precio_mostrar": "S/ 30.00",
           "hora": "08:09",
           "fecha": "24/12/2026",
-          "hora_mostrar": "Hoy 08:09"
+          "hora_mostrar": "Ayer 08:09"
         },
         {
           "especie_mostrar": "Angelote",
@@ -746,7 +577,7 @@
           "precio_mostrar": "S/ 2.50",
           "hora": "08:59",
           "fecha": "23/12/2026",
-          "hora_mostrar": "Ayer 08:59"
+          "hora_mostrar": "23/12 08:59"
         },
         {
           "especie_mostrar": "Corvina",
@@ -758,7 +589,7 @@
           "precio_mostrar": "S/ 25.00",
           "hora": "12:16",
           "fecha": "23/12/2026",
-          "hora_mostrar": "Ayer 12:16"
+          "hora_mostrar": "23/12 12:16"
         },
         {
           "especie_mostrar": "Guitarra común",
@@ -770,7 +601,7 @@
           "precio_mostrar": "S/ 2.50",
           "hora": "12:16",
           "fecha": "23/12/2026",
-          "hora_mostrar": "Ayer 12:16"
+          "hora_mostrar": "23/12 12:16"
         },
         {
           "especie_mostrar": "Manta diablo",
@@ -782,7 +613,7 @@
           "precio_mostrar": "S/ 3.00",
           "hora": "12:16",
           "fecha": "23/12/2026",
-          "hora_mostrar": "Ayer 12:16"
+          "hora_mostrar": "23/12 12:16"
         },
         {
           "especie_mostrar": "Raya águila chilena",
@@ -794,7 +625,7 @@
           "precio_mostrar": "S/ 2.50",
           "hora": "12:16",
           "fecha": "23/12/2026",
-          "hora_mostrar": "Ayer 12:16"
+          "hora_mostrar": "23/12 12:16"
         },
         {
           "especie_mostrar": "Tollo común",
@@ -806,43 +637,7 @@
           "precio_mostrar": "S/ 7.00",
           "hora": "08:59",
           "fecha": "23/12/2026",
-          "hora_mostrar": "Ayer 08:59"
-        },
-        {
-          "especie_mostrar": "Cabrilla",
-          "especie_corta": "Cabrilla",
-          "nombre_cientifico": "Paralabrax humeralis",
-          "sinonimos_busqueda": "Cabrilla, cagálo, bagalo, cabrilla comun",
-          "talla": "STANDAR",
-          "precio": 20.0,
-          "precio_mostrar": "S/ 20.00",
-          "hora": "12:39",
-          "fecha": "22/12/2026",
-          "hora_mostrar": "22/12 12:39"
-        },
-        {
-          "especie_mostrar": "Lapa",
-          "especie_corta": "Lapa",
-          "nombre_cientifico": "Fissurella sp.",
-          "sinonimos_busqueda": "Lapa",
-          "talla": "STANDAR",
-          "precio": 45.0,
-          "precio_mostrar": "S/ 45.00",
-          "hora": "16:53",
-          "fecha": "22/12/2026",
-          "hora_mostrar": "22/12 16:53"
-        },
-        {
-          "especie_mostrar": "Pulpo",
-          "especie_corta": "Pulpo",
-          "nombre_cientifico": "Octopus mimus",
-          "sinonimos_busqueda": "Pulpo",
-          "talla": "STANDAR",
-          "precio": 13.0,
-          "precio_mostrar": "S/ 13.00",
-          "hora": "16:53",
-          "fecha": "22/12/2026",
-          "hora_mostrar": "22/12 16:53"
+          "hora_mostrar": "23/12 08:59"
         }
       ]
     },
@@ -852,8 +647,8 @@
       "region": "COSTA",
       "ultima_fecha_muestreo": "24/12/2026",
       "ultima_hora_muestreo": "07:47",
-      "estado_puerto": "Actualizado hasta hoy 24",
-      "estado_puerto_con_hora": "Actualizado hasta hoy 24 (07:47)",
+      "estado_puerto": "Actualizado hasta ayer 24",
+      "estado_puerto_con_hora": "Actualizado hasta ayer 24 (07:47)",
       "precios": [
         {
           "especie_mostrar": "Bonito (Mediano)",
@@ -865,7 +660,7 @@
           "precio_mostrar": "S/ 10.00",
           "hora": "07:30",
           "fecha": "24/12/2026",
-          "hora_mostrar": "Hoy 07:30"
+          "hora_mostrar": "Ayer 07:30"
         },
         {
           "especie_mostrar": "Coco (Pequeño)",
@@ -877,7 +672,7 @@
           "precio_mostrar": "S/ 9.00",
           "hora": "07:47",
           "fecha": "24/12/2026",
-          "hora_mostrar": "Hoy 07:47"
+          "hora_mostrar": "Ayer 07:47"
         },
         {
           "especie_mostrar": "Pámpano (Mediano)",
@@ -889,7 +684,7 @@
           "precio_mostrar": "S/ 16.00",
           "hora": "07:47",
           "fecha": "24/12/2026",
-          "hora_mostrar": "Hoy 07:47"
+          "hora_mostrar": "Ayer 07:47"
         },
         {
           "especie_mostrar": "Cangrejo violáceo (Pequeño)",
@@ -901,7 +696,7 @@
           "precio_mostrar": "S/ 10.00",
           "hora": "08:02",
           "fecha": "23/12/2026",
-          "hora_mostrar": "Ayer 08:02"
+          "hora_mostrar": "23/12 08:02"
         },
         {
           "especie_mostrar": "Lisa (Mediano)",
@@ -913,7 +708,7 @@
           "precio_mostrar": "S/ 7.00",
           "hora": "08:01",
           "fecha": "23/12/2026",
-          "hora_mostrar": "Ayer 08:01"
+          "hora_mostrar": "23/12 08:01"
         },
         {
           "especie_mostrar": "Sierra (Mediano)",
@@ -925,19 +720,7 @@
           "precio_mostrar": "S/ 12.00",
           "hora": "08:01",
           "fecha": "23/12/2026",
-          "hora_mostrar": "Ayer 08:01"
-        },
-        {
-          "especie_mostrar": "Raya águila chilena (Mediano)",
-          "especie_corta": "Raya águila chilena",
-          "nombre_cientifico": "Myliobatis chilensis",
-          "sinonimos_busqueda": "Raya águila chilena, raya águila, peje águila",
-          "talla": "MEDIANO",
-          "precio": 3.5,
-          "precio_mostrar": "S/ 3.50",
-          "hora": "08:05",
-          "fecha": "22/12/2026",
-          "hora_mostrar": "22/12 08:05"
+          "hora_mostrar": "23/12 08:01"
         }
       ]
     },
@@ -957,8 +740,8 @@
       "region": "COSTA",
       "ultima_fecha_muestreo": "24/12/2026",
       "ultima_hora_muestreo": "10:00",
-      "estado_puerto": "Actualizado hasta hoy 24",
-      "estado_puerto_con_hora": "Actualizado hasta hoy 24 (10:00)",
+      "estado_puerto": "Actualizado hasta ayer 24",
+      "estado_puerto_con_hora": "Actualizado hasta ayer 24 (10:00)",
       "precios": [
         {
           "especie_mostrar": "Cachema",
@@ -970,7 +753,7 @@
           "precio_mostrar": "S/ 15.00",
           "hora": "08:00",
           "fecha": "24/12/2026",
-          "hora_mostrar": "Hoy 08:00"
+          "hora_mostrar": "Ayer 08:00"
         },
         {
           "especie_mostrar": "Cachema (Pequeño)",
@@ -982,7 +765,7 @@
           "precio_mostrar": "S/ 12.00",
           "hora": "08:00",
           "fecha": "24/12/2026",
-          "hora_mostrar": "Hoy 08:00"
+          "hora_mostrar": "Ayer 08:00"
         },
         {
           "especie_mostrar": "Coco (Mediano)",
@@ -994,7 +777,7 @@
           "precio_mostrar": "S/ 15.00",
           "hora": "08:00",
           "fecha": "24/12/2026",
-          "hora_mostrar": "Hoy 08:00"
+          "hora_mostrar": "Ayer 08:00"
         },
         {
           "especie_mostrar": "Coco (Pequeño)",
@@ -1006,7 +789,7 @@
           "precio_mostrar": "S/ 5.00",
           "hora": "08:00",
           "fecha": "24/12/2026",
-          "hora_mostrar": "Hoy 08:00"
+          "hora_mostrar": "Ayer 08:00"
         },
         {
           "especie_mostrar": "Lisa (Grande)",
@@ -1018,7 +801,7 @@
           "precio_mostrar": "S/ 12.00",
           "hora": "08:00",
           "fecha": "24/12/2026",
-          "hora_mostrar": "Hoy 08:00"
+          "hora_mostrar": "Ayer 08:00"
         },
         {
           "especie_mostrar": "Lisa (Mediano)",
@@ -1030,7 +813,7 @@
           "precio_mostrar": "S/ 8.00",
           "hora": "08:00",
           "fecha": "24/12/2026",
-          "hora_mostrar": "Hoy 08:00"
+          "hora_mostrar": "Ayer 08:00"
         },
         {
           "especie_mostrar": "Machete de hebra",
@@ -1042,7 +825,7 @@
           "precio_mostrar": "S/ 2.50",
           "hora": "08:00",
           "fecha": "24/12/2026",
-          "hora_mostrar": "Hoy 08:00"
+          "hora_mostrar": "Ayer 08:00"
         },
         {
           "especie_mostrar": "Mismis",
@@ -1054,7 +837,7 @@
           "precio_mostrar": "S/ 10.00",
           "hora": "08:00",
           "fecha": "24/12/2026",
-          "hora_mostrar": "Hoy 08:00"
+          "hora_mostrar": "Ayer 08:00"
         },
         {
           "especie_mostrar": "Pámpano (Mediano)",
@@ -1066,7 +849,7 @@
           "precio_mostrar": "S/ 15.00",
           "hora": "08:00",
           "fecha": "24/12/2026",
-          "hora_mostrar": "Hoy 08:00"
+          "hora_mostrar": "Ayer 08:00"
         },
         {
           "especie_mostrar": "Pámpano (Pequeño)",
@@ -1078,7 +861,7 @@
           "precio_mostrar": "S/ 5.00",
           "hora": "08:00",
           "fecha": "24/12/2026",
-          "hora_mostrar": "Hoy 08:00"
+          "hora_mostrar": "Ayer 08:00"
         },
         {
           "especie_mostrar": "Sierra",
@@ -1090,7 +873,7 @@
           "precio_mostrar": "S/ 12.00",
           "hora": "08:00",
           "fecha": "24/12/2026",
-          "hora_mostrar": "Hoy 08:00"
+          "hora_mostrar": "Ayer 08:00"
         },
         {
           "especie_mostrar": "Tollo manchado (Mediano)",
@@ -1102,7 +885,7 @@
           "precio_mostrar": "S/ 15.00",
           "hora": "10:00",
           "fecha": "24/12/2026",
-          "hora_mostrar": "Hoy 10:00"
+          "hora_mostrar": "Ayer 10:00"
         },
         {
           "especie_mostrar": "Viña (Pequeño)",
@@ -1114,7 +897,7 @@
           "precio_mostrar": "S/ 17.00",
           "hora": "08:00",
           "fecha": "24/12/2026",
-          "hora_mostrar": "Hoy 08:00"
+          "hora_mostrar": "Ayer 08:00"
         },
         {
           "especie_mostrar": "Aguja (Grande)",
@@ -1126,7 +909,7 @@
           "precio_mostrar": "S/ 5.00",
           "hora": "08:15",
           "fecha": "23/12/2026",
-          "hora_mostrar": "Ayer 08:15"
+          "hora_mostrar": "23/12 08:15"
         },
         {
           "especie_mostrar": "Chochoque",
@@ -1138,7 +921,7 @@
           "precio_mostrar": "S/ 4.00",
           "hora": "08:15",
           "fecha": "23/12/2026",
-          "hora_mostrar": "Ayer 08:15"
+          "hora_mostrar": "23/12 08:15"
         },
         {
           "especie_mostrar": "Chumbo (Pequeño)",
@@ -1150,7 +933,7 @@
           "precio_mostrar": "S/ 4.00",
           "hora": "08:15",
           "fecha": "23/12/2026",
-          "hora_mostrar": "Ayer 08:15"
+          "hora_mostrar": "23/12 08:15"
         },
         {
           "especie_mostrar": "Cocinero",
@@ -1162,7 +945,7 @@
           "precio_mostrar": "S/ 5.00",
           "hora": "08:15",
           "fecha": "23/12/2026",
-          "hora_mostrar": "Ayer 08:15"
+          "hora_mostrar": "23/12 08:15"
         },
         {
           "especie_mostrar": "Corvina (Mediano)",
@@ -1174,7 +957,7 @@
           "precio_mostrar": "S/ 20.00",
           "hora": "08:15",
           "fecha": "23/12/2026",
-          "hora_mostrar": "Ayer 08:15"
+          "hora_mostrar": "23/12 08:15"
         },
         {
           "especie_mostrar": "Espejo (Pequeño)",
@@ -1186,7 +969,7 @@
           "precio_mostrar": "S/ 2.00",
           "hora": "08:15",
           "fecha": "23/12/2026",
-          "hora_mostrar": "Ayer 08:15"
+          "hora_mostrar": "23/12 08:15"
         },
         {
           "especie_mostrar": "Guitarra común",
@@ -1198,7 +981,7 @@
           "precio_mostrar": "S/ 4.00",
           "hora": "08:15",
           "fecha": "23/12/2026",
-          "hora_mostrar": "Ayer 08:15"
+          "hora_mostrar": "23/12 08:15"
         },
         {
           "especie_mostrar": "Mojarrilla (Grande)",
@@ -1210,7 +993,7 @@
           "precio_mostrar": "S/ 5.00",
           "hora": "08:15",
           "fecha": "23/12/2026",
-          "hora_mostrar": "Ayer 08:15"
+          "hora_mostrar": "23/12 08:15"
         },
         {
           "especie_mostrar": "Pardo",
@@ -1222,7 +1005,7 @@
           "precio_mostrar": "S/ 2.50",
           "hora": "08:15",
           "fecha": "23/12/2026",
-          "hora_mostrar": "Ayer 08:15"
+          "hora_mostrar": "23/12 08:15"
         },
         {
           "especie_mostrar": "Raya águila chilena",
@@ -1234,19 +1017,7 @@
           "precio_mostrar": "S/ 8.00",
           "hora": "08:15",
           "fecha": "23/12/2026",
-          "hora_mostrar": "Ayer 08:15"
-        },
-        {
-          "especie_mostrar": "Tollo fino (Mediano)",
-          "especie_corta": "Tollo fino",
-          "nombre_cientifico": "Mustelus mento",
-          "sinonimos_busqueda": "Tollo fino, tollo con bandas, Tollo ley",
-          "talla": "MEDIANO",
-          "precio": 15.0,
-          "precio_mostrar": "S/ 15.00",
-          "hora": "08:30",
-          "fecha": "22/12/2026",
-          "hora_mostrar": "22/12 08:30"
+          "hora_mostrar": "23/12 08:15"
         }
       ]
     },
@@ -1256,8 +1027,8 @@
       "region": "COSTA",
       "ultima_fecha_muestreo": "23/12/2026",
       "ultima_hora_muestreo": "16:00",
-      "estado_puerto": "Actualizado hasta ayer 23",
-      "estado_puerto_con_hora": "Actualizado hasta ayer 23 (16:00)",
+      "estado_puerto": "Actualizado hasta el 23/12",
+      "estado_puerto_con_hora": "Actualizado hasta el 23/12 (16:00)",
       "precios": [
         {
           "especie_mostrar": "Barrilete negro",
@@ -1269,7 +1040,7 @@
           "precio_mostrar": "S/ 0.50",
           "hora": "16:00",
           "fecha": "23/12/2026",
-          "hora_mostrar": "Ayer 16:00"
+          "hora_mostrar": "23/12 16:00"
         },
         {
           "especie_mostrar": "Bonito",
@@ -1281,7 +1052,7 @@
           "precio_mostrar": "S/ 7.00",
           "hora": "08:00",
           "fecha": "23/12/2026",
-          "hora_mostrar": "Ayer 08:00"
+          "hora_mostrar": "23/12 08:00"
         },
         {
           "especie_mostrar": "Guitarra común",
@@ -1293,7 +1064,7 @@
           "precio_mostrar": "S/ 3.00",
           "hora": "16:00",
           "fecha": "23/12/2026",
-          "hora_mostrar": "Ayer 16:00"
+          "hora_mostrar": "23/12 16:00"
         },
         {
           "especie_mostrar": "Lorna",
@@ -1305,7 +1076,7 @@
           "precio_mostrar": "S/ 5.00",
           "hora": "08:00",
           "fecha": "23/12/2026",
-          "hora_mostrar": "Ayer 08:00"
+          "hora_mostrar": "23/12 08:00"
         },
         {
           "especie_mostrar": "Machete de hebra",
@@ -1317,7 +1088,7 @@
           "precio_mostrar": "S/ 1.00",
           "hora": "16:00",
           "fecha": "23/12/2026",
-          "hora_mostrar": "Ayer 16:00"
+          "hora_mostrar": "23/12 16:00"
         },
         {
           "especie_mostrar": "Pámpano (Pequeño)",
@@ -1329,7 +1100,7 @@
           "precio_mostrar": "S/ 5.00",
           "hora": "16:00",
           "fecha": "23/12/2026",
-          "hora_mostrar": "Ayer 16:00"
+          "hora_mostrar": "23/12 16:00"
         },
         {
           "especie_mostrar": "Pulpo",
@@ -1341,7 +1112,7 @@
           "precio_mostrar": "S/ 17.00",
           "hora": "16:00",
           "fecha": "23/12/2026",
-          "hora_mostrar": "Ayer 16:00"
+          "hora_mostrar": "23/12 16:00"
         },
         {
           "especie_mostrar": "Sierra",
@@ -1353,43 +1124,7 @@
           "precio_mostrar": "S/ 9.00",
           "hora": "16:00",
           "fecha": "23/12/2026",
-          "hora_mostrar": "Ayer 16:00"
-        },
-        {
-          "especie_mostrar": "Chita (Mediano)",
-          "especie_corta": "Chita",
-          "nombre_cientifico": "Anisotremus scapularis",
-          "sinonimos_busqueda": "Chita, sargo del sur",
-          "talla": "MEDIANO",
-          "precio": 25.0,
-          "precio_mostrar": "S/ 25.00",
-          "hora": "08:00",
-          "fecha": "22/12/2026",
-          "hora_mostrar": "22/12 08:00"
-        },
-        {
-          "especie_mostrar": "Lisa",
-          "especie_corta": "Lisa",
-          "nombre_cientifico": "Mugil cephalus",
-          "sinonimos_busqueda": "Lisa, lisa común, comebarro, lisa rayada",
-          "talla": "STANDAR",
-          "precio": 7.0,
-          "precio_mostrar": "S/ 7.00",
-          "hora": "08:00",
-          "fecha": "22/12/2026",
-          "hora_mostrar": "22/12 08:00"
-        },
-        {
-          "especie_mostrar": "Tollo común",
-          "especie_corta": "Tollo común",
-          "nombre_cientifico": "Mustelus whitneyi",
-          "sinonimos_busqueda": "Tollo común, tollo mamita, tollo prieto, piruche",
-          "talla": "STANDAR",
-          "precio": 10.0,
-          "precio_mostrar": "S/ 10.00",
-          "hora": "08:00",
-          "fecha": "22/12/2026",
-          "hora_mostrar": "22/12 08:00"
+          "hora_mostrar": "23/12 16:00"
         }
       ]
     },
@@ -1409,8 +1144,8 @@
       "region": "COSTA",
       "ultima_fecha_muestreo": "23/12/2026",
       "ultima_hora_muestreo": "14:30",
-      "estado_puerto": "Actualizado hasta ayer 23",
-      "estado_puerto_con_hora": "Actualizado hasta ayer 23 (14:30)",
+      "estado_puerto": "Actualizado hasta el 23/12",
+      "estado_puerto_con_hora": "Actualizado hasta el 23/12 (14:30)",
       "precios": [
         {
           "especie_mostrar": "Lisa",
@@ -1422,7 +1157,7 @@
           "precio_mostrar": "S/ 3.00",
           "hora": "14:30",
           "fecha": "23/12/2026",
-          "hora_mostrar": "Ayer 14:30"
+          "hora_mostrar": "23/12 14:30"
         },
         {
           "especie_mostrar": "Pulpo",
@@ -1434,19 +1169,7 @@
           "precio_mostrar": "S/ 18.00",
           "hora": "14:30",
           "fecha": "23/12/2026",
-          "hora_mostrar": "Ayer 14:30"
-        },
-        {
-          "especie_mostrar": "Raya águila peruana",
-          "especie_corta": "Raya águila peruana",
-          "nombre_cientifico": "Myliobatis peruviana",
-          "sinonimos_busqueda": "Raya águila peruana, raya águila, raya, raya de punta",
-          "talla": "STANDAR",
-          "precio": 4.0,
-          "precio_mostrar": "S/ 4.00",
-          "hora": "12:00",
-          "fecha": "22/12/2026",
-          "hora_mostrar": "22/12 12:00"
+          "hora_mostrar": "23/12 14:30"
         }
       ]
     },
@@ -1464,72 +1187,11 @@
       "nombre_puerto": "EL DORADO",
       "departamento": "ANCASH",
       "region": "COSTA",
-      "ultima_fecha_muestreo": "22/12/2026",
-      "ultima_hora_muestreo": "16:30",
-      "estado_puerto": "Actualizado hasta el 22/12",
-      "estado_puerto_con_hora": "Actualizado hasta el 22/12 (16:30)",
-      "precios": [
-        {
-          "especie_mostrar": "Almeja",
-          "especie_corta": "Almeja",
-          "nombre_cientifico": "Semele corrugata",
-          "sinonimos_busqueda": "Almeja, almeja redonda",
-          "talla": "STANDAR",
-          "precio": 10.0,
-          "precio_mostrar": "S/ 10.00",
-          "hora": "16:30",
-          "fecha": "22/12/2026",
-          "hora_mostrar": "22/12 16:30"
-        },
-        {
-          "especie_mostrar": "Caracol",
-          "especie_corta": "Caracol",
-          "nombre_cientifico": "Thaisella chocolata",
-          "sinonimos_busqueda": "Caracol, caracol negro, caracol común, caracol plomo",
-          "talla": "STANDAR",
-          "precio": 2.7,
-          "precio_mostrar": "S/ 2.70",
-          "hora": "16:30",
-          "fecha": "22/12/2026",
-          "hora_mostrar": "22/12 16:30"
-        },
-        {
-          "especie_mostrar": "Concha corazon",
-          "especie_corta": "Concha corazon",
-          "nombre_cientifico": "Trachycardium procerum",
-          "sinonimos_busqueda": "Concha corazon,piconuda, piconudo, pichonudo",
-          "talla": "STANDAR",
-          "precio": 1.9,
-          "precio_mostrar": "S/ 1.90",
-          "hora": "16:30",
-          "fecha": "22/12/2026",
-          "hora_mostrar": "22/12 16:30"
-        },
-        {
-          "especie_mostrar": "Pulpo (Grande)",
-          "especie_corta": "Pulpo",
-          "nombre_cientifico": "Octopus mimus",
-          "sinonimos_busqueda": "Pulpo",
-          "talla": "GRANDE",
-          "precio": 17.0,
-          "precio_mostrar": "S/ 17.00",
-          "hora": "16:30",
-          "fecha": "22/12/2026",
-          "hora_mostrar": "22/12 16:30"
-        },
-        {
-          "especie_mostrar": "Pulpo (Pequeño)",
-          "especie_corta": "Pulpo",
-          "nombre_cientifico": "Octopus mimus",
-          "sinonimos_busqueda": "Pulpo",
-          "talla": "PEQUEÑO",
-          "precio": 7.0,
-          "precio_mostrar": "S/ 7.00",
-          "hora": "16:30",
-          "fecha": "22/12/2026",
-          "hora_mostrar": "22/12 16:30"
-        }
-      ]
+      "ultima_fecha_muestreo": null,
+      "ultima_hora_muestreo": null,
+      "estado_puerto": "Sin reportes recientes",
+      "estado_puerto_con_hora": "Sin reportes recientes",
+      "precios": []
     },
     "EL NURO": {
       "nombre_puerto": "EL ÑURO",
@@ -1557,8 +1219,8 @@
       "region": "COSTA",
       "ultima_fecha_muestreo": "24/12/2026",
       "ultima_hora_muestreo": "17:13",
-      "estado_puerto": "Actualizado hasta hoy 24",
-      "estado_puerto_con_hora": "Actualizado hasta hoy 24 (17:13)",
+      "estado_puerto": "Actualizado hasta ayer 24",
+      "estado_puerto_con_hora": "Actualizado hasta ayer 24 (17:13)",
       "precios": [
         {
           "especie_mostrar": "Bonito (Grande)",
@@ -1570,7 +1232,7 @@
           "precio_mostrar": "S/ 10.00",
           "hora": "07:48",
           "fecha": "24/12/2026",
-          "hora_mostrar": "Hoy 07:48"
+          "hora_mostrar": "Ayer 07:48"
         },
         {
           "especie_mostrar": "Pámpano (Mediano)",
@@ -1582,7 +1244,7 @@
           "precio_mostrar": "S/ 18.00",
           "hora": "07:49",
           "fecha": "24/12/2026",
-          "hora_mostrar": "Hoy 07:49"
+          "hora_mostrar": "Ayer 07:49"
         },
         {
           "especie_mostrar": "Pulpo (Grande)",
@@ -1594,7 +1256,7 @@
           "precio_mostrar": "S/ 15.00",
           "hora": "17:13",
           "fecha": "24/12/2026",
-          "hora_mostrar": "Hoy 17:13"
+          "hora_mostrar": "Ayer 17:13"
         },
         {
           "especie_mostrar": "Tiburón martillo (Pequeño)",
@@ -1606,7 +1268,7 @@
           "precio_mostrar": "S/ 12.00",
           "hora": "07:48",
           "fecha": "24/12/2026",
-          "hora_mostrar": "Hoy 07:48"
+          "hora_mostrar": "Ayer 07:48"
         },
         {
           "especie_mostrar": "Sierra (Grande)",
@@ -1618,31 +1280,7 @@
           "precio_mostrar": "S/ 8.00",
           "hora": "08:05",
           "fecha": "23/12/2026",
-          "hora_mostrar": "Ayer 08:05"
-        },
-        {
-          "especie_mostrar": "Machete de hebra (Pequeño)",
-          "especie_corta": "Machete de hebra",
-          "nombre_cientifico": "Opisthonema libertate",
-          "sinonimos_busqueda": "Machete de hebra, dinamarca, machelo hebra pinchagua",
-          "talla": "PEQUEÑO",
-          "precio": 0.5,
-          "precio_mostrar": "S/ 0.50",
-          "hora": "08:17",
-          "fecha": "22/12/2026",
-          "hora_mostrar": "22/12 08:17"
-        },
-        {
-          "especie_mostrar": "Pampanito (Mediano)",
-          "especie_corta": "Pampanito",
-          "nombre_cientifico": "Peprilus snyderi",
-          "sinonimos_busqueda": "Pampanito, chiri, palometa, chiri lomo negro",
-          "talla": "MEDIANO",
-          "precio": 10.0,
-          "precio_mostrar": "S/ 10.00",
-          "hora": "08:16",
-          "fecha": "22/12/2026",
-          "hora_mostrar": "22/12 08:16"
+          "hora_mostrar": "23/12 08:05"
         }
       ]
     },
@@ -1652,8 +1290,8 @@
       "region": "COSTA",
       "ultima_fecha_muestreo": "23/12/2026",
       "ultima_hora_muestreo": "12:00",
-      "estado_puerto": "Actualizado hasta ayer 23",
-      "estado_puerto_con_hora": "Actualizado hasta ayer 23 (12:00)",
+      "estado_puerto": "Actualizado hasta el 23/12",
+      "estado_puerto_con_hora": "Actualizado hasta el 23/12 (12:00)",
       "precios": [
         {
           "especie_mostrar": "Cabrilla (Grande)",
@@ -1665,7 +1303,7 @@
           "precio_mostrar": "S/ 21.00",
           "hora": "12:00",
           "fecha": "23/12/2026",
-          "hora_mostrar": "Ayer 12:00"
+          "hora_mostrar": "23/12 12:00"
         },
         {
           "especie_mostrar": "Lisa",
@@ -1677,7 +1315,7 @@
           "precio_mostrar": "S/ 5.00",
           "hora": "08:00",
           "fecha": "23/12/2026",
-          "hora_mostrar": "Ayer 08:00"
+          "hora_mostrar": "23/12 08:00"
         },
         {
           "especie_mostrar": "Trambollo (Grande)",
@@ -1689,7 +1327,7 @@
           "precio_mostrar": "S/ 18.00",
           "hora": "12:00",
           "fecha": "23/12/2026",
-          "hora_mostrar": "Ayer 12:00"
+          "hora_mostrar": "23/12 12:00"
         }
       ]
     },
@@ -1699,8 +1337,8 @@
       "region": "COSTA",
       "ultima_fecha_muestreo": "24/12/2026",
       "ultima_hora_muestreo": "08:03",
-      "estado_puerto": "Actualizado hasta hoy 24",
-      "estado_puerto_con_hora": "Actualizado hasta hoy 24 (08:03)",
+      "estado_puerto": "Actualizado hasta ayer 24",
+      "estado_puerto_con_hora": "Actualizado hasta ayer 24 (08:03)",
       "precios": [
         {
           "especie_mostrar": "Perico",
@@ -1712,7 +1350,7 @@
           "precio_mostrar": "S/ 21.50",
           "hora": "08:03",
           "fecha": "24/12/2026",
-          "hora_mostrar": "Hoy 08:03"
+          "hora_mostrar": "Ayer 08:03"
         },
         {
           "especie_mostrar": "Atún de aleta amarilla",
@@ -1724,7 +1362,7 @@
           "precio_mostrar": "S/ 18.00",
           "hora": "08:04",
           "fecha": "23/12/2026",
-          "hora_mostrar": "Ayer 08:04"
+          "hora_mostrar": "23/12 08:04"
         },
         {
           "especie_mostrar": "Burro",
@@ -1736,7 +1374,7 @@
           "precio_mostrar": "S/ 14.00",
           "hora": "08:04",
           "fecha": "23/12/2026",
-          "hora_mostrar": "Ayer 08:04"
+          "hora_mostrar": "23/12 08:04"
         },
         {
           "especie_mostrar": "Caracol",
@@ -1748,7 +1386,7 @@
           "precio_mostrar": "S/ 4.00",
           "hora": "08:04",
           "fecha": "23/12/2026",
-          "hora_mostrar": "Ayer 08:04"
+          "hora_mostrar": "23/12 08:04"
         },
         {
           "especie_mostrar": "Chita",
@@ -1760,7 +1398,7 @@
           "precio_mostrar": "S/ 23.00",
           "hora": "08:04",
           "fecha": "23/12/2026",
-          "hora_mostrar": "Ayer 08:04"
+          "hora_mostrar": "23/12 08:04"
         },
         {
           "especie_mostrar": "Corvina",
@@ -1772,7 +1410,7 @@
           "precio_mostrar": "S/ 28.00",
           "hora": "08:04",
           "fecha": "23/12/2026",
-          "hora_mostrar": "Ayer 08:04"
+          "hora_mostrar": "23/12 08:04"
         },
         {
           "especie_mostrar": "Lorna",
@@ -1784,7 +1422,7 @@
           "precio_mostrar": "S/ 15.00",
           "hora": "08:04",
           "fecha": "23/12/2026",
-          "hora_mostrar": "Ayer 08:04"
+          "hora_mostrar": "23/12 08:04"
         },
         {
           "especie_mostrar": "Ovas de volador",
@@ -1796,7 +1434,7 @@
           "precio_mostrar": "S/ 63.00",
           "hora": "08:04",
           "fecha": "23/12/2026",
-          "hora_mostrar": "Ayer 08:04"
+          "hora_mostrar": "23/12 08:04"
         },
         {
           "especie_mostrar": "Pintadilla",
@@ -1808,7 +1446,7 @@
           "precio_mostrar": "S/ 16.00",
           "hora": "08:04",
           "fecha": "23/12/2026",
-          "hora_mostrar": "Ayer 08:04"
+          "hora_mostrar": "23/12 08:04"
         },
         {
           "especie_mostrar": "Pulpo",
@@ -1820,7 +1458,7 @@
           "precio_mostrar": "S/ 18.00",
           "hora": "08:04",
           "fecha": "23/12/2026",
-          "hora_mostrar": "Ayer 08:04"
+          "hora_mostrar": "23/12 08:04"
         },
         {
           "especie_mostrar": "Tiburón azul",
@@ -1832,115 +1470,7 @@
           "precio_mostrar": "S/ 6.00",
           "hora": "08:04",
           "fecha": "23/12/2026",
-          "hora_mostrar": "Ayer 08:04"
-        },
-        {
-          "especie_mostrar": "Bonito (Pequeño)",
-          "especie_corta": "Bonito",
-          "nombre_cientifico": "Sarda chiliensis",
-          "sinonimos_busqueda": "Bonito, chauchilla, cerrajon, mono, marrajo",
-          "talla": "PEQUEÑO",
-          "precio": 8.0,
-          "precio_mostrar": "S/ 8.00",
-          "hora": "08:14",
-          "fecha": "22/12/2026",
-          "hora_mostrar": "22/12 08:14"
-        },
-        {
-          "especie_mostrar": "Cabinza",
-          "especie_corta": "Cabinza",
-          "nombre_cientifico": "Isacia conceptionis",
-          "sinonimos_busqueda": "Cabinza",
-          "talla": "STANDAR",
-          "precio": 10.0,
-          "precio_mostrar": "S/ 10.00",
-          "hora": "08:14",
-          "fecha": "22/12/2026",
-          "hora_mostrar": "22/12 08:14"
-        },
-        {
-          "especie_mostrar": "Cabrilla",
-          "especie_corta": "Cabrilla",
-          "nombre_cientifico": "Paralabrax humeralis",
-          "sinonimos_busqueda": "Cabrilla, cagálo, bagalo, cabrilla comun",
-          "talla": "STANDAR",
-          "precio": 25.0,
-          "precio_mostrar": "S/ 25.00",
-          "hora": "08:14",
-          "fecha": "22/12/2026",
-          "hora_mostrar": "22/12 08:14"
-        },
-        {
-          "especie_mostrar": "Cherlo",
-          "especie_corta": "Cherlo",
-          "nombre_cientifico": "Acanthistius pictus",
-          "sinonimos_busqueda": "Cherlo, calato, choromelo, chanchorro",
-          "talla": "STANDAR",
-          "precio": 16.0,
-          "precio_mostrar": "S/ 16.00",
-          "hora": "08:14",
-          "fecha": "22/12/2026",
-          "hora_mostrar": "22/12 08:14"
-        },
-        {
-          "especie_mostrar": "Lenguado común",
-          "especie_corta": "Lenguado común",
-          "nombre_cientifico": "Paralichthys adspersus",
-          "sinonimos_busqueda": "Lenguado común, lenguado, lenguado fino",
-          "talla": "STANDAR",
-          "precio": 36.0,
-          "precio_mostrar": "S/ 36.00",
-          "hora": "08:14",
-          "fecha": "22/12/2026",
-          "hora_mostrar": "22/12 08:14"
-        },
-        {
-          "especie_mostrar": "Pez espada",
-          "especie_corta": "Pez espada",
-          "nombre_cientifico": "Xiphias gladius",
-          "sinonimos_busqueda": "Pez espada, espada",
-          "talla": "STANDAR",
-          "precio": 20.0,
-          "precio_mostrar": "S/ 20.00",
-          "hora": "08:14",
-          "fecha": "22/12/2026",
-          "hora_mostrar": "22/12 08:14"
-        },
-        {
-          "especie_mostrar": "Raya águila peruana",
-          "especie_corta": "Raya águila peruana",
-          "nombre_cientifico": "Myliobatis peruviana",
-          "sinonimos_busqueda": "Raya águila peruana, raya águila, raya, raya de punta",
-          "talla": "STANDAR",
-          "precio": 3.0,
-          "precio_mostrar": "S/ 3.00",
-          "hora": "08:14",
-          "fecha": "22/12/2026",
-          "hora_mostrar": "22/12 08:14"
-        },
-        {
-          "especie_mostrar": "Tiburón martillo",
-          "especie_corta": "Tiburón martillo",
-          "nombre_cientifico": "Sphyrna zygaena",
-          "sinonimos_busqueda": "Tiburón martillo, cruceta",
-          "talla": "STANDAR",
-          "precio": 6.0,
-          "precio_mostrar": "S/ 6.00",
-          "hora": "08:14",
-          "fecha": "22/12/2026",
-          "hora_mostrar": "22/12 08:14"
-        },
-        {
-          "especie_mostrar": "Tollo fino",
-          "especie_corta": "Tollo fino",
-          "nombre_cientifico": "Mustelus mento",
-          "sinonimos_busqueda": "Tollo fino, tollo con bandas, Tollo ley",
-          "talla": "STANDAR",
-          "precio": 10.0,
-          "precio_mostrar": "S/ 10.00",
-          "hora": "08:14",
-          "fecha": "22/12/2026",
-          "hora_mostrar": "22/12 08:14"
+          "hora_mostrar": "23/12 08:04"
         }
       ]
     },
@@ -1950,8 +1480,8 @@
       "region": "COSTA",
       "ultima_fecha_muestreo": "23/12/2026",
       "ultima_hora_muestreo": "17:42",
-      "estado_puerto": "Actualizado hasta ayer 23",
-      "estado_puerto_con_hora": "Actualizado hasta ayer 23 (17:42)",
+      "estado_puerto": "Actualizado hasta el 23/12",
+      "estado_puerto_con_hora": "Actualizado hasta el 23/12 (17:42)",
       "precios": [
         {
           "especie_mostrar": "Babunco",
@@ -1963,7 +1493,7 @@
           "precio_mostrar": "S/ 3.00",
           "hora": "17:42",
           "fecha": "23/12/2026",
-          "hora_mostrar": "Ayer 17:42"
+          "hora_mostrar": "23/12 17:42"
         },
         {
           "especie_mostrar": "Cachema",
@@ -1975,7 +1505,7 @@
           "precio_mostrar": "S/ 14.00",
           "hora": "17:42",
           "fecha": "23/12/2026",
-          "hora_mostrar": "Ayer 17:42"
+          "hora_mostrar": "23/12 17:42"
         },
         {
           "especie_mostrar": "Chita",
@@ -1987,7 +1517,7 @@
           "precio_mostrar": "S/ 16.00",
           "hora": "17:42",
           "fecha": "23/12/2026",
-          "hora_mostrar": "Ayer 17:42"
+          "hora_mostrar": "23/12 17:42"
         },
         {
           "especie_mostrar": "Corvina (Grande)",
@@ -1999,7 +1529,7 @@
           "precio_mostrar": "S/ 30.00",
           "hora": "17:42",
           "fecha": "23/12/2026",
-          "hora_mostrar": "Ayer 17:42"
+          "hora_mostrar": "23/12 17:42"
         },
         {
           "especie_mostrar": "Corvina (Mediano)",
@@ -2011,7 +1541,7 @@
           "precio_mostrar": "S/ 25.00",
           "hora": "17:42",
           "fecha": "23/12/2026",
-          "hora_mostrar": "Ayer 17:42"
+          "hora_mostrar": "23/12 17:42"
         },
         {
           "especie_mostrar": "Lisa",
@@ -2023,7 +1553,7 @@
           "precio_mostrar": "S/ 6.00",
           "hora": "12:49",
           "fecha": "23/12/2026",
-          "hora_mostrar": "Ayer 12:49"
+          "hora_mostrar": "23/12 12:49"
         },
         {
           "especie_mostrar": "Lorna",
@@ -2035,7 +1565,7 @@
           "precio_mostrar": "S/ 8.00",
           "hora": "17:42",
           "fecha": "23/12/2026",
-          "hora_mostrar": "Ayer 17:42"
+          "hora_mostrar": "23/12 17:42"
         },
         {
           "especie_mostrar": "Mismis",
@@ -2047,31 +1577,7 @@
           "precio_mostrar": "S/ 15.00",
           "hora": "17:42",
           "fecha": "23/12/2026",
-          "hora_mostrar": "Ayer 17:42"
-        },
-        {
-          "especie_mostrar": "Cabinza",
-          "especie_corta": "Cabinza",
-          "nombre_cientifico": "Isacia conceptionis",
-          "sinonimos_busqueda": "Cabinza",
-          "talla": "STANDAR",
-          "precio": 6.0,
-          "precio_mostrar": "S/ 6.00",
-          "hora": "17:46",
-          "fecha": "22/12/2026",
-          "hora_mostrar": "22/12 17:46"
-        },
-        {
-          "especie_mostrar": "Pintadilla",
-          "especie_corta": "Pintadilla",
-          "nombre_cientifico": "Chirodactylus variegatus",
-          "sinonimos_busqueda": "Pintadilla, pintacha, páramo, boca dulce",
-          "talla": "STANDAR",
-          "precio": 5.0,
-          "precio_mostrar": "S/ 5.00",
-          "hora": "17:46",
-          "fecha": "22/12/2026",
-          "hora_mostrar": "22/12 17:46"
+          "hora_mostrar": "23/12 17:42"
         }
       ]
     },
@@ -2101,8 +1607,8 @@
       "region": "COSTA",
       "ultima_fecha_muestreo": "23/12/2026",
       "ultima_hora_muestreo": "16:07",
-      "estado_puerto": "Actualizado hasta ayer 23",
-      "estado_puerto_con_hora": "Actualizado hasta ayer 23 (16:07)",
+      "estado_puerto": "Actualizado hasta el 23/12",
+      "estado_puerto_con_hora": "Actualizado hasta el 23/12 (16:07)",
       "precios": [
         {
           "especie_mostrar": "Ovas de volador",
@@ -2114,7 +1620,7 @@
           "precio_mostrar": "S/ 60.00",
           "hora": "08:22",
           "fecha": "23/12/2026",
-          "hora_mostrar": "Ayer 08:22"
+          "hora_mostrar": "23/12 08:22"
         },
         {
           "especie_mostrar": "Perico",
@@ -2126,7 +1632,7 @@
           "precio_mostrar": "S/ 18.00",
           "hora": "08:22",
           "fecha": "23/12/2026",
-          "hora_mostrar": "Ayer 08:22"
+          "hora_mostrar": "23/12 08:22"
         },
         {
           "especie_mostrar": "Pulpo",
@@ -2138,43 +1644,7 @@
           "precio_mostrar": "S/ 17.00",
           "hora": "16:07",
           "fecha": "23/12/2026",
-          "hora_mostrar": "Ayer 16:07"
-        },
-        {
-          "especie_mostrar": "Chanque",
-          "especie_corta": "Chanque",
-          "nombre_cientifico": "Concholepas concholepas",
-          "sinonimos_busqueda": "Chanque, tolina, pata de burro, abalón",
-          "talla": "STANDAR",
-          "precio": 6.0,
-          "precio_mostrar": "S/ 6.00",
-          "hora": "16:16",
-          "fecha": "22/12/2026",
-          "hora_mostrar": "22/12 16:16"
-        },
-        {
-          "especie_mostrar": "Lapa",
-          "especie_corta": "Lapa",
-          "nombre_cientifico": "Fissurella sp.",
-          "sinonimos_busqueda": "Lapa",
-          "talla": "STANDAR",
-          "precio": 14.0,
-          "precio_mostrar": "S/ 14.00",
-          "hora": "16:16",
-          "fecha": "22/12/2026",
-          "hora_mostrar": "22/12 16:16"
-        },
-        {
-          "especie_mostrar": "Tiburón azul",
-          "especie_corta": "Tiburón azul",
-          "nombre_cientifico": "Prionace glauca",
-          "sinonimos_busqueda": "Tiburón azul, chiri, tiburón, tintorera",
-          "talla": "STANDAR",
-          "precio": 4.0,
-          "precio_mostrar": "S/ 4.00",
-          "hora": "16:16",
-          "fecha": "22/12/2026",
-          "hora_mostrar": "22/12 16:16"
+          "hora_mostrar": "23/12 16:07"
         }
       ]
     },
@@ -2224,8 +1694,8 @@
       "region": "COSTA",
       "ultima_fecha_muestreo": "24/12/2026",
       "ultima_hora_muestreo": "08:08",
-      "estado_puerto": "Actualizado hasta hoy 24",
-      "estado_puerto_con_hora": "Actualizado hasta hoy 24 (08:08)",
+      "estado_puerto": "Actualizado hasta ayer 24",
+      "estado_puerto_con_hora": "Actualizado hasta ayer 24 (08:08)",
       "precios": [
         {
           "especie_mostrar": "Bonito",
@@ -2237,7 +1707,7 @@
           "precio_mostrar": "S/ 8.00",
           "hora": "08:08",
           "fecha": "24/12/2026",
-          "hora_mostrar": "Hoy 08:08"
+          "hora_mostrar": "Ayer 08:08"
         },
         {
           "especie_mostrar": "Jurel",
@@ -2249,7 +1719,7 @@
           "precio_mostrar": "S/ 10.00",
           "hora": "16:01",
           "fecha": "23/12/2026",
-          "hora_mostrar": "Ayer 16:01"
+          "hora_mostrar": "23/12 16:01"
         },
         {
           "especie_mostrar": "Lapa",
@@ -2261,7 +1731,7 @@
           "precio_mostrar": "S/ 15.00",
           "hora": "16:01",
           "fecha": "23/12/2026",
-          "hora_mostrar": "Ayer 16:01"
+          "hora_mostrar": "23/12 16:01"
         },
         {
           "especie_mostrar": "Pulpo",
@@ -2273,19 +1743,7 @@
           "precio_mostrar": "S/ 20.00",
           "hora": "16:01",
           "fecha": "23/12/2026",
-          "hora_mostrar": "Ayer 16:01"
-        },
-        {
-          "especie_mostrar": "Cabinza",
-          "especie_corta": "Cabinza",
-          "nombre_cientifico": "Isacia conceptionis",
-          "sinonimos_busqueda": "Cabinza",
-          "talla": "STANDAR",
-          "precio": 10.0,
-          "precio_mostrar": "S/ 10.00",
-          "hora": "16:01",
-          "fecha": "22/12/2026",
-          "hora_mostrar": "22/12 16:01"
+          "hora_mostrar": "23/12 16:01"
         }
       ]
     },
@@ -2293,108 +1751,11 @@
       "nombre_puerto": "LOS CHIMUS",
       "departamento": "ANCASH",
       "region": "COSTA",
-      "ultima_fecha_muestreo": "22/12/2026",
-      "ultima_hora_muestreo": "16:00",
-      "estado_puerto": "Actualizado hasta el 22/12",
-      "estado_puerto_con_hora": "Actualizado hasta el 22/12 (16:00)",
-      "precios": [
-        {
-          "especie_mostrar": "Cachema (Grande)",
-          "especie_corta": "Cachema",
-          "nombre_cientifico": "Cynoscion analis",
-          "sinonimos_busqueda": "Cachema, ayanque, ayangue",
-          "talla": "GRANDE",
-          "precio": 7.0,
-          "precio_mostrar": "S/ 7.00",
-          "hora": "08:00",
-          "fecha": "22/12/2026",
-          "hora_mostrar": "22/12 08:00"
-        },
-        {
-          "especie_mostrar": "Cachema (Mediano)",
-          "especie_corta": "Cachema",
-          "nombre_cientifico": "Cynoscion analis",
-          "sinonimos_busqueda": "Cachema, ayanque, ayangue",
-          "talla": "MEDIANO",
-          "precio": 5.0,
-          "precio_mostrar": "S/ 5.00",
-          "hora": "08:00",
-          "fecha": "22/12/2026",
-          "hora_mostrar": "22/12 08:00"
-        },
-        {
-          "especie_mostrar": "Cachema (Pequeño)",
-          "especie_corta": "Cachema",
-          "nombre_cientifico": "Cynoscion analis",
-          "sinonimos_busqueda": "Cachema, ayanque, ayangue",
-          "talla": "PEQUEÑO",
-          "precio": 3.0,
-          "precio_mostrar": "S/ 3.00",
-          "hora": "08:00",
-          "fecha": "22/12/2026",
-          "hora_mostrar": "22/12 08:00"
-        },
-        {
-          "especie_mostrar": "Coco (Pequeño)",
-          "especie_corta": "Coco",
-          "nombre_cientifico": "Paralonchurus peruanus",
-          "sinonimos_busqueda": "Coco, suco, roncador, coco dorado, lambe coco, chula",
-          "talla": "PEQUEÑO",
-          "precio": 1.2,
-          "precio_mostrar": "S/ 1.20",
-          "hora": "08:00",
-          "fecha": "22/12/2026",
-          "hora_mostrar": "22/12 08:00"
-        },
-        {
-          "especie_mostrar": "Machete de hebra",
-          "especie_corta": "Machete de hebra",
-          "nombre_cientifico": "Opisthonema libertate",
-          "sinonimos_busqueda": "Machete de hebra, dinamarca, machelo hebra pinchagua",
-          "talla": "STANDAR",
-          "precio": 0.5,
-          "precio_mostrar": "S/ 0.50",
-          "hora": "08:00",
-          "fecha": "22/12/2026",
-          "hora_mostrar": "22/12 08:00"
-        },
-        {
-          "especie_mostrar": "Pota",
-          "especie_corta": "Pota",
-          "nombre_cientifico": "Dosidicus gigas",
-          "sinonimos_busqueda": "Pota, calamar gigante",
-          "talla": "STANDAR",
-          "precio": 3.5,
-          "precio_mostrar": "S/ 3.50",
-          "hora": "08:00",
-          "fecha": "22/12/2026",
-          "hora_mostrar": "22/12 08:00"
-        },
-        {
-          "especie_mostrar": "Pulpo (Grande)",
-          "especie_corta": "Pulpo",
-          "nombre_cientifico": "Octopus mimus",
-          "sinonimos_busqueda": "Pulpo",
-          "talla": "GRANDE",
-          "precio": 20.0,
-          "precio_mostrar": "S/ 20.00",
-          "hora": "16:00",
-          "fecha": "22/12/2026",
-          "hora_mostrar": "22/12 16:00"
-        },
-        {
-          "especie_mostrar": "Pulpo (Pequeño)",
-          "especie_corta": "Pulpo",
-          "nombre_cientifico": "Octopus mimus",
-          "sinonimos_busqueda": "Pulpo",
-          "talla": "PEQUEÑO",
-          "precio": 10.0,
-          "precio_mostrar": "S/ 10.00",
-          "hora": "16:00",
-          "fecha": "22/12/2026",
-          "hora_mostrar": "22/12 16:00"
-        }
-      ]
+      "ultima_fecha_muestreo": null,
+      "ultima_hora_muestreo": null,
+      "estado_puerto": "Sin reportes recientes",
+      "estado_puerto_con_hora": "Sin reportes recientes",
+      "precios": []
     },
     "LOS ORGANOS": {
       "nombre_puerto": "LOS ORGANOS",
@@ -2452,8 +1813,8 @@
       "region": "COSTA",
       "ultima_fecha_muestreo": "23/12/2026",
       "ultima_hora_muestreo": "16:00",
-      "estado_puerto": "Actualizado hasta ayer 23",
-      "estado_puerto_con_hora": "Actualizado hasta ayer 23 (16:00)",
+      "estado_puerto": "Actualizado hasta el 23/12",
+      "estado_puerto_con_hora": "Actualizado hasta el 23/12 (16:00)",
       "precios": [
         {
           "especie_mostrar": "Choro",
@@ -2465,7 +1826,7 @@
           "precio_mostrar": "S/ 4.00",
           "hora": "16:00",
           "fecha": "23/12/2026",
-          "hora_mostrar": "Ayer 16:00"
+          "hora_mostrar": "23/12 16:00"
         },
         {
           "especie_mostrar": "Lapa",
@@ -2477,7 +1838,7 @@
           "precio_mostrar": "S/ 14.00",
           "hora": "16:00",
           "fecha": "23/12/2026",
-          "hora_mostrar": "Ayer 16:00"
+          "hora_mostrar": "23/12 16:00"
         },
         {
           "especie_mostrar": "Pulpo (Grande)",
@@ -2489,7 +1850,7 @@
           "precio_mostrar": "S/ 18.50",
           "hora": "16:00",
           "fecha": "23/12/2026",
-          "hora_mostrar": "Ayer 16:00"
+          "hora_mostrar": "23/12 16:00"
         },
         {
           "especie_mostrar": "Pulpo (Pequeño)",
@@ -2501,7 +1862,7 @@
           "precio_mostrar": "S/ 10.00",
           "hora": "16:00",
           "fecha": "23/12/2026",
-          "hora_mostrar": "Ayer 16:00"
+          "hora_mostrar": "23/12 16:00"
         }
       ]
     },
@@ -2509,48 +1870,11 @@
       "nombre_puerto": "MORRO SAMA",
       "departamento": "TACNA",
       "region": "COSTA",
-      "ultima_fecha_muestreo": "22/12/2026",
-      "ultima_hora_muestreo": "08:30",
-      "estado_puerto": "Actualizado hasta el 22/12",
-      "estado_puerto_con_hora": "Actualizado hasta el 22/12 (08:30)",
-      "precios": [
-        {
-          "especie_mostrar": "Bonito",
-          "especie_corta": "Bonito",
-          "nombre_cientifico": "Sarda chiliensis",
-          "sinonimos_busqueda": "Bonito, chauchilla, cerrajon, mono, marrajo",
-          "talla": "STANDAR",
-          "precio": 7.0,
-          "precio_mostrar": "S/ 7.00",
-          "hora": "08:30",
-          "fecha": "22/12/2026",
-          "hora_mostrar": "22/12 08:30"
-        },
-        {
-          "especie_mostrar": "Perico",
-          "especie_corta": "Perico",
-          "nombre_cientifico": "Coryphaena hippurus",
-          "sinonimos_busqueda": "Perico, dorado",
-          "talla": "STANDAR",
-          "precio": 20.0,
-          "precio_mostrar": "S/ 20.00",
-          "hora": "07:52",
-          "fecha": "22/12/2026",
-          "hora_mostrar": "22/12 07:52"
-        },
-        {
-          "especie_mostrar": "Pulpo",
-          "especie_corta": "Pulpo",
-          "nombre_cientifico": "Octopus mimus",
-          "sinonimos_busqueda": "Pulpo",
-          "talla": "STANDAR",
-          "precio": 16.0,
-          "precio_mostrar": "S/ 16.00",
-          "hora": "08:30",
-          "fecha": "22/12/2026",
-          "hora_mostrar": "22/12 08:30"
-        }
-      ]
+      "ultima_fecha_muestreo": null,
+      "ultima_hora_muestreo": null,
+      "estado_puerto": "Sin reportes recientes",
+      "estado_puerto_con_hora": "Sin reportes recientes",
+      "precios": []
     },
     "PACASMAYO": {
       "nombre_puerto": "PACASMAYO",
@@ -2598,8 +1922,8 @@
       "region": "COSTA",
       "ultima_fecha_muestreo": "23/12/2026",
       "ultima_hora_muestreo": "20:00",
-      "estado_puerto": "Actualizado hasta ayer 23",
-      "estado_puerto_con_hora": "Actualizado hasta ayer 23 (20:00)",
+      "estado_puerto": "Actualizado hasta el 23/12",
+      "estado_puerto_con_hora": "Actualizado hasta el 23/12 (20:00)",
       "precios": [
         {
           "especie_mostrar": "Perico",
@@ -2611,7 +1935,7 @@
           "precio_mostrar": "S/ 20.00",
           "hora": "20:00",
           "fecha": "23/12/2026",
-          "hora_mostrar": "Ayer 20:00"
+          "hora_mostrar": "23/12 20:00"
         },
         {
           "especie_mostrar": "Pota",
@@ -2623,7 +1947,7 @@
           "precio_mostrar": "S/ 3.80",
           "hora": "20:00",
           "fecha": "23/12/2026",
-          "hora_mostrar": "Ayer 20:00"
+          "hora_mostrar": "23/12 20:00"
         },
         {
           "especie_mostrar": "Tiburón azul (Mediano)",
@@ -2635,19 +1959,7 @@
           "precio_mostrar": "S/ 4.30",
           "hora": "16:00",
           "fecha": "23/12/2026",
-          "hora_mostrar": "Ayer 16:00"
-        },
-        {
-          "especie_mostrar": "Pez espada (Grande)",
-          "especie_corta": "Pez espada",
-          "nombre_cientifico": "Xiphias gladius",
-          "sinonimos_busqueda": "Pez espada, espada",
-          "talla": "GRANDE",
-          "precio": 12.0,
-          "precio_mostrar": "S/ 12.00",
-          "hora": "20:00",
-          "fecha": "22/12/2026",
-          "hora_mostrar": "22/12 20:00"
+          "hora_mostrar": "23/12 16:00"
         }
       ]
     },
@@ -2737,8 +2049,8 @@
       "region": "COSTA",
       "ultima_fecha_muestreo": "23/12/2026",
       "ultima_hora_muestreo": "08:00",
-      "estado_puerto": "Actualizado hasta ayer 23",
-      "estado_puerto_con_hora": "Actualizado hasta ayer 23 (08:00)",
+      "estado_puerto": "Actualizado hasta el 23/12",
+      "estado_puerto_con_hora": "Actualizado hasta el 23/12 (08:00)",
       "precios": [
         {
           "especie_mostrar": "Cachema",
@@ -2750,7 +2062,7 @@
           "precio_mostrar": "S/ 10.00",
           "hora": "08:00",
           "fecha": "23/12/2026",
-          "hora_mostrar": "Ayer 08:00"
+          "hora_mostrar": "23/12 08:00"
         },
         {
           "especie_mostrar": "Chochoque",
@@ -2762,7 +2074,7 @@
           "precio_mostrar": "S/ 1.00",
           "hora": "08:00",
           "fecha": "23/12/2026",
-          "hora_mostrar": "Ayer 08:00"
+          "hora_mostrar": "23/12 08:00"
         },
         {
           "especie_mostrar": "Coco (Mediano)",
@@ -2774,7 +2086,7 @@
           "precio_mostrar": "S/ 8.00",
           "hora": "08:00",
           "fecha": "23/12/2026",
-          "hora_mostrar": "Ayer 08:00"
+          "hora_mostrar": "23/12 08:00"
         },
         {
           "especie_mostrar": "Coco (Pequeño)",
@@ -2786,7 +2098,7 @@
           "precio_mostrar": "S/ 3.00",
           "hora": "08:00",
           "fecha": "23/12/2026",
-          "hora_mostrar": "Ayer 08:00"
+          "hora_mostrar": "23/12 08:00"
         },
         {
           "especie_mostrar": "Lisa (Mediano)",
@@ -2798,7 +2110,7 @@
           "precio_mostrar": "S/ 3.50",
           "hora": "08:00",
           "fecha": "23/12/2026",
-          "hora_mostrar": "Ayer 08:00"
+          "hora_mostrar": "23/12 08:00"
         },
         {
           "especie_mostrar": "Machete de hebra",
@@ -2810,7 +2122,7 @@
           "precio_mostrar": "S/ 1.20",
           "hora": "08:00",
           "fecha": "23/12/2026",
-          "hora_mostrar": "Ayer 08:00"
+          "hora_mostrar": "23/12 08:00"
         },
         {
           "especie_mostrar": "Pámpano (Mediano)",
@@ -2822,55 +2134,7 @@
           "precio_mostrar": "S/ 5.00",
           "hora": "08:00",
           "fecha": "23/12/2026",
-          "hora_mostrar": "Ayer 08:00"
-        },
-        {
-          "especie_mostrar": "Chumbo (Mediano)",
-          "especie_corta": "Chumbo",
-          "nombre_cientifico": "Caranx caninus",
-          "sinonimos_busqueda": "Chumbo, cocinero, Jureleta",
-          "talla": "MEDIANO",
-          "precio": 4.0,
-          "precio_mostrar": "S/ 4.00",
-          "hora": "08:00",
-          "fecha": "22/12/2026",
-          "hora_mostrar": "22/12 08:00"
-        },
-        {
-          "especie_mostrar": "Mismis",
-          "especie_corta": "Mismis",
-          "nombre_cientifico": "Menticirrhus ophicephalus",
-          "sinonimos_busqueda": "Mismis, misho, bobo, miscuy",
-          "talla": "STANDAR",
-          "precio": 6.0,
-          "precio_mostrar": "S/ 6.00",
-          "hora": "08:00",
-          "fecha": "22/12/2026",
-          "hora_mostrar": "22/12 08:00"
-        },
-        {
-          "especie_mostrar": "Polla (Pequeño)",
-          "especie_corta": "Polla",
-          "nombre_cientifico": "Umbrina xanti",
-          "sinonimos_busqueda": "Polla, polla rayada",
-          "talla": "PEQUEÑO",
-          "precio": 3.0,
-          "precio_mostrar": "S/ 3.00",
-          "hora": "08:00",
-          "fecha": "22/12/2026",
-          "hora_mostrar": "22/12 08:00"
-        },
-        {
-          "especie_mostrar": "Sierra",
-          "especie_corta": "Sierra",
-          "nombre_cientifico": "Scomberomorus sierra",
-          "sinonimos_busqueda": "Sierra, verle",
-          "talla": "STANDAR",
-          "precio": 5.0,
-          "precio_mostrar": "S/ 5.00",
-          "hora": "08:00",
-          "fecha": "22/12/2026",
-          "hora_mostrar": "22/12 08:00"
+          "hora_mostrar": "23/12 08:00"
         }
       ]
     },
@@ -2880,8 +2144,8 @@
       "region": "COSTA",
       "ultima_fecha_muestreo": "23/12/2026",
       "ultima_hora_muestreo": "07:48",
-      "estado_puerto": "Actualizado hasta ayer 23",
-      "estado_puerto_con_hora": "Actualizado hasta ayer 23 (07:48)",
+      "estado_puerto": "Actualizado hasta el 23/12",
+      "estado_puerto_con_hora": "Actualizado hasta el 23/12 (07:48)",
       "precios": [
         {
           "especie_mostrar": "Bonito (Grande)",
@@ -2893,7 +2157,7 @@
           "precio_mostrar": "S/ 12.00",
           "hora": "07:47",
           "fecha": "23/12/2026",
-          "hora_mostrar": "Ayer 07:47"
+          "hora_mostrar": "23/12 07:47"
         },
         {
           "especie_mostrar": "Cachema (Grande)",
@@ -2905,7 +2169,7 @@
           "precio_mostrar": "S/ 12.50",
           "hora": "07:48",
           "fecha": "23/12/2026",
-          "hora_mostrar": "Ayer 07:48"
+          "hora_mostrar": "23/12 07:48"
         },
         {
           "especie_mostrar": "Coco (Pequeño)",
@@ -2917,7 +2181,7 @@
           "precio_mostrar": "S/ 5.00",
           "hora": "07:48",
           "fecha": "23/12/2026",
-          "hora_mostrar": "Ayer 07:48"
+          "hora_mostrar": "23/12 07:48"
         },
         {
           "especie_mostrar": "Pámpano (Grande)",
@@ -2929,7 +2193,7 @@
           "precio_mostrar": "S/ 25.00",
           "hora": "07:48",
           "fecha": "23/12/2026",
-          "hora_mostrar": "Ayer 07:48"
+          "hora_mostrar": "23/12 07:48"
         },
         {
           "especie_mostrar": "Pámpano (Mediano)",
@@ -2941,7 +2205,7 @@
           "precio_mostrar": "S/ 15.00",
           "hora": "07:47",
           "fecha": "23/12/2026",
-          "hora_mostrar": "Ayer 07:47"
+          "hora_mostrar": "23/12 07:47"
         },
         {
           "especie_mostrar": "Tiburón martillo (Pequeño)",
@@ -2953,55 +2217,7 @@
           "precio_mostrar": "S/ 11.00",
           "hora": "07:48",
           "fecha": "23/12/2026",
-          "hora_mostrar": "Ayer 07:48"
-        },
-        {
-          "especie_mostrar": "Caracol",
-          "especie_corta": "Caracol",
-          "nombre_cientifico": "Thaisella chocolata",
-          "sinonimos_busqueda": "Caracol, caracol negro, caracol común, caracol plomo",
-          "talla": "STANDAR",
-          "precio": 3.2,
-          "precio_mostrar": "S/ 3.20",
-          "hora": "15:45",
-          "fecha": "22/12/2026",
-          "hora_mostrar": "22/12 15:45"
-        },
-        {
-          "especie_mostrar": "Mismis (Mediano)",
-          "especie_corta": "Mismis",
-          "nombre_cientifico": "Menticirrhus ophicephalus",
-          "sinonimos_busqueda": "Mismis, misho, bobo, miscuy",
-          "talla": "MEDIANO",
-          "precio": 16.8,
-          "precio_mostrar": "S/ 16.80",
-          "hora": "08:20",
-          "fecha": "22/12/2026",
-          "hora_mostrar": "22/12 08:20"
-        },
-        {
-          "especie_mostrar": "Pulpo (Grande)",
-          "especie_corta": "Pulpo",
-          "nombre_cientifico": "Octopus mimus",
-          "sinonimos_busqueda": "Pulpo",
-          "talla": "GRANDE",
-          "precio": 18.0,
-          "precio_mostrar": "S/ 18.00",
-          "hora": "15:45",
-          "fecha": "22/12/2026",
-          "hora_mostrar": "22/12 15:45"
-        },
-        {
-          "especie_mostrar": "Trambollo (Mediano)",
-          "especie_corta": "Trambollo",
-          "nombre_cientifico": "Labrisomus philippii",
-          "sinonimos_busqueda": "Trambollo, tomollo, chalapo ojos",
-          "talla": "MEDIANO",
-          "precio": 25.0,
-          "precio_mostrar": "S/ 25.00",
-          "hora": "15:45",
-          "fecha": "22/12/2026",
-          "hora_mostrar": "22/12 15:45"
+          "hora_mostrar": "23/12 07:48"
         }
       ]
     },
@@ -3019,96 +2235,11 @@
       "nombre_puerto": "SAN JUAN DE MARCONA",
       "departamento": "ICA",
       "region": "COSTA",
-      "ultima_fecha_muestreo": "22/12/2026",
-      "ultima_hora_muestreo": "18:00",
-      "estado_puerto": "Actualizado hasta el 22/12",
-      "estado_puerto_con_hora": "Actualizado hasta el 22/12 (18:00)",
-      "precios": [
-        {
-          "especie_mostrar": "Angelote",
-          "especie_corta": "Angelote",
-          "nombre_cientifico": "Squatina armata",
-          "sinonimos_busqueda": "Angelote",
-          "talla": "STANDAR",
-          "precio": 3.0,
-          "precio_mostrar": "S/ 3.00",
-          "hora": "18:00",
-          "fecha": "22/12/2026",
-          "hora_mostrar": "22/12 18:00"
-        },
-        {
-          "especie_mostrar": "Bonito (Grande)",
-          "especie_corta": "Bonito",
-          "nombre_cientifico": "Sarda chiliensis",
-          "sinonimos_busqueda": "Bonito, chauchilla, cerrajon, mono, marrajo",
-          "talla": "GRANDE",
-          "precio": 10.0,
-          "precio_mostrar": "S/ 10.00",
-          "hora": "12:00",
-          "fecha": "22/12/2026",
-          "hora_mostrar": "22/12 12:00"
-        },
-        {
-          "especie_mostrar": "Caballa (Grande)",
-          "especie_corta": "Caballa",
-          "nombre_cientifico": "Scomber japonicus",
-          "sinonimos_busqueda": "Caballa, caballa verle, macarela, caballeta, estornino",
-          "talla": "GRANDE",
-          "precio": 7.0,
-          "precio_mostrar": "S/ 7.00",
-          "hora": "12:00",
-          "fecha": "22/12/2026",
-          "hora_mostrar": "22/12 12:00"
-        },
-        {
-          "especie_mostrar": "Cazón",
-          "especie_corta": "Cazón",
-          "nombre_cientifico": "Galeorhinus galeus",
-          "sinonimos_busqueda": "Cazón, cazón de aleta, tiburon de aleta, tollo cazón",
-          "talla": "STANDAR",
-          "precio": 10.0,
-          "precio_mostrar": "S/ 10.00",
-          "hora": "18:00",
-          "fecha": "22/12/2026",
-          "hora_mostrar": "22/12 18:00"
-        },
-        {
-          "especie_mostrar": "Corvina (Grande)",
-          "especie_corta": "Corvina",
-          "nombre_cientifico": "Cilus gilberti",
-          "sinonimos_busqueda": "Corvina, corvinilla, corvina pampera, gringa",
-          "talla": "GRANDE",
-          "precio": 32.0,
-          "precio_mostrar": "S/ 32.00",
-          "hora": "18:00",
-          "fecha": "22/12/2026",
-          "hora_mostrar": "22/12 18:00"
-        },
-        {
-          "especie_mostrar": "Tiburón martillo",
-          "especie_corta": "Tiburón martillo",
-          "nombre_cientifico": "Sphyrna zygaena",
-          "sinonimos_busqueda": "Tiburón martillo, cruceta",
-          "talla": "STANDAR",
-          "precio": 11.0,
-          "precio_mostrar": "S/ 11.00",
-          "hora": "18:00",
-          "fecha": "22/12/2026",
-          "hora_mostrar": "22/12 18:00"
-        },
-        {
-          "especie_mostrar": "Tollo fino",
-          "especie_corta": "Tollo fino",
-          "nombre_cientifico": "Mustelus mento",
-          "sinonimos_busqueda": "Tollo fino, tollo con bandas, Tollo ley",
-          "talla": "STANDAR",
-          "precio": 15.0,
-          "precio_mostrar": "S/ 15.00",
-          "hora": "18:00",
-          "fecha": "22/12/2026",
-          "hora_mostrar": "22/12 18:00"
-        }
-      ]
+      "ultima_fecha_muestreo": null,
+      "ultima_hora_muestreo": null,
+      "estado_puerto": "Sin reportes recientes",
+      "estado_puerto_con_hora": "Sin reportes recientes",
+      "precios": []
     },
     "SANTA ROSA": {
       "nombre_puerto": "SANTA ROSA",
@@ -3126,8 +2257,8 @@
       "region": "COSTA",
       "ultima_fecha_muestreo": "24/12/2026",
       "ultima_hora_muestreo": "08:04",
-      "estado_puerto": "Actualizado hasta hoy 24",
-      "estado_puerto_con_hora": "Actualizado hasta hoy 24 (08:04)",
+      "estado_puerto": "Actualizado hasta ayer 24",
+      "estado_puerto_con_hora": "Actualizado hasta ayer 24 (08:04)",
       "precios": [
         {
           "especie_mostrar": "Bonito (Mediano)",
@@ -3139,7 +2270,7 @@
           "precio_mostrar": "S/ 6.00",
           "hora": "08:02",
           "fecha": "24/12/2026",
-          "hora_mostrar": "Hoy 08:02"
+          "hora_mostrar": "Ayer 08:02"
         },
         {
           "especie_mostrar": "Cachema (Mediano)",
@@ -3151,7 +2282,7 @@
           "precio_mostrar": "S/ 7.00",
           "hora": "08:03",
           "fecha": "24/12/2026",
-          "hora_mostrar": "Hoy 08:03"
+          "hora_mostrar": "Ayer 08:03"
         },
         {
           "especie_mostrar": "Lorna (Mediano)",
@@ -3163,7 +2294,7 @@
           "precio_mostrar": "S/ 8.00",
           "hora": "08:03",
           "fecha": "24/12/2026",
-          "hora_mostrar": "Hoy 08:03"
+          "hora_mostrar": "Ayer 08:03"
         },
         {
           "especie_mostrar": "Pámpano (Mediano)",
@@ -3175,7 +2306,7 @@
           "precio_mostrar": "S/ 18.00",
           "hora": "08:04",
           "fecha": "24/12/2026",
-          "hora_mostrar": "Hoy 08:04"
+          "hora_mostrar": "Ayer 08:04"
         },
         {
           "especie_mostrar": "Sierra (Mediano)",
@@ -3187,7 +2318,7 @@
           "precio_mostrar": "S/ 7.00",
           "hora": "08:03",
           "fecha": "24/12/2026",
-          "hora_mostrar": "Hoy 08:03"
+          "hora_mostrar": "Ayer 08:03"
         },
         {
           "especie_mostrar": "Tiburón martillo (Mediano)",
@@ -3199,7 +2330,7 @@
           "precio_mostrar": "S/ 8.00",
           "hora": "08:02",
           "fecha": "24/12/2026",
-          "hora_mostrar": "Hoy 08:02"
+          "hora_mostrar": "Ayer 08:02"
         }
       ]
     },
@@ -3229,8 +2360,8 @@
       "region": "COSTA",
       "ultima_fecha_muestreo": "24/12/2026",
       "ultima_hora_muestreo": "07:50",
-      "estado_puerto": "Actualizado hasta hoy 24",
-      "estado_puerto_con_hora": "Actualizado hasta hoy 24 (07:50)",
+      "estado_puerto": "Actualizado hasta ayer 24",
+      "estado_puerto_con_hora": "Actualizado hasta ayer 24 (07:50)",
       "precios": [
         {
           "especie_mostrar": "Cachema",
@@ -3242,7 +2373,7 @@
           "precio_mostrar": "S/ 12.00",
           "hora": "07:50",
           "fecha": "24/12/2026",
-          "hora_mostrar": "Hoy 07:50"
+          "hora_mostrar": "Ayer 07:50"
         },
         {
           "especie_mostrar": "Coco",
@@ -3254,7 +2385,7 @@
           "precio_mostrar": "S/ 10.00",
           "hora": "07:49",
           "fecha": "24/12/2026",
-          "hora_mostrar": "Hoy 07:49"
+          "hora_mostrar": "Ayer 07:49"
         },
         {
           "especie_mostrar": "Bonito",
@@ -3266,19 +2397,7 @@
           "precio_mostrar": "S/ 4.00",
           "hora": "08:33",
           "fecha": "23/12/2026",
-          "hora_mostrar": "Ayer 08:33"
-        },
-        {
-          "especie_mostrar": "Lorna (Mediano)",
-          "especie_corta": "Lorna",
-          "nombre_cientifico": "Callaus deliciosa",
-          "sinonimos_busqueda": "Lorna, cholo, roncacho, losna",
-          "talla": "MEDIANO",
-          "precio": 6.0,
-          "precio_mostrar": "S/ 6.00",
-          "hora": "08:12",
-          "fecha": "22/12/2026",
-          "hora_mostrar": "22/12 08:12"
+          "hora_mostrar": "23/12 08:33"
         }
       ]
     },
