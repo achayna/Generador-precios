@@ -2,19 +2,19 @@
   "metadata": {
     "sistema_origen": "INFOMAR - Instituto del Mar del Perú (IMARPE)",
     "endpoint_principal": "https://infomar.imarpe.gob.pe/v2/api/especies-por-puertos",
-    "estado_actualizacion": "Actualizado hasta ayer 26",
-    "estado_actualizacion_con_hora": "Actualizado hasta ayer 26 (07:00)",
+    "estado_actualizacion": "Actualizado hasta el 26/12",
+    "estado_actualizacion_con_hora": "Actualizado hasta el 26/12 (07:00)",
     "ultima_fecha_datos": "26/12/2026",
     "ultima_hora_datos": "07:00",
-    "ultima_revision_sistema": "27/12/2026 21:35",
-    "generado_en_peru": "2026-12-27T21:35:26-05:00",
-    "generado_en_utc": "2026-12-28T02:35:26+00:00",
+    "ultima_revision_sistema": "28/12/2026 09:03",
+    "generado_en_peru": "2026-12-28T09:03:37-05:00",
+    "generado_en_utc": "2026-12-28T14:03:37+00:00",
     "moneda": "PEN",
     "simbolo_moneda": "S/",
     "unidad": "kg",
     "ventana_consulta": {
-      "fecha_desde": "2026-12-25",
-      "fecha_hasta": "2026-12-27",
+      "fecha_desde": "2026-12-26",
+      "fecha_hasta": "2026-12-28",
       "dias_ventana": 3
     },
     "regiones_incluidas": [
@@ -38,7 +38,7 @@
       "departamento": "ICA",
       "tiene_datos_recientes": true,
       "fecha_ultimo_muestreo": "2026-12-26",
-      "dias_antiguedad_min": 1,
+      "dias_antiguedad_min": 2,
       "total_especies_vigentes": 3,
       "especies": [
         {
@@ -57,7 +57,7 @@
           },
           "fecha_ultimo_registro": "2026-12-26",
           "hora_ultimo_registro": "07:00",
-          "dias_antiguedad": 1,
+          "dias_antiguedad": 2,
           "muestreos_ultimo_dia": 1,
           "historico_reciente": [
             {
@@ -84,7 +84,7 @@
           },
           "fecha_ultimo_registro": "2026-12-26",
           "hora_ultimo_registro": "07:00",
-          "dias_antiguedad": 1,
+          "dias_antiguedad": 2,
           "muestreos_ultimo_dia": 1,
           "historico_reciente": [
             {
@@ -111,7 +111,7 @@
           },
           "fecha_ultimo_registro": "2026-12-26",
           "hora_ultimo_registro": "07:00",
-          "dias_antiguedad": 1,
+          "dias_antiguedad": 2,
           "muestreos_ultimo_dia": 1,
           "historico_reciente": [
             {
