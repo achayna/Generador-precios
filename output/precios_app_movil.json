@@ -1,15 +1,15 @@
 {
-  "estado_actualizacion": "Actualizado hasta el 26/12",
-  "estado_actualizacion_con_hora": "Actualizado hasta el 26/12 (07:00)",
-  "actualizado_peru": "Actualizado hasta el 26/12",
-  "ultima_fecha_datos": "26/12/2026",
-  "ultima_hora_datos": "07:00",
-  "ultima_revision_sistema": "28/12/2026 23:31",
-  "actualizado_iso": "2026-12-28T23:31:19-05:00",
+  "estado_actualizacion": "Sin reportes recientes",
+  "estado_actualizacion_con_hora": "Sin reportes recientes",
+  "actualizado_peru": "Sin reportes recientes",
+  "ultima_fecha_datos": null,
+  "ultima_hora_datos": null,
+  "ultima_revision_sistema": "29/12/2026 08:26",
+  "actualizado_iso": "2026-12-29T08:26:32-05:00",
   "ventana_dias": 3,
   "total_puertos": 65,
-  "puertos_con_datos": 1,
-  "total_filas_precios": 3,
+  "puertos_con_datos": 0,
+  "total_filas_precios": 0,
   "puertos": {
     "ACAPULCO": {
       "nombre_puerto": "ACAPULCO",
@@ -565,48 +565,11 @@
       "nombre_puerto": "SAN ANDRES",
       "departamento": "ICA",
       "region": "COSTA",
-      "ultima_fecha_muestreo": "26/12/2026",
-      "ultima_hora_muestreo": "07:00",
-      "estado_puerto": "Actualizado hasta el 26/12",
-      "estado_puerto_con_hora": "Actualizado hasta el 26/12 (07:00)",
-      "precios": [
-        {
-          "especie_mostrar": "Cachema (Grande)",
-          "especie_corta": "Cachema",
-          "nombre_cientifico": "Cynoscion analis",
-          "sinonimos_busqueda": "Cachema, ayanque, ayangue",
-          "talla": "GRANDE",
-          "precio": 13.0,
-          "precio_mostrar": "S/ 13.00",
-          "hora": "07:00",
-          "fecha": "26/12/2026",
-          "hora_mostrar": "26/12 07:00"
-        },
-        {
-          "especie_mostrar": "Coco (Pequeño)",
-          "especie_corta": "Coco",
-          "nombre_cientifico": "Paralonchurus peruanus",
-          "sinonimos_busqueda": "Coco, suco, roncador, coco dorado, lambe coco, chula",
-          "talla": "PEQUEÑO",
-          "precio": 6.8,
-          "precio_mostrar": "S/ 6.80",
-          "hora": "07:00",
-          "fecha": "26/12/2026",
-          "hora_mostrar": "26/12 07:00"
-        },
-        {
-          "especie_mostrar": "Pámpano (Mediano)",
-          "especie_corta": "Pámpano",
-          "nombre_cientifico": "Trachinotus paitensis",
-          "sinonimos_busqueda": "Pámpano, pampanito, cometrapo, palometa",
-          "talla": "MEDIANO",
-          "precio": 18.0,
-          "precio_mostrar": "S/ 18.00",
-          "hora": "07:00",
-          "fecha": "26/12/2026",
-          "hora_mostrar": "26/12 07:00"
-        }
-      ]
+      "ultima_fecha_muestreo": null,
+      "ultima_hora_muestreo": null,
+      "estado_puerto": "Sin reportes recientes",
+      "estado_puerto_con_hora": "Sin reportes recientes",
+      "precios": []
     },
     "SAN JOSE": {
       "nombre_puerto": "SAN JOSE",
