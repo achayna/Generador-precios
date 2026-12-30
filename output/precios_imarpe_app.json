@@ -2,19 +2,19 @@
   "metadata": {
     "sistema_origen": "INFOMAR - Instituto del Mar del Perú (IMARPE)",
     "endpoint_principal": "https://infomar.imarpe.gob.pe/v2/api/especies-por-puertos",
-    "estado_actualizacion": "Actualizado hasta hoy 29",
-    "estado_actualizacion_con_hora": "Actualizado hasta hoy 29 (15:58)",
+    "estado_actualizacion": "Actualizado hasta ayer 29",
+    "estado_actualizacion_con_hora": "Actualizado hasta ayer 29 (15:58)",
     "ultima_fecha_datos": "29/12/2026",
     "ultima_hora_datos": "15:58",
-    "ultima_revision_sistema": "29/12/2026 22:12",
-    "generado_en_peru": "2026-12-29T22:12:11-05:00",
-    "generado_en_utc": "2026-12-30T03:12:11+00:00",
+    "ultima_revision_sistema": "30/12/2026 07:42",
+    "generado_en_peru": "2026-12-30T07:42:39-05:00",
+    "generado_en_utc": "2026-12-30T12:42:39+00:00",
     "moneda": "PEN",
     "simbolo_moneda": "S/",
     "unidad": "kg",
     "ventana_consulta": {
-      "fecha_desde": "2026-12-27",
-      "fecha_hasta": "2026-12-29",
+      "fecha_desde": "2026-12-28",
+      "fecha_hasta": "2026-12-30",
       "dias_ventana": 3
     },
     "regiones_incluidas": [
@@ -38,7 +38,7 @@
       "departamento": "ANCASH",
       "tiene_datos_recientes": true,
       "fecha_ultimo_muestreo": "2026-12-28",
-      "dias_antiguedad_min": 1,
+      "dias_antiguedad_min": 2,
       "total_especies_vigentes": 2,
       "especies": [
         {
@@ -57,7 +57,7 @@
           },
           "fecha_ultimo_registro": "2026-12-28",
           "hora_ultimo_registro": "09:00",
-          "dias_antiguedad": 1,
+          "dias_antiguedad": 2,
           "muestreos_ultimo_dia": 1,
           "historico_reciente": [
             {
@@ -85,7 +85,7 @@
           },
           "fecha_ultimo_registro": "2026-12-28",
           "hora_ultimo_registro": "09:00",
-          "dias_antiguedad": 1,
+          "dias_antiguedad": 2,
           "muestreos_ultimo_dia": 2,
           "historico_reciente": [
             {
@@ -111,7 +111,7 @@
       "departamento": "ANCASH",
       "tiene_datos_recientes": true,
       "fecha_ultimo_muestreo": "2026-12-29",
-      "dias_antiguedad_min": 0,
+      "dias_antiguedad_min": 1,
       "total_especies_vigentes": 18,
       "especies": [
         {
@@ -130,7 +130,7 @@
           },
           "fecha_ultimo_registro": "2026-12-29",
           "hora_ultimo_registro": "08:00",
-          "dias_antiguedad": 0,
+          "dias_antiguedad": 1,
           "muestreos_ultimo_dia": 1,
           "historico_reciente": [
             {
@@ -163,7 +163,7 @@
           },
           "fecha_ultimo_registro": "2026-12-29",
           "hora_ultimo_registro": "08:00",
-          "dias_antiguedad": 0,
+          "dias_antiguedad": 1,
           "muestreos_ultimo_dia": 1,
           "historico_reciente": [
             {
@@ -196,7 +196,7 @@
           },
           "fecha_ultimo_registro": "2026-12-29",
           "hora_ultimo_registro": "08:00",
-          "dias_antiguedad": 0,
+          "dias_antiguedad": 1,
           "muestreos_ultimo_dia": 1,
           "historico_reciente": [
             {
@@ -223,7 +223,7 @@
           },
           "fecha_ultimo_registro": "2026-12-29",
           "hora_ultimo_registro": "08:00",
-          "dias_antiguedad": 0,
+          "dias_antiguedad": 1,
           "muestreos_ultimo_dia": 1,
           "historico_reciente": [
             {
@@ -268,7 +268,7 @@
           },
           "fecha_ultimo_registro": "2026-12-29",
           "hora_ultimo_registro": "10:00",
-          "dias_antiguedad": 0,
+          "dias_antiguedad": 1,
           "muestreos_ultimo_dia": 1,
           "historico_reciente": [
             {
@@ -295,7 +295,7 @@
           },
           "fecha_ultimo_registro": "2026-12-29",
           "hora_ultimo_registro": "10:00",
-          "dias_antiguedad": 0,
+          "dias_antiguedad": 1,
           "muestreos_ultimo_dia": 1,
           "historico_reciente": [
             {
@@ -329,7 +329,7 @@
           },
           "fecha_ultimo_registro": "2026-12-29",
           "hora_ultimo_registro": "08:00",
-          "dias_antiguedad": 0,
+          "dias_antiguedad": 1,
           "muestreos_ultimo_dia": 2,
           "historico_reciente": [
             {
@@ -368,7 +368,7 @@
           },
           "fecha_ultimo_registro": "2026-12-29",
           "hora_ultimo_registro": "08:00",
-          "dias_antiguedad": 0,
+          "dias_antiguedad": 1,
           "muestreos_ultimo_dia": 1,
           "historico_reciente": [
             {
@@ -402,7 +402,7 @@
           },
           "fecha_ultimo_registro": "2026-12-29",
           "hora_ultimo_registro": "08:00",
-          "dias_antiguedad": 0,
+          "dias_antiguedad": 1,
           "muestreos_ultimo_dia": 2,
           "historico_reciente": [
             {
@@ -441,7 +441,7 @@
           },
           "fecha_ultimo_registro": "2026-12-29",
           "hora_ultimo_registro": "08:00",
-          "dias_antiguedad": 0,
+          "dias_antiguedad": 1,
           "muestreos_ultimo_dia": 1,
           "historico_reciente": [
             {
@@ -468,7 +468,7 @@
           },
           "fecha_ultimo_registro": "2026-12-29",
           "hora_ultimo_registro": "10:00",
-          "dias_antiguedad": 0,
+          "dias_antiguedad": 1,
           "muestreos_ultimo_dia": 1,
           "historico_reciente": [
             {
@@ -495,7 +495,7 @@
           },
           "fecha_ultimo_registro": "2026-12-29",
           "hora_ultimo_registro": "08:00",
-          "dias_antiguedad": 0,
+          "dias_antiguedad": 1,
           "muestreos_ultimo_dia": 1,
           "historico_reciente": [
             {
@@ -522,7 +522,7 @@
           },
           "fecha_ultimo_registro": "2026-12-29",
           "hora_ultimo_registro": "08:00",
-          "dias_antiguedad": 0,
+          "dias_antiguedad": 1,
           "muestreos_ultimo_dia": 1,
           "historico_reciente": [
             {
@@ -555,7 +555,7 @@
           },
           "fecha_ultimo_registro": "2026-12-28",
           "hora_ultimo_registro": "08:30",
-          "dias_antiguedad": 1,
+          "dias_antiguedad": 2,
           "muestreos_ultimo_dia": 1,
           "historico_reciente": [
             {
@@ -582,7 +582,7 @@
           },
           "fecha_ultimo_registro": "2026-12-28",
           "hora_ultimo_registro": "08:30",
-          "dias_antiguedad": 1,
+          "dias_antiguedad": 2,
           "muestreos_ultimo_dia": 1,
           "historico_reciente": [
             {
@@ -609,7 +609,7 @@
           },
           "fecha_ultimo_registro": "2026-12-28",
           "hora_ultimo_registro": "08:30",
-          "dias_antiguedad": 1,
+          "dias_antiguedad": 2,
           "muestreos_ultimo_dia": 1,
           "historico_reciente": [
             {
@@ -636,7 +636,7 @@
           },
           "fecha_ultimo_registro": "2026-12-28",
           "hora_ultimo_registro": "08:30",
-          "dias_antiguedad": 1,
+          "dias_antiguedad": 2,
           "muestreos_ultimo_dia": 1,
           "historico_reciente": [
             {
@@ -663,7 +663,7 @@
           },
           "fecha_ultimo_registro": "2026-12-28",
           "hora_ultimo_registro": "08:30",
-          "dias_antiguedad": 1,
+          "dias_antiguedad": 2,
           "muestreos_ultimo_dia": 1,
           "historico_reciente": [
             {
@@ -683,7 +683,7 @@
       "departamento": "ANCASH",
       "tiene_datos_recientes": true,
       "fecha_ultimo_muestreo": "2026-12-28",
-      "dias_antiguedad_min": 1,
+      "dias_antiguedad_min": 2,
       "total_especies_vigentes": 1,
       "especies": [
         {
@@ -702,7 +702,7 @@
           },
           "fecha_ultimo_registro": "2026-12-28",
           "hora_ultimo_registro": "16:00",
-          "dias_antiguedad": 1,
+          "dias_antiguedad": 2,
           "muestreos_ultimo_dia": 2,
           "historico_reciente": [
             {
@@ -728,7 +728,7 @@
       "departamento": "ANCASH",
       "tiene_datos_recientes": true,
       "fecha_ultimo_muestreo": "2026-12-28",
-      "dias_antiguedad_min": 1,
+      "dias_antiguedad_min": 2,
       "total_especies_vigentes": 4,
       "especies": [
         {
@@ -747,7 +747,7 @@
           },
           "fecha_ultimo_registro": "2026-12-28",
           "hora_ultimo_registro": "16:40",
-          "dias_antiguedad": 1,
+          "dias_antiguedad": 2,
           "muestreos_ultimo_dia": 1,
           "historico_reciente": [
             {
@@ -774,7 +774,7 @@
           },
           "fecha_ultimo_registro": "2026-12-28",
           "hora_ultimo_registro": "16:40",
-          "dias_antiguedad": 1,
+          "dias_antiguedad": 2,
           "muestreos_ultimo_dia": 1,
           "historico_reciente": [
             {
@@ -801,7 +801,7 @@
           },
           "fecha_ultimo_registro": "2026-12-28",
           "hora_ultimo_registro": "16:40",
-          "dias_antiguedad": 1,
+          "dias_antiguedad": 2,
           "muestreos_ultimo_dia": 1,
           "historico_reciente": [
             {
@@ -829,7 +829,7 @@
           },
           "fecha_ultimo_registro": "2026-12-28",
           "hora_ultimo_registro": "16:40",
-          "dias_antiguedad": 1,
+          "dias_antiguedad": 2,
           "muestreos_ultimo_dia": 2,
           "historico_reciente": [
             {
@@ -855,7 +855,7 @@
       "departamento": "ANCASH",
       "tiene_datos_recientes": true,
       "fecha_ultimo_muestreo": "2026-12-28",
-      "dias_antiguedad_min": 1,
+      "dias_antiguedad_min": 2,
       "total_especies_vigentes": 4,
       "especies": [
         {
@@ -875,7 +875,7 @@
           },
           "fecha_ultimo_registro": "2026-12-28",
           "hora_ultimo_registro": "13:00",
-          "dias_antiguedad": 1,
+          "dias_antiguedad": 2,
           "muestreos_ultimo_dia": 2,
           "historico_reciente": [
             {
@@ -908,7 +908,7 @@
           },
           "fecha_ultimo_registro": "2026-12-28",
           "hora_ultimo_registro": "13:00",
-          "dias_antiguedad": 1,
+          "dias_antiguedad": 2,
           "muestreos_ultimo_dia": 1,
           "historico_reciente": [
             {
@@ -935,7 +935,7 @@
           },
           "fecha_ultimo_registro": "2026-12-28",
           "hora_ultimo_registro": "13:00",
-          "dias_antiguedad": 1,
+          "dias_antiguedad": 2,
           "muestreos_ultimo_dia": 1,
           "historico_reciente": [
             {
@@ -962,7 +962,7 @@
           },
           "fecha_ultimo_registro": "2026-12-28",
           "hora_ultimo_registro": "13:00",
-          "dias_antiguedad": 1,
+          "dias_antiguedad": 2,
           "muestreos_ultimo_dia": 1,
           "historico_reciente": [
             {
@@ -982,7 +982,7 @@
       "departamento": "ANCASH",
       "tiene_datos_recientes": true,
       "fecha_ultimo_muestreo": "2026-12-28",
-      "dias_antiguedad_min": 1,
+      "dias_antiguedad_min": 2,
       "total_especies_vigentes": 4,
       "especies": [
         {
@@ -1001,7 +1001,7 @@
           },
           "fecha_ultimo_registro": "2026-12-28",
           "hora_ultimo_registro": "08:00",
-          "dias_antiguedad": 1,
+          "dias_antiguedad": 2,
           "muestreos_ultimo_dia": 1,
           "historico_reciente": [
             {
@@ -1029,7 +1029,7 @@
           },
           "fecha_ultimo_registro": "2026-12-28",
           "hora_ultimo_registro": "08:00",
-          "dias_antiguedad": 1,
+          "dias_antiguedad": 2,
           "muestreos_ultimo_dia": 2,
           "historico_reciente": [
             {
@@ -1062,7 +1062,7 @@
           },
           "fecha_ultimo_registro": "2026-12-28",
           "hora_ultimo_registro": "08:00",
-          "dias_antiguedad": 1,
+          "dias_antiguedad": 2,
           "muestreos_ultimo_dia": 1,
           "historico_reciente": [
             {
@@ -1091,7 +1091,7 @@
           },
           "fecha_ultimo_registro": "2026-12-28",
           "hora_ultimo_registro": "12:00",
-          "dias_antiguedad": 1,
+          "dias_antiguedad": 2,
           "muestreos_ultimo_dia": 3,
           "historico_reciente": [
             {
@@ -1123,7 +1123,7 @@
       "departamento": "ANCASH",
       "tiene_datos_recientes": true,
       "fecha_ultimo_muestreo": "2026-12-28",
-      "dias_antiguedad_min": 1,
+      "dias_antiguedad_min": 2,
       "total_especies_vigentes": 6,
       "especies": [
         {
@@ -1143,7 +1143,7 @@
           },
           "fecha_ultimo_registro": "2026-12-28",
           "hora_ultimo_registro": "08:00",
-          "dias_antiguedad": 1,
+          "dias_antiguedad": 2,
           "muestreos_ultimo_dia": 2,
           "historico_reciente": [
             {
@@ -1177,7 +1177,7 @@
           },
           "fecha_ultimo_registro": "2026-12-28",
           "hora_ultimo_registro": "08:00",
-          "dias_antiguedad": 1,
+          "dias_antiguedad": 2,
           "muestreos_ultimo_dia": 2,
           "historico_reciente": [
             {
@@ -1210,7 +1210,7 @@
           },
           "fecha_ultimo_registro": "2026-12-28",
           "hora_ultimo_registro": "08:00",
-          "dias_antiguedad": 1,
+          "dias_antiguedad": 2,
           "muestreos_ultimo_dia": 1,
           "historico_reciente": [
             {
@@ -1237,7 +1237,7 @@
           },
           "fecha_ultimo_registro": "2026-12-28",
           "hora_ultimo_registro": "08:00",
-          "dias_antiguedad": 1,
+          "dias_antiguedad": 2,
           "muestreos_ultimo_dia": 1,
           "historico_reciente": [
             {
@@ -1264,7 +1264,7 @@
           },
           "fecha_ultimo_registro": "2026-12-28",
           "hora_ultimo_registro": "08:00",
-          "dias_antiguedad": 1,
+          "dias_antiguedad": 2,
           "muestreos_ultimo_dia": 1,
           "historico_reciente": [
             {
@@ -1291,7 +1291,7 @@
           },
           "fecha_ultimo_registro": "2026-12-28",
           "hora_ultimo_registro": "08:00",
-          "dias_antiguedad": 1,
+          "dias_antiguedad": 2,
           "muestreos_ultimo_dia": 1,
           "historico_reciente": [
             {
@@ -1311,7 +1311,7 @@
       "departamento": "AREQUIPA",
       "tiene_datos_recientes": true,
       "fecha_ultimo_muestreo": "2026-12-28",
-      "dias_antiguedad_min": 1,
+      "dias_antiguedad_min": 2,
       "total_especies_vigentes": 3,
       "especies": [
         {
@@ -1331,7 +1331,7 @@
           },
           "fecha_ultimo_registro": "2026-12-28",
           "hora_ultimo_registro": "12:55",
-          "dias_antiguedad": 1,
+          "dias_antiguedad": 2,
           "muestreos_ultimo_dia": 2,
           "historico_reciente": [
             {
@@ -1364,7 +1364,7 @@
           },
           "fecha_ultimo_registro": "2026-12-28",
           "hora_ultimo_registro": "12:55",
-          "dias_antiguedad": 1,
+          "dias_antiguedad": 2,
           "muestreos_ultimo_dia": 1,
           "historico_reciente": [
             {
@@ -1391,7 +1391,7 @@
           },
           "fecha_ultimo_registro": "2026-12-28",
           "hora_ultimo_registro": "12:55",
-          "dias_antiguedad": 1,
+          "dias_antiguedad": 2,
           "muestreos_ultimo_dia": 1,
           "historico_reciente": [
             {
@@ -1411,7 +1411,7 @@
       "departamento": "AREQUIPA",
       "tiene_datos_recientes": true,
       "fecha_ultimo_muestreo": "2026-12-28",
-      "dias_antiguedad_min": 1,
+      "dias_antiguedad_min": 2,
       "total_especies_vigentes": 6,
       "especies": [
         {
@@ -1430,7 +1430,7 @@
           },
           "fecha_ultimo_registro": "2026-12-28",
           "hora_ultimo_registro": "17:46",
-          "dias_antiguedad": 1,
+          "dias_antiguedad": 2,
           "muestreos_ultimo_dia": 1,
           "historico_reciente": [
             {
@@ -1457,7 +1457,7 @@
           },
           "fecha_ultimo_registro": "2026-12-28",
           "hora_ultimo_registro": "17:46",
-          "dias_antiguedad": 1,
+          "dias_antiguedad": 2,
           "muestreos_ultimo_dia": 2,
           "historico_reciente": [
             {
@@ -1491,7 +1491,7 @@
           },
           "fecha_ultimo_registro": "2026-12-28",
           "hora_ultimo_registro": "12:41",
-          "dias_antiguedad": 1,
+          "dias_antiguedad": 2,
           "muestreos_ultimo_dia": 2,
           "historico_reciente": [
             {
@@ -1524,7 +1524,7 @@
           },
           "fecha_ultimo_registro": "2026-12-28",
           "hora_ultimo_registro": "17:46",
-          "dias_antiguedad": 1,
+          "dias_antiguedad": 2,
           "muestreos_ultimo_dia": 2,
           "historico_reciente": [
             {
@@ -1557,7 +1557,7 @@
           },
           "fecha_ultimo_registro": "2026-12-28",
           "hora_ultimo_registro": "17:46",
-          "dias_antiguedad": 1,
+          "dias_antiguedad": 2,
           "muestreos_ultimo_dia": 2,
           "historico_reciente": [
             {
@@ -1590,7 +1590,7 @@
           },
           "fecha_ultimo_registro": "2026-12-28",
           "hora_ultimo_registro": "12:41",
-          "dias_antiguedad": 1,
+          "dias_antiguedad": 2,
           "muestreos_ultimo_dia": 1,
           "historico_reciente": [
             {
@@ -1610,7 +1610,7 @@
       "departamento": "AREQUIPA",
       "tiene_datos_recientes": true,
       "fecha_ultimo_muestreo": "2026-12-29",
-      "dias_antiguedad_min": 0,
+      "dias_antiguedad_min": 1,
       "total_especies_vigentes": 1,
       "especies": [
         {
@@ -1629,7 +1629,7 @@
           },
           "fecha_ultimo_registro": "2026-12-29",
           "hora_ultimo_registro": "12:23",
-          "dias_antiguedad": 0,
+          "dias_antiguedad": 1,
           "muestreos_ultimo_dia": 1,
           "historico_reciente": [
             {
@@ -1655,7 +1655,7 @@
       "departamento": "AREQUIPA",
       "tiene_datos_recientes": true,
       "fecha_ultimo_muestreo": "2026-12-29",
-      "dias_antiguedad_min": 0,
+      "dias_antiguedad_min": 1,
       "total_especies_vigentes": 1,
       "especies": [
         {
@@ -1674,7 +1674,7 @@
           },
           "fecha_ultimo_registro": "2026-12-29",
           "hora_ultimo_registro": "08:00",
-          "dias_antiguedad": 0,
+          "dias_antiguedad": 1,
           "muestreos_ultimo_dia": 1,
           "historico_reciente": [
             {
@@ -1694,7 +1694,7 @@
       "departamento": "AREQUIPA",
       "tiene_datos_recientes": true,
       "fecha_ultimo_muestreo": "2026-12-28",
-      "dias_antiguedad_min": 1,
+      "dias_antiguedad_min": 2,
       "total_especies_vigentes": 3,
       "especies": [
         {
@@ -1713,7 +1713,7 @@
           },
           "fecha_ultimo_registro": "2026-12-28",
           "hora_ultimo_registro": "12:59",
-          "dias_antiguedad": 1,
+          "dias_antiguedad": 2,
           "muestreos_ultimo_dia": 1,
           "historico_reciente": [
             {
@@ -1740,7 +1740,7 @@
           },
           "fecha_ultimo_registro": "2026-12-28",
           "hora_ultimo_registro": "12:59",
-          "dias_antiguedad": 1,
+          "dias_antiguedad": 2,
           "muestreos_ultimo_dia": 1,
           "historico_reciente": [
             {
@@ -1767,7 +1767,7 @@
           },
           "fecha_ultimo_registro": "2026-12-28",
           "hora_ultimo_registro": "12:59",
-          "dias_antiguedad": 1,
+          "dias_antiguedad": 2,
           "muestreos_ultimo_dia": 1,
           "historico_reciente": [
             {
@@ -1787,7 +1787,7 @@
       "departamento": "CALLAO",
       "tiene_datos_recientes": true,
       "fecha_ultimo_muestreo": "2026-12-28",
-      "dias_antiguedad_min": 1,
+      "dias_antiguedad_min": 2,
       "total_especies_vigentes": 15,
       "especies": [
         {
@@ -1806,7 +1806,7 @@
           },
           "fecha_ultimo_registro": "2026-12-28",
           "hora_ultimo_registro": "08:00",
-          "dias_antiguedad": 1,
+          "dias_antiguedad": 2,
           "muestreos_ultimo_dia": 1,
           "historico_reciente": [
             {
@@ -1833,7 +1833,7 @@
           },
           "fecha_ultimo_registro": "2026-12-28",
           "hora_ultimo_registro": "16:00",
-          "dias_antiguedad": 1,
+          "dias_antiguedad": 2,
           "muestreos_ultimo_dia": 1,
           "historico_reciente": [
             {
@@ -1861,7 +1861,7 @@
           },
           "fecha_ultimo_registro": "2026-12-28",
           "hora_ultimo_registro": "16:00",
-          "dias_antiguedad": 1,
+          "dias_antiguedad": 2,
           "muestreos_ultimo_dia": 2,
           "historico_reciente": [
             {
@@ -1894,7 +1894,7 @@
           },
           "fecha_ultimo_registro": "2026-12-28",
           "hora_ultimo_registro": "16:00",
-          "dias_antiguedad": 1,
+          "dias_antiguedad": 2,
           "muestreos_ultimo_dia": 2,
           "historico_reciente": [
             {
@@ -1927,7 +1927,7 @@
           },
           "fecha_ultimo_registro": "2026-12-28",
           "hora_ultimo_registro": "16:00",
-          "dias_antiguedad": 1,
+          "dias_antiguedad": 2,
           "muestreos_ultimo_dia": 1,
           "historico_reciente": [
             {
@@ -1955,7 +1955,7 @@
           },
           "fecha_ultimo_registro": "2026-12-28",
           "hora_ultimo_registro": "16:00",
-          "dias_antiguedad": 1,
+          "dias_antiguedad": 2,
           "muestreos_ultimo_dia": 4,
           "historico_reciente": [
             {
@@ -2001,7 +2001,7 @@
           },
           "fecha_ultimo_registro": "2026-12-28",
           "hora_ultimo_registro": "16:00",
-          "dias_antiguedad": 1,
+          "dias_antiguedad": 2,
           "muestreos_ultimo_dia": 2,
           "historico_reciente": [
             {
@@ -2034,7 +2034,7 @@
           },
           "fecha_ultimo_registro": "2026-12-28",
           "hora_ultimo_registro": "16:00",
-          "dias_antiguedad": 1,
+          "dias_antiguedad": 2,
           "muestreos_ultimo_dia": 1,
           "historico_reciente": [
             {
@@ -2061,7 +2061,7 @@
           },
           "fecha_ultimo_registro": "2026-12-28",
           "hora_ultimo_registro": "08:00",
-          "dias_antiguedad": 1,
+          "dias_antiguedad": 2,
           "muestreos_ultimo_dia": 1,
           "historico_reciente": [
             {
@@ -2088,7 +2088,7 @@
           },
           "fecha_ultimo_registro": "2026-12-28",
           "hora_ultimo_registro": "08:00",
-          "dias_antiguedad": 1,
+          "dias_antiguedad": 2,
           "muestreos_ultimo_dia": 1,
           "historico_reciente": [
             {
@@ -2115,7 +2115,7 @@
           },
           "fecha_ultimo_registro": "2026-12-28",
           "hora_ultimo_registro": "16:00",
-          "dias_antiguedad": 1,
+          "dias_antiguedad": 2,
           "muestreos_ultimo_dia": 1,
           "historico_reciente": [
             {
@@ -2143,7 +2143,7 @@
           },
           "fecha_ultimo_registro": "2026-12-28",
           "hora_ultimo_registro": "08:00",
-          "dias_antiguedad": 1,
+          "dias_antiguedad": 2,
           "muestreos_ultimo_dia": 2,
           "historico_reciente": [
             {
@@ -2177,7 +2177,7 @@
           },
           "fecha_ultimo_registro": "2026-12-28",
           "hora_ultimo_registro": "16:00",
-          "dias_antiguedad": 1,
+          "dias_antiguedad": 2,
           "muestreos_ultimo_dia": 2,
           "historico_reciente": [
             {
@@ -2211,7 +2211,7 @@
           },
           "fecha_ultimo_registro": "2026-12-28",
           "hora_ultimo_registro": "16:00",
-          "dias_antiguedad": 1,
+          "dias_antiguedad": 2,
           "muestreos_ultimo_dia": 3,
           "historico_reciente": [
             {
@@ -2251,7 +2251,7 @@
           },
           "fecha_ultimo_registro": "2026-12-28",
           "hora_ultimo_registro": "16:00",
-          "dias_antiguedad": 1,
+          "dias_antiguedad": 2,
           "muestreos_ultimo_dia": 2,
           "historico_reciente": [
             {
@@ -2277,7 +2277,7 @@
       "departamento": "ICA",
       "tiene_datos_recientes": true,
       "fecha_ultimo_muestreo": "2026-12-28",
-      "dias_antiguedad_min": 1,
+      "dias_antiguedad_min": 2,
       "total_especies_vigentes": 9,
       "especies": [
         {
@@ -2296,7 +2296,7 @@
           },
           "fecha_ultimo_registro": "2026-12-28",
           "hora_ultimo_registro": "07:00",
-          "dias_antiguedad": 1,
+          "dias_antiguedad": 2,
           "muestreos_ultimo_dia": 1,
           "historico_reciente": [
             {
@@ -2323,7 +2323,7 @@
           },
           "fecha_ultimo_registro": "2026-12-28",
           "hora_ultimo_registro": "07:00",
-          "dias_antiguedad": 1,
+          "dias_antiguedad": 2,
           "muestreos_ultimo_dia": 1,
           "historico_reciente": [
             {
@@ -2350,7 +2350,7 @@
           },
           "fecha_ultimo_registro": "2026-12-28",
           "hora_ultimo_registro": "16:00",
-          "dias_antiguedad": 1,
+          "dias_antiguedad": 2,
           "muestreos_ultimo_dia": 1,
           "historico_reciente": [
             {
@@ -2377,7 +2377,7 @@
           },
           "fecha_ultimo_registro": "2026-12-28",
           "hora_ultimo_registro": "07:00",
-          "dias_antiguedad": 1,
+          "dias_antiguedad": 2,
           "muestreos_ultimo_dia": 1,
           "historico_reciente": [
             {
@@ -2404,7 +2404,7 @@
           },
           "fecha_ultimo_registro": "2026-12-28",
           "hora_ultimo_registro": "16:00",
-          "dias_antiguedad": 1,
+          "dias_antiguedad": 2,
           "muestreos_ultimo_dia": 1,
           "historico_reciente": [
             {
@@ -2431,7 +2431,7 @@
           },
           "fecha_ultimo_registro": "2026-12-28",
           "hora_ultimo_registro": "07:00",
-          "dias_antiguedad": 1,
+          "dias_antiguedad": 2,
           "muestreos_ultimo_dia": 1,
           "historico_reciente": [
             {
@@ -2458,7 +2458,7 @@
           },
           "fecha_ultimo_registro": "2026-12-28",
           "hora_ultimo_registro": "07:30",
-          "dias_antiguedad": 1,
+          "dias_antiguedad": 2,
           "muestreos_ultimo_dia": 1,
           "historico_reciente": [
             {
@@ -2485,7 +2485,7 @@
           },
           "fecha_ultimo_registro": "2026-12-28",
           "hora_ultimo_registro": "15:18",
-          "dias_antiguedad": 1,
+          "dias_antiguedad": 2,
           "muestreos_ultimo_dia": 1,
           "historico_reciente": [
             {
@@ -2512,7 +2512,7 @@
           },
           "fecha_ultimo_registro": "2026-12-28",
           "hora_ultimo_registro": "16:00",
-          "dias_antiguedad": 1,
+          "dias_antiguedad": 2,
           "muestreos_ultimo_dia": 1,
           "historico_reciente": [
             {
@@ -2532,7 +2532,7 @@
       "departamento": "LAMBAYEQUE",
       "tiene_datos_recientes": true,
       "fecha_ultimo_muestreo": "2026-12-29",
-      "dias_antiguedad_min": 0,
+      "dias_antiguedad_min": 1,
       "total_especies_vigentes": 9,
       "especies": [
         {
@@ -2551,7 +2551,7 @@
           },
           "fecha_ultimo_registro": "2026-12-29",
           "hora_ultimo_registro": "13:47",
-          "dias_antiguedad": 0,
+          "dias_antiguedad": 1,
           "muestreos_ultimo_dia": 1,
           "historico_reciente": [
             {
@@ -2585,7 +2585,7 @@
           },
           "fecha_ultimo_registro": "2026-12-29",
           "hora_ultimo_registro": "13:52",
-          "dias_antiguedad": 0,
+          "dias_antiguedad": 1,
           "muestreos_ultimo_dia": 2,
           "historico_reciente": [
             {
@@ -2636,7 +2636,7 @@
           },
           "fecha_ultimo_registro": "2026-12-29",
           "hora_ultimo_registro": "13:52",
-          "dias_antiguedad": 0,
+          "dias_antiguedad": 1,
           "muestreos_ultimo_dia": 1,
           "historico_reciente": [
             {
@@ -2669,7 +2669,7 @@
           },
           "fecha_ultimo_registro": "2026-12-29",
           "hora_ultimo_registro": "13:47",
-          "dias_antiguedad": 0,
+          "dias_antiguedad": 1,
           "muestreos_ultimo_dia": 1,
           "historico_reciente": [
             {
@@ -2696,7 +2696,7 @@
           },
           "fecha_ultimo_registro": "2026-12-29",
           "hora_ultimo_registro": "13:46",
-          "dias_antiguedad": 0,
+          "dias_antiguedad": 1,
           "muestreos_ultimo_dia": 1,
           "historico_reciente": [
             {
@@ -2729,7 +2729,7 @@
           },
           "fecha_ultimo_registro": "2026-12-29",
           "hora_ultimo_registro": "13:29",
-          "dias_antiguedad": 0,
+          "dias_antiguedad": 1,
           "muestreos_ultimo_dia": 1,
           "historico_reciente": [
             {
@@ -2762,7 +2762,7 @@
           },
           "fecha_ultimo_registro": "2026-12-28",
           "hora_ultimo_registro": "13:29",
-          "dias_antiguedad": 1,
+          "dias_antiguedad": 2,
           "muestreos_ultimo_dia": 1,
           "historico_reciente": [
             {
@@ -2789,7 +2789,7 @@
           },
           "fecha_ultimo_registro": "2026-12-28",
           "hora_ultimo_registro": "13:29",
-          "dias_antiguedad": 1,
+          "dias_antiguedad": 2,
           "muestreos_ultimo_dia": 1,
           "historico_reciente": [
             {
@@ -2816,7 +2816,7 @@
           },
           "fecha_ultimo_registro": "2026-12-28",
           "hora_ultimo_registro": "13:29",
-          "dias_antiguedad": 1,
+          "dias_antiguedad": 2,
           "muestreos_ultimo_dia": 1,
           "historico_reciente": [
             {
@@ -2836,7 +2836,7 @@
       "departamento": "LIMA",
       "tiene_datos_recientes": true,
       "fecha_ultimo_muestreo": "2026-12-28",
-      "dias_antiguedad_min": 1,
+      "dias_antiguedad_min": 2,
       "total_especies_vigentes": 16,
       "especies": [
         {
@@ -2857,7 +2857,7 @@
           },
           "fecha_ultimo_registro": "2026-12-28",
           "hora_ultimo_registro": "17:30",
-          "dias_antiguedad": 1,
+          "dias_antiguedad": 2,
           "muestreos_ultimo_dia": 3,
           "historico_reciente": [
             {
@@ -2896,7 +2896,7 @@
           },
           "fecha_ultimo_registro": "2026-12-28",
           "hora_ultimo_registro": "08:00",
-          "dias_antiguedad": 1,
+          "dias_antiguedad": 2,
           "muestreos_ultimo_dia": 1,
           "historico_reciente": [
             {
@@ -2923,7 +2923,7 @@
           },
           "fecha_ultimo_registro": "2026-12-28",
           "hora_ultimo_registro": "08:00",
-          "dias_antiguedad": 1,
+          "dias_antiguedad": 2,
           "muestreos_ultimo_dia": 1,
           "historico_reciente": [
             {
@@ -2950,7 +2950,7 @@
           },
           "fecha_ultimo_registro": "2026-12-28",
           "hora_ultimo_registro": "08:00",
-          "dias_antiguedad": 1,
+          "dias_antiguedad": 2,
           "muestreos_ultimo_dia": 1,
           "historico_reciente": [
             {
@@ -2978,7 +2978,7 @@
           },
           "fecha_ultimo_registro": "2026-12-28",
           "hora_ultimo_registro": "17:30",
-          "dias_antiguedad": 1,
+          "dias_antiguedad": 2,
           "muestreos_ultimo_dia": 2,
           "historico_reciente": [
             {
@@ -3011,7 +3011,7 @@
           },
           "fecha_ultimo_registro": "2026-12-28",
           "hora_ultimo_registro": "17:30",
-          "dias_antiguedad": 1,
+          "dias_antiguedad": 2,
           "muestreos_ultimo_dia": 3,
           "historico_reciente": [
             {
@@ -3050,7 +3050,7 @@
           },
           "fecha_ultimo_registro": "2026-12-28",
           "hora_ultimo_registro": "17:30",
-          "dias_antiguedad": 1,
+          "dias_antiguedad": 2,
           "muestreos_ultimo_dia": 2,
           "historico_reciente": [
             {
@@ -3083,7 +3083,7 @@
           },
           "fecha_ultimo_registro": "2026-12-28",
           "hora_ultimo_registro": "08:00",
-          "dias_antiguedad": 1,
+          "dias_antiguedad": 2,
           "muestreos_ultimo_dia": 1,
           "historico_reciente": [
             {
@@ -3110,7 +3110,7 @@
           },
           "fecha_ultimo_registro": "2026-12-28",
           "hora_ultimo_registro": "17:30",
-          "dias_antiguedad": 1,
+          "dias_antiguedad": 2,
           "muestreos_ultimo_dia": 3,
           "historico_reciente": [
             {
@@ -3150,7 +3150,7 @@
           },
           "fecha_ultimo_registro": "2026-12-28",
           "hora_ultimo_registro": "17:30",
-          "dias_antiguedad": 1,
+          "dias_antiguedad": 2,
           "muestreos_ultimo_dia": 3,
           "historico_reciente": [
             {
@@ -3189,7 +3189,7 @@
           },
           "fecha_ultimo_registro": "2026-12-28",
           "hora_ultimo_registro": "16:00",
-          "dias_antiguedad": 1,
+          "dias_antiguedad": 2,
           "muestreos_ultimo_dia": 1,
           "historico_reciente": [
             {
@@ -3216,7 +3216,7 @@
           },
           "fecha_ultimo_registro": "2026-12-28",
           "hora_ultimo_registro": "08:00",
-          "dias_antiguedad": 1,
+          "dias_antiguedad": 2,
           "muestreos_ultimo_dia": 1,
           "historico_reciente": [
             {
@@ -3244,7 +3244,7 @@
           },
           "fecha_ultimo_registro": "2026-12-28",
           "hora_ultimo_registro": "08:00",
-          "dias_antiguedad": 1,
+          "dias_antiguedad": 2,
           "muestreos_ultimo_dia": 2,
           "historico_reciente": [
             {
@@ -3277,7 +3277,7 @@
           },
           "fecha_ultimo_registro": "2026-12-28",
           "hora_ultimo_registro": "08:00",
-          "dias_antiguedad": 1,
+          "dias_antiguedad": 2,
           "muestreos_ultimo_dia": 1,
           "historico_reciente": [
             {
@@ -3304,7 +3304,7 @@
           },
           "fecha_ultimo_registro": "2026-12-28",
           "hora_ultimo_registro": "17:30",
-          "dias_antiguedad": 1,
+          "dias_antiguedad": 2,
           "muestreos_ultimo_dia": 2,
           "historico_reciente": [
             {
@@ -3337,7 +3337,7 @@
           },
           "fecha_ultimo_registro": "2026-12-28",
           "hora_ultimo_registro": "08:00",
-          "dias_antiguedad": 1,
+          "dias_antiguedad": 2,
           "muestreos_ultimo_dia": 1,
           "historico_reciente": [
             {
@@ -3357,7 +3357,7 @@
       "departamento": "LIMA",
       "tiene_datos_recientes": true,
       "fecha_ultimo_muestreo": "2026-12-29",
-      "dias_antiguedad_min": 0,
+      "dias_antiguedad_min": 1,
       "total_especies_vigentes": 1,
       "especies": [
         {
@@ -3376,7 +3376,7 @@
           },
           "fecha_ultimo_registro": "2026-12-29",
           "hora_ultimo_registro": "12:10",
-          "dias_antiguedad": 0,
+          "dias_antiguedad": 1,
           "muestreos_ultimo_dia": 1,
           "historico_reciente": [
             {
@@ -3402,7 +3402,7 @@
       "departamento": "LIMA",
       "tiene_datos_recientes": true,
       "fecha_ultimo_muestreo": "2026-12-29",
-      "dias_antiguedad_min": 0,
+      "dias_antiguedad_min": 1,
       "total_especies_vigentes": 6,
       "especies": [
         {
@@ -3421,7 +3421,7 @@
           },
           "fecha_ultimo_registro": "2026-12-29",
           "hora_ultimo_registro": "08:13",
-          "dias_antiguedad": 0,
+          "dias_antiguedad": 1,
           "muestreos_ultimo_dia": 1,
           "historico_reciente": [
             {
@@ -3454,7 +3454,7 @@
           },
           "fecha_ultimo_registro": "2026-12-29",
           "hora_ultimo_registro": "08:14",
-          "dias_antiguedad": 0,
+          "dias_antiguedad": 1,
           "muestreos_ultimo_dia": 1,
           "historico_reciente": [
             {
@@ -3487,7 +3487,7 @@
           },
           "fecha_ultimo_registro": "2026-12-29",
           "hora_ultimo_registro": "08:15",
-          "dias_antiguedad": 0,
+          "dias_antiguedad": 1,
           "muestreos_ultimo_dia": 1,
           "historico_reciente": [
             {
@@ -3514,7 +3514,7 @@
           },
           "fecha_ultimo_registro": "2026-12-29",
           "hora_ultimo_registro": "08:14",
-          "dias_antiguedad": 0,
+          "dias_antiguedad": 1,
           "muestreos_ultimo_dia": 1,
           "historico_reciente": [
             {
@@ -3541,7 +3541,7 @@
           },
           "fecha_ultimo_registro": "2026-12-29",
           "hora_ultimo_registro": "08:14",
-          "dias_antiguedad": 0,
+          "dias_antiguedad": 1,
           "muestreos_ultimo_dia": 1,
           "historico_reciente": [
             {
@@ -3574,7 +3574,7 @@
           },
           "fecha_ultimo_registro": "2026-12-28",
           "hora_ultimo_registro": "08:03",
-          "dias_antiguedad": 1,
+          "dias_antiguedad": 2,
           "muestreos_ultimo_dia": 1,
           "historico_reciente": [
             {
@@ -3594,7 +3594,7 @@
       "departamento": "LIMA",
       "tiene_datos_recientes": true,
       "fecha_ultimo_muestreo": "2026-12-28",
-      "dias_antiguedad_min": 1,
+      "dias_antiguedad_min": 2,
       "total_especies_vigentes": 12,
       "especies": [
         {
@@ -3613,7 +3613,7 @@
           },
           "fecha_ultimo_registro": "2026-12-28",
           "hora_ultimo_registro": "16:00",
-          "dias_antiguedad": 1,
+          "dias_antiguedad": 2,
           "muestreos_ultimo_dia": 1,
           "historico_reciente": [
             {
@@ -3640,7 +3640,7 @@
           },
           "fecha_ultimo_registro": "2026-12-28",
           "hora_ultimo_registro": "16:00",
-          "dias_antiguedad": 1,
+          "dias_antiguedad": 2,
           "muestreos_ultimo_dia": 2,
           "historico_reciente": [
             {
@@ -3673,7 +3673,7 @@
           },
           "fecha_ultimo_registro": "2026-12-28",
           "hora_ultimo_registro": "16:00",
-          "dias_antiguedad": 1,
+          "dias_antiguedad": 2,
           "muestreos_ultimo_dia": 2,
           "historico_reciente": [
             {
@@ -3708,7 +3708,7 @@
           },
           "fecha_ultimo_registro": "2026-12-28",
           "hora_ultimo_registro": "16:00",
-          "dias_antiguedad": 1,
+          "dias_antiguedad": 2,
           "muestreos_ultimo_dia": 3,
           "historico_reciente": [
             {
@@ -3747,7 +3747,7 @@
           },
           "fecha_ultimo_registro": "2026-12-28",
           "hora_ultimo_registro": "16:00",
-          "dias_antiguedad": 1,
+          "dias_antiguedad": 2,
           "muestreos_ultimo_dia": 2,
           "historico_reciente": [
             {
@@ -3780,7 +3780,7 @@
           },
           "fecha_ultimo_registro": "2026-12-28",
           "hora_ultimo_registro": "08:00",
-          "dias_antiguedad": 1,
+          "dias_antiguedad": 2,
           "muestreos_ultimo_dia": 1,
           "historico_reciente": [
             {
@@ -3808,7 +3808,7 @@
           },
           "fecha_ultimo_registro": "2026-12-28",
           "hora_ultimo_registro": "16:00",
-          "dias_antiguedad": 1,
+          "dias_antiguedad": 2,
           "muestreos_ultimo_dia": 2,
           "historico_reciente": [
             {
@@ -3841,7 +3841,7 @@
           },
           "fecha_ultimo_registro": "2026-12-28",
           "hora_ultimo_registro": "16:00",
-          "dias_antiguedad": 1,
+          "dias_antiguedad": 2,
           "muestreos_ultimo_dia": 1,
           "historico_reciente": [
             {
@@ -3868,7 +3868,7 @@
           },
           "fecha_ultimo_registro": "2026-12-28",
           "hora_ultimo_registro": "08:00",
-          "dias_antiguedad": 1,
+          "dias_antiguedad": 2,
           "muestreos_ultimo_dia": 1,
           "historico_reciente": [
             {
@@ -3895,7 +3895,7 @@
           },
           "fecha_ultimo_registro": "2026-12-28",
           "hora_ultimo_registro": "16:00",
-          "dias_antiguedad": 1,
+          "dias_antiguedad": 2,
           "muestreos_ultimo_dia": 2,
           "historico_reciente": [
             {
@@ -3928,7 +3928,7 @@
           },
           "fecha_ultimo_registro": "2026-12-28",
           "hora_ultimo_registro": "08:00",
-          "dias_antiguedad": 1,
+          "dias_antiguedad": 2,
           "muestreos_ultimo_dia": 1,
           "historico_reciente": [
             {
@@ -3955,7 +3955,7 @@
           },
           "fecha_ultimo_registro": "2026-12-28",
           "hora_ultimo_registro": "08:00",
-          "dias_antiguedad": 1,
+          "dias_antiguedad": 2,
           "muestreos_ultimo_dia": 1,
           "historico_reciente": [
             {
@@ -3975,7 +3975,7 @@
       "departamento": "LIMA",
       "tiene_datos_recientes": true,
       "fecha_ultimo_muestreo": "2026-12-29",
-      "dias_antiguedad_min": 0,
+      "dias_antiguedad_min": 1,
       "total_especies_vigentes": 9,
       "especies": [
         {
@@ -3994,7 +3994,7 @@
           },
           "fecha_ultimo_registro": "2026-12-29",
           "hora_ultimo_registro": "08:16",
-          "dias_antiguedad": 0,
+          "dias_antiguedad": 1,
           "muestreos_ultimo_dia": 1,
           "historico_reciente": [
             {
@@ -4027,7 +4027,7 @@
           },
           "fecha_ultimo_registro": "2026-12-29",
           "hora_ultimo_registro": "08:17",
-          "dias_antiguedad": 0,
+          "dias_antiguedad": 1,
           "muestreos_ultimo_dia": 1,
           "historico_reciente": [
             {
@@ -4060,7 +4060,7 @@
           },
           "fecha_ultimo_registro": "2026-12-29",
           "hora_ultimo_registro": "08:16",
-          "dias_antiguedad": 0,
+          "dias_antiguedad": 1,
           "muestreos_ultimo_dia": 1,
           "historico_reciente": [
             {
@@ -4093,7 +4093,7 @@
           },
           "fecha_ultimo_registro": "2026-12-29",
           "hora_ultimo_registro": "08:17",
-          "dias_antiguedad": 0,
+          "dias_antiguedad": 1,
           "muestreos_ultimo_dia": 1,
           "historico_reciente": [
             {
@@ -4126,7 +4126,7 @@
           },
           "fecha_ultimo_registro": "2026-12-28",
           "hora_ultimo_registro": "08:08",
-          "dias_antiguedad": 1,
+          "dias_antiguedad": 2,
           "muestreos_ultimo_dia": 1,
           "historico_reciente": [
             {
@@ -4153,7 +4153,7 @@
           },
           "fecha_ultimo_registro": "2026-12-28",
           "hora_ultimo_registro": "17:33",
-          "dias_antiguedad": 1,
+          "dias_antiguedad": 2,
           "muestreos_ultimo_dia": 1,
           "historico_reciente": [
             {
@@ -4180,7 +4180,7 @@
           },
           "fecha_ultimo_registro": "2026-12-28",
           "hora_ultimo_registro": "08:08",
-          "dias_antiguedad": 1,
+          "dias_antiguedad": 2,
           "muestreos_ultimo_dia": 1,
           "historico_reciente": [
             {
@@ -4207,7 +4207,7 @@
           },
           "fecha_ultimo_registro": "2026-12-28",
           "hora_ultimo_registro": "08:08",
-          "dias_antiguedad": 1,
+          "dias_antiguedad": 2,
           "muestreos_ultimo_dia": 1,
           "historico_reciente": [
             {
@@ -4234,7 +4234,7 @@
           },
           "fecha_ultimo_registro": "2026-12-28",
           "hora_ultimo_registro": "17:32",
-          "dias_antiguedad": 1,
+          "dias_antiguedad": 2,
           "muestreos_ultimo_dia": 1,
           "historico_reciente": [
             {
@@ -4254,7 +4254,7 @@
       "departamento": "LIMA",
       "tiene_datos_recientes": true,
       "fecha_ultimo_muestreo": "2026-12-28",
-      "dias_antiguedad_min": 1,
+      "dias_antiguedad_min": 2,
       "total_especies_vigentes": 1,
       "especies": [
         {
@@ -4273,7 +4273,7 @@
           },
           "fecha_ultimo_registro": "2026-12-28",
           "hora_ultimo_registro": "16:00",
-          "dias_antiguedad": 1,
+          "dias_antiguedad": 2,
           "muestreos_ultimo_dia": 2,
           "historico_reciente": [
             {
@@ -4299,7 +4299,7 @@
       "departamento": "LIMA",
       "tiene_datos_recientes": true,
       "fecha_ultimo_muestreo": "2026-12-29",
-      "dias_antiguedad_min": 0,
+      "dias_antiguedad_min": 1,
       "total_especies_vigentes": 8,
       "especies": [
         {
@@ -4318,7 +4318,7 @@
           },
           "fecha_ultimo_registro": "2026-12-29",
           "hora_ultimo_registro": "08:08",
-          "dias_antiguedad": 0,
+          "dias_antiguedad": 1,
           "muestreos_ultimo_dia": 1,
           "historico_reciente": [
             {
@@ -4351,7 +4351,7 @@
           },
           "fecha_ultimo_registro": "2026-12-29",
           "hora_ultimo_registro": "08:12",
-          "dias_antiguedad": 0,
+          "dias_antiguedad": 1,
           "muestreos_ultimo_dia": 1,
           "historico_reciente": [
             {
@@ -4378,7 +4378,7 @@
           },
           "fecha_ultimo_registro": "2026-12-29",
           "hora_ultimo_registro": "08:11",
-          "dias_antiguedad": 0,
+          "dias_antiguedad": 1,
           "muestreos_ultimo_dia": 1,
           "historico_reciente": [
             {
@@ -4405,7 +4405,7 @@
           },
           "fecha_ultimo_registro": "2026-12-29",
           "hora_ultimo_registro": "08:08",
-          "dias_antiguedad": 0,
+          "dias_antiguedad": 1,
           "muestreos_ultimo_dia": 1,
           "historico_reciente": [
             {
@@ -4432,7 +4432,7 @@
           },
           "fecha_ultimo_registro": "2026-12-29",
           "hora_ultimo_registro": "08:12",
-          "dias_antiguedad": 0,
+          "dias_antiguedad": 1,
           "muestreos_ultimo_dia": 1,
           "historico_reciente": [
             {
@@ -4459,7 +4459,7 @@
           },
           "fecha_ultimo_registro": "2026-12-29",
           "hora_ultimo_registro": "08:09",
-          "dias_antiguedad": 0,
+          "dias_antiguedad": 1,
           "muestreos_ultimo_dia": 1,
           "historico_reciente": [
             {
@@ -4486,7 +4486,7 @@
           },
           "fecha_ultimo_registro": "2026-12-29",
           "hora_ultimo_registro": "08:10",
-          "dias_antiguedad": 0,
+          "dias_antiguedad": 1,
           "muestreos_ultimo_dia": 1,
           "historico_reciente": [
             {
@@ -4519,7 +4519,7 @@
           },
           "fecha_ultimo_registro": "2026-12-29",
           "hora_ultimo_registro": "08:09",
-          "dias_antiguedad": 0,
+          "dias_antiguedad": 1,
           "muestreos_ultimo_dia": 1,
           "historico_reciente": [
             {
@@ -4545,7 +4545,7 @@
       "departamento": "LIMA",
       "tiene_datos_recientes": true,
       "fecha_ultimo_muestreo": "2026-12-29",
-      "dias_antiguedad_min": 0,
+      "dias_antiguedad_min": 1,
       "total_especies_vigentes": 2,
       "especies": [
         {
@@ -4564,7 +4564,7 @@
           },
           "fecha_ultimo_registro": "2026-12-29",
           "hora_ultimo_registro": "08:47",
-          "dias_antiguedad": 0,
+          "dias_antiguedad": 1,
           "muestreos_ultimo_dia": 1,
           "historico_reciente": [
             {
@@ -4591,7 +4591,7 @@
           },
           "fecha_ultimo_registro": "2026-12-28",
           "hora_ultimo_registro": "08:05",
-          "dias_antiguedad": 1,
+          "dias_antiguedad": 2,
           "muestreos_ultimo_dia": 1,
           "historico_reciente": [
             {
@@ -4611,7 +4611,7 @@
       "departamento": "MOQUEGUA",
       "tiene_datos_recientes": true,
       "fecha_ultimo_muestreo": "2026-12-28",
-      "dias_antiguedad_min": 1,
+      "dias_antiguedad_min": 2,
       "total_especies_vigentes": 13,
       "especies": [
         {
@@ -4630,7 +4630,7 @@
           },
           "fecha_ultimo_registro": "2026-12-28",
           "hora_ultimo_registro": "08:11",
-          "dias_antiguedad": 1,
+          "dias_antiguedad": 2,
           "muestreos_ultimo_dia": 1,
           "historico_reciente": [
             {
@@ -4657,7 +4657,7 @@
           },
           "fecha_ultimo_registro": "2026-12-28",
           "hora_ultimo_registro": "08:11",
-          "dias_antiguedad": 1,
+          "dias_antiguedad": 2,
           "muestreos_ultimo_dia": 1,
           "historico_reciente": [
             {
@@ -4684,7 +4684,7 @@
           },
           "fecha_ultimo_registro": "2026-12-28",
           "hora_ultimo_registro": "08:11",
-          "dias_antiguedad": 1,
+          "dias_antiguedad": 2,
           "muestreos_ultimo_dia": 1,
           "historico_reciente": [
             {
@@ -4711,7 +4711,7 @@
           },
           "fecha_ultimo_registro": "2026-12-28",
           "hora_ultimo_registro": "08:11",
-          "dias_antiguedad": 1,
+          "dias_antiguedad": 2,
           "muestreos_ultimo_dia": 1,
           "historico_reciente": [
             {
@@ -4738,7 +4738,7 @@
           },
           "fecha_ultimo_registro": "2026-12-28",
           "hora_ultimo_registro": "08:11",
-          "dias_antiguedad": 1,
+          "dias_antiguedad": 2,
           "muestreos_ultimo_dia": 1,
           "historico_reciente": [
             {
@@ -4765,7 +4765,7 @@
           },
           "fecha_ultimo_registro": "2026-12-28",
           "hora_ultimo_registro": "08:11",
-          "dias_antiguedad": 1,
+          "dias_antiguedad": 2,
           "muestreos_ultimo_dia": 1,
           "historico_reciente": [
             {
@@ -4792,7 +4792,7 @@
           },
           "fecha_ultimo_registro": "2026-12-28",
           "hora_ultimo_registro": "08:11",
-          "dias_antiguedad": 1,
+          "dias_antiguedad": 2,
           "muestreos_ultimo_dia": 1,
           "historico_reciente": [
             {
@@ -4819,7 +4819,7 @@
           },
           "fecha_ultimo_registro": "2026-12-28",
           "hora_ultimo_registro": "08:11",
-          "dias_antiguedad": 1,
+          "dias_antiguedad": 2,
           "muestreos_ultimo_dia": 1,
           "historico_reciente": [
             {
@@ -4846,7 +4846,7 @@
           },
           "fecha_ultimo_registro": "2026-12-28",
           "hora_ultimo_registro": "08:11",
-          "dias_antiguedad": 1,
+          "dias_antiguedad": 2,
           "muestreos_ultimo_dia": 1,
           "historico_reciente": [
             {
@@ -4873,7 +4873,7 @@
           },
           "fecha_ultimo_registro": "2026-12-28",
           "hora_ultimo_registro": "08:11",
-          "dias_antiguedad": 1,
+          "dias_antiguedad": 2,
           "muestreos_ultimo_dia": 1,
           "historico_reciente": [
             {
@@ -4900,7 +4900,7 @@
           },
           "fecha_ultimo_registro": "2026-12-28",
           "hora_ultimo_registro": "08:11",
-          "dias_antiguedad": 1,
+          "dias_antiguedad": 2,
           "muestreos_ultimo_dia": 1,
           "historico_reciente": [
             {
@@ -4927,7 +4927,7 @@
           },
           "fecha_ultimo_registro": "2026-12-28",
           "hora_ultimo_registro": "08:11",
-          "dias_antiguedad": 1,
+          "dias_antiguedad": 2,
           "muestreos_ultimo_dia": 1,
           "historico_reciente": [
             {
@@ -4954,7 +4954,7 @@
           },
           "fecha_ultimo_registro": "2026-12-28",
           "hora_ultimo_registro": "08:11",
-          "dias_antiguedad": 1,
+          "dias_antiguedad": 2,
           "muestreos_ultimo_dia": 1,
           "historico_reciente": [
             {
@@ -4974,7 +4974,7 @@
       "departamento": "TACNA",
       "tiene_datos_recientes": true,
       "fecha_ultimo_muestreo": "2026-12-28",
-      "dias_antiguedad_min": 1,
+      "dias_antiguedad_min": 2,
       "total_especies_vigentes": 2,
       "especies": [
         {
@@ -4993,7 +4993,7 @@
           },
           "fecha_ultimo_registro": "2026-12-28",
           "hora_ultimo_registro": "08:13",
-          "dias_antiguedad": 1,
+          "dias_antiguedad": 2,
           "muestreos_ultimo_dia": 1,
           "historico_reciente": [
             {
@@ -5020,7 +5020,7 @@
           },
           "fecha_ultimo_registro": "2026-12-28",
           "hora_ultimo_registro": "08:13",
-          "dias_antiguedad": 1,
+          "dias_antiguedad": 2,
           "muestreos_ultimo_dia": 1,
           "historico_reciente": [
             {
@@ -5040,7 +5040,7 @@
       "departamento": "TUMBES",
       "tiene_datos_recientes": true,
       "fecha_ultimo_muestreo": "2026-12-28",
-      "dias_antiguedad_min": 1,
+      "dias_antiguedad_min": 2,
       "total_especies_vigentes": 3,
       "especies": [
         {
@@ -5059,7 +5059,7 @@
           },
           "fecha_ultimo_registro": "2026-12-28",
           "hora_ultimo_registro": "12:00",
-          "dias_antiguedad": 1,
+          "dias_antiguedad": 2,
           "muestreos_ultimo_dia": 1,
           "historico_reciente": [
             {
@@ -5087,7 +5087,7 @@
           },
           "fecha_ultimo_registro": "2026-12-28",
           "hora_ultimo_registro": "12:49",
-          "dias_antiguedad": 1,
+          "dias_antiguedad": 2,
           "muestreos_ultimo_dia": 4,
           "historico_reciente": [
             {
@@ -5132,7 +5132,7 @@
           },
           "fecha_ultimo_registro": "2026-12-28",
           "hora_ultimo_registro": "12:00",
-          "dias_antiguedad": 1,
+          "dias_antiguedad": 2,
           "muestreos_ultimo_dia": 1,
           "historico_reciente": [
             {
@@ -5152,7 +5152,7 @@
       "departamento": "TUMBES",
       "tiene_datos_recientes": true,
       "fecha_ultimo_muestreo": "2026-12-29",
-      "dias_antiguedad_min": 0,
+      "dias_antiguedad_min": 1,
       "total_especies_vigentes": 3,
       "especies": [
         {
@@ -5171,7 +5171,7 @@
           },
           "fecha_ultimo_registro": "2026-12-29",
           "hora_ultimo_registro": "12:00",
-          "dias_antiguedad": 0,
+          "dias_antiguedad": 1,
           "muestreos_ultimo_dia": 1,
           "historico_reciente": [
             {
@@ -5198,7 +5198,7 @@
           },
           "fecha_ultimo_registro": "2026-12-29",
           "hora_ultimo_registro": "12:00",
-          "dias_antiguedad": 0,
+          "dias_antiguedad": 1,
           "muestreos_ultimo_dia": 1,
           "historico_reciente": [
             {
@@ -5225,7 +5225,7 @@
           },
           "fecha_ultimo_registro": "2026-12-28",
           "hora_ultimo_registro": "12:11",
-          "dias_antiguedad": 1,
+          "dias_antiguedad": 2,
           "muestreos_ultimo_dia": 1,
           "historico_reciente": [
             {
@@ -5245,7 +5245,7 @@
       "departamento": "TUMBES",
       "tiene_datos_recientes": true,
       "fecha_ultimo_muestreo": "2026-12-29",
-      "dias_antiguedad_min": 0,
+      "dias_antiguedad_min": 1,
       "total_especies_vigentes": 8,
       "especies": [
         {
@@ -5266,7 +5266,7 @@
           },
           "fecha_ultimo_registro": "2026-12-29",
           "hora_ultimo_registro": "15:58",
-          "dias_antiguedad": 0,
+          "dias_antiguedad": 1,
           "muestreos_ultimo_dia": 5,
           "historico_reciente": [
             {
@@ -5347,7 +5347,7 @@
           },
           "fecha_ultimo_registro": "2026-12-29",
           "hora_ultimo_registro": "09:44",
-          "dias_antiguedad": 0,
+          "dias_antiguedad": 1,
           "muestreos_ultimo_dia": 1,
           "historico_reciente": [
             {
@@ -5374,7 +5374,7 @@
           },
           "fecha_ultimo_registro": "2026-12-29",
           "hora_ultimo_registro": "15:58",
-          "dias_antiguedad": 0,
+          "dias_antiguedad": 1,
           "muestreos_ultimo_dia": 1,
           "historico_reciente": [
             {
@@ -5401,7 +5401,7 @@
           },
           "fecha_ultimo_registro": "2026-12-29",
           "hora_ultimo_registro": "09:44",
-          "dias_antiguedad": 0,
+          "dias_antiguedad": 1,
           "muestreos_ultimo_dia": 1,
           "historico_reciente": [
             {
@@ -5428,7 +5428,7 @@
           },
           "fecha_ultimo_registro": "2026-12-29",
           "hora_ultimo_registro": "09:44",
-          "dias_antiguedad": 0,
+          "dias_antiguedad": 1,
           "muestreos_ultimo_dia": 1,
           "historico_reciente": [
             {
@@ -5461,7 +5461,7 @@
           },
           "fecha_ultimo_registro": "2026-12-29",
           "hora_ultimo_registro": "09:44",
-          "dias_antiguedad": 0,
+          "dias_antiguedad": 1,
           "muestreos_ultimo_dia": 1,
           "historico_reciente": [
             {
@@ -5489,7 +5489,7 @@
           },
           "fecha_ultimo_registro": "2026-12-28",
           "hora_ultimo_registro": "08:28",
-          "dias_antiguedad": 1,
+          "dias_antiguedad": 2,
           "muestreos_ultimo_dia": 2,
           "historico_reciente": [
             {
@@ -5522,7 +5522,7 @@
           },
           "fecha_ultimo_registro": "2026-12-28",
           "hora_ultimo_registro": "12:12",
-          "dias_antiguedad": 1,
+          "dias_antiguedad": 2,
           "muestreos_ultimo_dia": 2,
           "historico_reciente": [
             {
@@ -5548,7 +5548,7 @@
       "departamento": "TUMBES",
       "tiene_datos_recientes": true,
       "fecha_ultimo_muestreo": "2026-12-28",
-      "dias_antiguedad_min": 1,
+      "dias_antiguedad_min": 2,
       "total_especies_vigentes": 4,
       "especies": [
         {
@@ -5567,7 +5567,7 @@
           },
           "fecha_ultimo_registro": "2026-12-28",
           "hora_ultimo_registro": "08:00",
-          "dias_antiguedad": 1,
+          "dias_antiguedad": 2,
           "muestreos_ultimo_dia": 1,
           "historico_reciente": [
             {
@@ -5594,7 +5594,7 @@
           },
           "fecha_ultimo_registro": "2026-12-28",
           "hora_ultimo_registro": "08:00",
-          "dias_antiguedad": 1,
+          "dias_antiguedad": 2,
           "muestreos_ultimo_dia": 1,
           "historico_reciente": [
             {
@@ -5621,7 +5621,7 @@
           },
           "fecha_ultimo_registro": "2026-12-28",
           "hora_ultimo_registro": "08:00",
-          "dias_antiguedad": 1,
+          "dias_antiguedad": 2,
           "muestreos_ultimo_dia": 1,
           "historico_reciente": [
             {
@@ -5648,7 +5648,7 @@
           },
           "fecha_ultimo_registro": "2026-12-28",
           "hora_ultimo_registro": "08:00",
-          "dias_antiguedad": 1,
+          "dias_antiguedad": 2,
           "muestreos_ultimo_dia": 1,
           "historico_reciente": [
             {
