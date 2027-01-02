@@ -6,15 +6,15 @@
     "estado_actualizacion_con_hora": "Sin reportes recientes",
     "ultima_fecha_datos": null,
     "ultima_hora_datos": null,
-    "ultima_revision_sistema": "01/01/2027 22:00",
-    "generado_en_peru": "2027-01-01T22:00:43-05:00",
-    "generado_en_utc": "2027-01-02T03:00:43+00:00",
+    "ultima_revision_sistema": "02/01/2027 07:03",
+    "generado_en_peru": "2027-01-02T07:03:28-05:00",
+    "generado_en_utc": "2027-01-02T12:03:28+00:00",
     "moneda": "PEN",
     "simbolo_moneda": "S/",
     "unidad": "kg",
     "ventana_consulta": {
-      "fecha_desde": "2026-12-30",
-      "fecha_hasta": "2027-01-01",
+      "fecha_desde": "2026-12-31",
+      "fecha_hasta": "2027-01-02",
       "dias_ventana": 3
     },
     "regiones_incluidas": [
